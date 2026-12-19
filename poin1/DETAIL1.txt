@@ -1,0 +1,1009 @@
+DETAIL AKUN 1 | update 2026-12-19 18:16:46
+1000 akun | sudah klaim: 70 | belum klaim sama sekali: 785 | punya spend settled: 16 | saldo onchain tercatat: 0
+kolom: klaim=coba/OK, isi=isi ulang, spend=total/settled, saldo=FLOP onchain (cache)
+check-in Technocore: BELUM ADA DATA - langkah (a) belum dijalankan; akan muncul di sini
+setelah cek-in per akun dibuat.
+endpoint TIDAK dipanggil di sini - saldo hanya tampil kalau sudah pernah diambil.
+
+nama                       klaim  isi      spend    saldo  terakhir         pesan
+----------------------------------------------------------------------------------------------------
+aarontoyota32             1/1       1    1/1            -  2026-12-18 12:02 Faucet accepted: 5 FLOP (tx 0x6cc5188d83
+abimanyuampuh             1/1       0    1/1            -  2026-12-19 11:19 HTTP 503 | Faucet accepted: 10 FLOP (tx 
+abimanyubenteng           1/1       1    1/1            -  2026-12-18 03:59 Faucet accepted: 5 FLOP (tx 0xb58e9f8329
+abimanyuberdaulat         9/1       0    1/0            -  2026-12-19 18:05 Asking the faucet for the agent grant; w
+abimanyubudiman           1/1       0    1/1            -  2026-12-19 11:02 Faucet accepted: 10 FLOP (tx 0x98efec1f6
+abimanyucahaya            2/1       0    1/1            -  2026-12-19 01:23 5 FLOP
+abimanyucemerlang         1/1       0    1/1            -  2026-12-19 11:05 HTTP 503 | Faucet accepted: 10 FLOP (tx 
+abimanyucipta             1/1       0    1/1            -  2026-12-19 16:16 Faucet accepted: 10 FLOP (tx 0x445f71491
+abimanyudigdaya           6/1       0    1/0            -  2026-12-19 17:55 Asking the faucet for the agent grant; w
+abimanyuintan             4/1       0    1/1            -  2026-12-19 17:29 Faucet accepted: 10 FLOP (tx 0x48f62113c
+abimanyumandraguna        1/1       0    0/0            -  2026-12-18 07:30 Faucet accepted: 5 FLOP (tx 0xd3ab735162
+adipatiluhur              1/1       0    0/0            -  2026-12-17 19:36 Faucet accepted: 5 FLOP (tx 0x15f9cb2a23
+adipatimahkota           11/1       1    1/0            -  2026-12-19 18:16 tidak ada jawaban (akan retry)
+adipatimulia              1/1       0    0/0            -  2026-12-17 19:11 Faucet accepted: 5 FLOP (tx 0xd78fdd302b
+adipatipengawal           1/1       0    0/0            -  2026-12-18 04:31 Faucet accepted: 5 FLOP (tx 0x5fb5420525
+adityakomodo              1/1       0    0/0            -  2026-12-17 19:17 Faucet accepted: 5 FLOP (tx 0x921c107fcb
+adlerbecker               1/1       2    2/1            -  2026-12-17 18:43 Faucet accepted: 5 FLOP (tx 0xa51b2ec3d6
+adlerblickbrand           1/1       0    0/0            -  2026-12-17 19:49 Faucet accepted: 5 FLOP (tx 0x4193f4ca55
+adlerblickkaiser          1/1       0    0/0            -  2026-12-18 02:51 Faucet accepted: 5 FLOP (tx 0x3f230155e8
+adlerblickkoch            1/1       0    0/0            -  2026-12-18 05:58 Faucet accepted: 5 FLOP (tx 0x6a29626daa
+adlerblickwolf            1/1       0    0/0            -  2026-12-18 03:16 Faucet accepted: 5 FLOP (tx 0x9e17613261
+adlerblickzimmermann      1/1       0    0/0            -  2026-12-17 18:39 Faucet accepted: 5 FLOP (tx 0x29887499e9
+adlerhoffmann             1/1       0    0/0            -  2026-12-18 06:01 Faucet accepted: 5 FLOP (tx 0x952d615b27
+adlermeier                1/1       0    0/0            -  2026-12-18 03:41 Faucet accepted: 5 FLOP (tx 0x73e3a9a587
+adlerschroeder            1/1       0    0/0            -  2026-12-18 03:18 Faucet accepted: 5 FLOP (tx 0xaec9c0475d
+adlerschulz               1/1       0    0/0            -  2026-12-18 07:17 Faucet accepted: 5 FLOP (tx 0xb6d4f86fa4
+adlerzimmermann           1/1       0    0/0            -  2026-12-18 03:10 Faucet accepted: 5 FLOP (tx 0xf2460dc8ab
+agungcelebesaa            1/1       0    0/0            -  2026-12-18 03:53 Faucet accepted: 5 FLOP (tx 0xc3b5af4ac6
+agungnegara               1/1       0    0/0            -  2026-12-18 15:01 Faucet accepted: 5 FLOP (tx 0x6ec7819d05
+aidenchiefs40             1/1       0    0/0            -  2026-12-17 18:52 Faucet accepted: 5 FLOP (tx 0x7c9d26e8ca
+alexanderbayern34         1/1       0    0/0            -  2026-12-18 04:23 Faucet accepted: 5 FLOP (tx 0xeaaf374cac
+alif71arema               1/1       0    0/0            -  2026-12-18 07:35 Faucet accepted: 5 FLOP (tx 0x346e72c84f
+alphacheng                1/1       0    0/0            -  2026-12-18 04:43 Faucet accepted: 5 FLOP (tx 0x1cf55b7f75
+alphaharmoni              1/1       0    0/0            -  2026-12-18 05:13 Faucet accepted: 5 FLOP (tx 0x5e75a83d7e
+alphamegah                1/1       0    0/0            -  2026-12-18 05:10 Faucet accepted: 5 FLOP (tx 0x0253551b8a
+ameliaviper               1/1       0    0/0            -  2026-12-18 05:43 Faucet accepted: 5 FLOP (tx 0x3f5c147c43
+angga46mangga             1/1       0    0/0            -  2026-12-18 06:01 Faucet accepted: 5 FLOP (tx 0x76d4a53478
+anggapersija              1/1       0    0/0            -  2026-12-18 05:31 Faucet accepted: 5 FLOP (tx 0xa830f1f69b
+anggrekberdikari          1/1       0    0/0            -  2026-12-18 14:17 Faucet accepted: 5 FLOP (tx 0x0c830bc5c8
+anggrekdelima             1/1       0    0/0            -  2026-12-18 14:21 Faucet accepted: 5 FLOP (tx 0xb2adec8141
+anita19xenia              1/1       0    0/0            -  2026-12-17 19:20 Faucet accepted: 5 FLOP (tx 0xd85b2bda03
+anoadewataabadi           1/1       0    0/0            -  2026-12-18 04:44 Faucet accepted: 5 FLOP (tx 0x16aa806d86
+anoadewatakeris           1/1       0    0/0            -  2026-12-18 03:13 Faucet accepted: 5 FLOP (tx 0x27313efb65
+anoadewatapengawal        1/1       0    0/0            -  2026-12-17 21:16 Faucet accepted: 5 FLOP (tx 0xd12a32819b
+anoanusa                  1/1       0    0/0            -  2026-12-18 15:02 Faucet accepted: 5 FLOP (tx 0x912c1c6fab
+antarejabenteng           1/1       0    0/0            -  2026-12-18 12:04 Faucet accepted: 5 FLOP (tx 0x9467e82467
+antarejaluhur             1/1       0    0/0            -  2026-12-18 07:19 Faucet accepted: 5 FLOP (tx 0x52fba0b8e6
+antarejamulia             1/1       0    0/0            -  2026-12-18 15:02 Faucet accepted: 5 FLOP (tx 0xb8c73c5f4b
+antarejapengawal          1/1       0    0/0            -  2026-12-17 20:00 Faucet accepted: 5 FLOP (tx 0x903586a9a3
+antarejasinggasana        1/1       0    0/0            -  2026-12-18 02:53 Faucet accepted: 5 FLOP (tx 0xac4ee14e2b
+apexabadi                 1/1       0    0/0            -  2026-12-18 07:14 Faucet accepted: 5 FLOP (tx 0xe6767da2c3
+apexcahaya                1/1       0    0/0            -  2026-12-18 12:53 Faucet accepted: 5 FLOP (tx 0xc33b2ff4a7
+apexfoster                1/1       0    0/0            -  2026-12-18 12:07 Faucet accepted: 5 FLOP (tx 0xe908c23af5
+apexhuntington            1/1       0    0/0            -  2026-12-18 12:21 Faucet accepted: 5 FLOP (tx 0x87eb67552c
+apexporter                1/1       1    0/0            -  2026-12-17 21:17 Faucet accepted: 5 FLOP (tx 0x943522ebb4
+apexsuria                 1/1       0    0/0            -  2026-12-18 06:09 Faucet accepted: 5 FLOP (tx 0x69298792fc
+apexunggul                1/1       0    0/0            -  2026-12-18 03:13 Faucet accepted: 5 FLOP (tx 0x90a117d949
+apexyeoh                  1/1       0    0/0            -  2026-12-17 20:57 Faucet accepted: 5 FLOP (tx 0x2d6e53844e
+apfelmathilda             1/1       0    0/0            -  2026-12-18 03:18 Faucet accepted: 5 FLOP (tx 0x49940b984e
+aremaseptian              1/1       0    0/0            -  2026-12-18 06:22 Faucet accepted: 5 FLOP (tx 0x13ba726d05
+aremayusuf                1/1       0    0/0            -  2026-12-18 12:10 Faucet accepted: 5 FLOP (tx 0xe3cf62c8c8
+ariefhidayatdb            1/1       0    0/0            -  2026-12-17 20:17 Faucet accepted: 5 FLOP (tx 0xa1155f42c1
+ariefnmax51               1/1       0    0/0            -  2026-12-18 02:54 Faucet accepted: 5 FLOP (tx 0xffea360ef7
+arifbrio16                1/1       0    0/0            -  2026-12-18 06:02 Faucet accepted: 5 FLOP (tx 0x0a00bd3350
+arifsaputra61             1/1       0    0/0            -  2026-12-17 18:56 Faucet accepted: 5 FLOP (tx 0x874f93e254
+arjunapersada             1/1       0    0/0            -  2026-12-17 19:36 Faucet accepted: 5 FLOP (tx 0xd9467e02f6
+aubreypanther             1/1       0    0/0            -  2026-12-17 19:35 Faucet accepted: 5 FLOP (tx 0xbed9465bea
+aurorasejahtera           1/1       0    0/0            -  2026-12-17 19:18 Faucet accepted: 5 FLOP (tx 0x95f06da448
+ayu13santoso              1/1       0    0/0            -  2026-12-17 20:26 Faucet accepted: 5 FLOP (tx 0x02e2af87a2
+ayusaputra                1/1       0    0/0            -  2026-12-17 20:43 Faucet accepted: 5 FLOP (tx 0xe2d598dae2
+aaron90kingfisher         0/0       3    1/1            -  -                -
+abadieko                  6/0       1    1/0            -  2026-12-19 18:06 Asking the faucet for the agent grant; w
+abigail22dallas           6/0       1    1/0            -  2026-12-19 18:06 tidak ada jawaban (akan retry)
+abigail24challenger      11/0       1    1/0            -  2026-12-19 18:12 … try 5: the faucet is busy (capacity fu
+abigail46viper           10/0       1    1/0            -  2026-12-19 18:16 … try 6: the faucet is busy (capacity fu
+abigailbrooklyncd         0/0       1    1/1            -  -                -
+abimanyuagung             0/0       1    1/1            -  -                -
+abimanyuberdaya          14/0       0    1/0            -  2026-12-19 18:08 … try 4: the faucet is busy (capacity fu
+abimanyuberdikari         0/0       0    1/1            -  -                -
+abimanyuberjaya           6/0       0    1/0            -  2026-12-19 18:11 … try 9: the faucet is busy (capacity fu
+abimanyubermartabat       9/0       0    1/0            -  2026-12-19 18:12 The faucet's answer is unclear (Faucet r
+abimanyubertuah           5/0       0    1/0            -  2026-12-19 18:11 … try 6: the faucet is busy (capacity fu
+abimanyuberwibawa         4/0       0    1/0            -  2026-12-19 17:42 … try 4: the faucet is busy (capacity fu
+abimanyubestari           5/0       0    1/0            -  2026-12-19 17:46 Asking the faucet for the agent grant; w
+abimanyubuana             6/0       0    1/0            -  2026-12-19 18:14 … try 4: the faucet is busy (capacity fu
+abimanyudelima            0/0       0    1/1            -  -                -
+abimanyudharma            0/0       0    1/1            -  -                -
+abimanyugemilang         12/0       1    1/0            -  2026-12-19 18:13 HTTP 503 | The faucet's answer is unclea
+abimanyujaya              4/0       0    1/0            -  2026-12-19 17:59 … try 10: the faucet is busy (capacity f
+abimanyukarsa             4/0       0    1/0            -  2026-12-19 17:50 … try 10: the faucet is busy (capacity f
+abimanyukarya             7/0       0    1/0            -  2026-12-19 18:13 Asking the faucet for the agent grant; w
+abimanyukencana           6/0       0    1/0            -  2026-12-19 18:10 The faucet's answer is unclear (Faucet r
+abimanyukeris             9/0       0    1/0            -  2026-12-19 18:06 The faucet's answer is unclear (Faucet r
+abimanyukesuma            0/0       0    2/0            -  -                -
+abimanyukusuma            0/0       0    0/0            -  -                -
+abimanyuluhur             0/0       0    0/0            -  -                -
+abimanyumahardika         0/0       0    0/0            -  -                -
+abimanyumakmur            0/0       0    0/0            -  -                -
+abimanyumandiri           0/0       0    0/0            -  -                -
+abimanyumantap            0/0       0    0/0            -  -                -
+abimanyumegah             0/0       0    0/0            -  -                -
+abimanyumerdeka           0/0       0    0/0            -  -                -
+abimanyumulia             0/0       0    0/0            -  -                -
+abimanyumustika           0/0       0    0/0            -  -                -
+abimanyunagari            0/0       0    0/0            -  -                -
+abimanyunegara            0/0       0    0/0            -  -                -
+abimanyunirwana           1/0       0    0/0            -  2026-12-18 14:10 tidak ada jawaban (akan retry)
+abimanyunusa              0/0       0    0/0            -  -                -
+abimanyupedang            0/0       0    0/0            -  -                -
+abimanyupembina           0/0       0    0/0            -  -                -
+abimanyupengawal          0/0       0    0/0            -  -                -
+abimanyuperkasa           0/0       0    0/0            -  -                -
+abimanyupermai            0/0       0    0/0            -  -                -
+abimanyupermata           0/0       0    0/0            -  -                -
+abimanyuperwira           0/0       0    0/0            -  -                -
+abimanyusakti             0/0       0    0/0            -  -                -
+abimanyusatria            0/0       0    0/0            -  -                -
+abimanyusejati            0/0       0    0/0            -  -                -
+abimanyusentana           0/0       0    0/0            -  -                -
+abimanyusentosa           0/0       0    0/0            -  -                -
+abimanyusinggasana        0/0       0    0/0            -  -                -
+abimanyusurya             0/0       0    0/0            -  -                -
+abimanyutangguh           0/0       0    0/0            -  -                -
+abimanyuteguh             1/0       1    0/0            -  2026-12-18 14:10 tidak ada jawaban (akan retry)
+abimanyuunggul            0/0       0    0/0            -  -                -
+abimanyuutama             0/0       0    0/0            -  -                -
+abimanyuwibawa            0/0       0    0/0            -  -                -
+abimanyuwijaya            0/0       0    0/0            -  -                -
+abimanyuwira              0/0       0    0/0            -  -                -
+abimanyuyudha             0/0       0    0/0            -  -                -
+abimanyuzamrud            0/0       0    0/0            -  -                -
+adi65makmur               0/0       0    0/0            -  -                -
+adi67bromo                0/0       0    0/0            -  -                -
+adiabadic2                0/0       0    0/0            -  -                -
+adibrioac                 0/0       0    0/0            -  -                -
+adinusantara69            0/0       0    0/0            -  -                -
+adipatiabadi              0/0       0    0/0            -  -                -
+adipatiagung              0/0       0    0/0            -  -                -
+adipatibenteng            0/0       0    0/0            -  -                -
+adipatiberdaulat          0/0       0    0/0            -  -                -
+adipatiberdaya            0/0       0    0/0            -  -                -
+adipatiberdikari          0/0       0    0/0            -  -                -
+adipatiberjaya            0/0       0    0/0            -  -                -
+adipatibermartabat        0/0       0    0/0            -  -                -
+adipatibuana              0/0       0    0/0            -  -                -
+adipaticahaya             0/0       0    0/0            -  -                -
+adipaticemerlang          0/0       0    0/0            -  -                -
+adipaticipta              0/0       0    0/0            -  -                -
+adipatidelima             0/0       0    0/0            -  -                -
+adipatidharma             0/0       0    0/0            -  -                -
+adipatigemilang           0/0       0    0/0            -  -                -
+adipatiindah              0/0       0    0/0            -  -                -
+adipatiintan              0/0       0    0/0            -  -                -
+adipatijaya               0/0       0    0/0            -  -                -
+adipatikarsa              0/0       0    0/0            -  -                -
+adipatikarya              0/0       0    0/0            -  -                -
+adipatikencana            0/0       0    0/0            -  -                -
+adipatikeris              0/0       0    0/0            -  -                -
+adipatikesuma             0/0       0    0/0            -  -                -
+adipatikokoh              0/0       0    0/0            -  -                -
+adipatimakmur             1/0       0    0/0            -  2026-12-18 14:17 tidak ada jawaban (akan retry)
+adipatimandiri            0/0       0    0/0            -  -                -
+adipatimandraguna         0/0       0    0/0            -  -                -
+adipatimantap             0/0       0    0/0            -  -                -
+adipatimerdeka            0/0       0    0/0            -  -                -
+adipatimustika            0/0       1    0/0            -  -                -
+adipatinegara            18/0       0    0/0            -  2026-12-19 18:15 maks percobaan
+adipatinirwana            0/0       0    0/0            -  -                -
+adipatinusa               0/0       0    0/0            -  -                -
+adipatipedang             0/0       0    0/0            -  -                -
+adipatiperisai            0/0       0    0/0            -  -                -
+adipatiperkasa            0/0       1    0/0            -  -                -
+adipatipermai             0/0       0    0/0            -  -                -
+adipatipermata            0/0       0    0/0            -  -                -
+adipatipersada            0/0       0    0/0            -  -                -
+adipatipertala            0/0       0    0/0            -  -                -
+adipatiperwira            0/0       0    0/0            -  -                -
+adipatipraja              0/0       0    0/0            -  -                -
+adipatiprima              0/0       0    0/0            -  -                -
+adipatisakti              1/0       0    0/0            -  2026-12-18 14:10 tidak ada jawaban (akan retry)
+adipatisatria             0/0       0    0/0            -  -                -
+adipatisejahtera          1/0       0    0/0            -  2026-12-18 14:21 tidak ada jawaban (akan retry)
+adipatisentana            0/0       0    0/0            -  -                -
+adipatisentosa            0/0       0    0/0            -  -                -
+adipatisurya              0/0       0    0/0            -  -                -
+adipatitangguh            0/0       0    0/0            -  -                -
+adipatiunggul             0/0       0    0/0            -  -                -
+adipatiutama              0/0       0    0/0            -  -                -
+adipatiwibawa             0/0       0    0/0            -  -                -
+adipatiwijaya             0/0       0    0/0            -  -                -
+adipatiwira               1/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+adipatiyudha              0/0       0    0/0            -  -                -
+adipatizamrud             0/0       0    0/0            -  -                -
+adisamudra                0/0       0    0/0            -  -                -
+adisumatra9               0/0       1    1/1            -  -                -
+aditya14rambutan          0/0       0    0/0            -  -                -
+aditya14santoso           1/0       0    0/0            -  2026-12-18 14:10 Asking the faucet for the agent grant; w
+aditya80xenia             1/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+aditya89santoso           0/0       0    0/0            -  -                -
+adityabaliunited          0/0       0    0/0            -  -                -
+adityapersija             0/0       0    0/0            -  -                -
+adityasantoso58           1/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+adlerbauer                0/0       0    0/0            -  -                -
+adlerblickbauer           1/0       0    0/0            -  2026-12-18 15:01 … try 1: the faucet is busy (capacity fu
+adlerblickbecker          0/0       0    0/0            -  -                -
+adlerblickfischer         0/0       0    0/0            -  -                -
+adlerblickgraf            0/0       0    0/0            -  -                -
+adlerblickhoffmann        0/0       0    0/0            -  -                -
+adlerblickkraus           0/0       0    0/0            -  -                -
+adlerblicklang            0/0       0    0/0            -  -                -
+adlerblickneumann         0/0       0    0/0            -  -                -
+adlerblickrichter         0/0       0    0/0            -  -                -
+adlerblickritter          0/0       0    0/0            -  -                -
+adlerblickschmidt         0/0       0    0/0            -  -                -
+adlerblickschneider       0/0       0    0/0            -  -                -
+adlerblickvogel           0/0       1    0/0            -  -                -
+adlerblickwagner          1/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+adlerblickweber           0/0       0    0/0            -  -                -
+adlerbrand                0/0       0    0/0            -  -                -
+adlergraf                 0/0       0    0/0            -  -                -
+adlerhartmann             0/0       0    0/0            -  -                -
+adlerherzog               0/0       1    0/0            -  -                -
+adlerkatharina            0/0       0    0/0            -  -                -
+adlerkoch                 0/0       0    0/0            -  -                -
+adlerkoenig               0/0       1    0/0            -  -                -
+adlerkraus                0/0       0    0/0            -  -                -
+adlernele                 0/0       0    0/0            -  -                -
+adlerrichter              1/0       0    0/0            -  2026-12-17 17:53 … try 2: the faucet is busy (capacity fu
+adlerritter               0/0       0    0/0            -  -                -
+adlerschneider            0/0       0    0/0            -  -                -
+adlerschwarz              0/0       0    0/0            -  -                -
+adlertheo                 1/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+adlervogel                0/0       0    0/0            -  -                -
+adlerwolf                 0/0       0    0/0            -  -                -
+admiralabadi              0/0       0    0/0            -  -                -
+admiralbaron              1/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+admiralbintang            0/0       0    0/0            -  -                -
+admiralbishop             0/0       0    0/0            -  -                -
+admiralcahaya             0/0       0    0/0            -  -                -
+admiralcarrington         0/0       0    0/0            -  -                -
+admiralchapman            0/0       0    0/0            -  -                -
+admiralcrawford           0/0       0    0/0            -  -                -
+admiralcross              0/0       0    0/0            -  -                -
+admiralellis              0/0       0    0/0            -  -                -
+admiralfischer            1/0       0    0/0            -  2026-12-18 14:17 tidak ada jawaban (akan retry)
+admiralfletcher           0/0       1    0/0            -  -                -
+admiralfoster             0/0       0    0/0            -  -                -
+admiralgemilang           0/0       0    0/0            -  -                -
+admiralgoh                0/0       0    0/0            -  -                -
+admiralgraf               0/0       0    0/0            -  -                -
+admiralharding            0/0       0    0/0            -  -                -
+admiralharmoni            0/0       0    0/0            -  -                -
+admiralhartmann           0/0       0    0/0            -  -                -
+admiralhayward            0/0       0    0/0            -  -                -
+admiralherzog             0/0       0    0/0            -  -                -
+admiralhoffmann           1/0       0    0/0            -  2026-12-18 14:21 tidak ada jawaban (akan retry)
+admiralkoch               1/0       0    0/0            -  2026-12-18 09:40 … try 3: the faucet is busy (capacity fu
+admiralkoenig             0/0       0    0/0            -  -                -
+admiralkraus              0/0       0    0/0            -  -                -
+admirallang               0/0       0    0/0            -  -                -
+admirallee                1/0       0    0/0            -  2026-12-18 14:13 tidak ada jawaban (akan retry)
+admirallim                0/0       0    0/0            -  -                -
+admiralmegah              1/0       0    0/0            -  2026-12-18 14:21 tidak ada jawaban (akan retry)
+admiralmeier              0/0       0    0/0            -  -                -
+admiralmercer             0/0       0    0/0            -  -                -
+admiralmerdeka            0/0       1    0/0            -  -                -
+admiralmontgomery         1/0       0    0/0            -  2026-12-18 09:20 … try 7: the faucet is busy (capacity fu
+admiralmorrison           0/0       0    0/0            -  -                -
+admiralneumann            0/0       0    0/0            -  -                -
+admiralng                 0/0       0    0/0            -  -                -
+admiralpierce             0/0       0    0/0            -  -                -
+admiralporter             2/0       1    0/0            -  2026-12-18 14:17 tidak ada jawaban (akan retry)
+admiralprescott           0/0       0    0/0            -  -                -
+admiralrichter            0/0       0    0/0            -  -                -
+admiralritter             0/0       0    0/0            -  -                -
+admiralschmidt            0/0       1    0/0            -  -                -
+admiralschneider          0/0       0    0/0            -  -                -
+admiralschwarz            0/0       0    0/0            -  -                -
+admiralsejahtera          0/0       0    0/0            -  -                -
+admiralsentosa            0/0       0    0/0            -  -                -
+admiralsinclair           0/0       0    0/0            -  -                -
+admiralsuria              1/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+admiralsutton             0/0       0    0/0            -  -                -
+admiraltan                0/0       0    0/0            -  -                -
+admiralterbilang          0/0       0    0/0            -  -                -
+admiralthornton           0/0       0    0/0            -  -                -
+admiralunggul             1/0       0    0/0            -  2026-12-18 14:13 HTTP 429 | The faucet briefly rate-limit
+admiralutama              0/0       0    0/0            -  -                -
+admiralvance              0/0       0    0/0            -  -                -
+admiralwarren             1/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+admiralwawasan            0/0       0    0/0            -  -                -
+admiralweber              0/0       0    0/0            -  -                -
+admiralwolf               1/0       0    0/0            -  2026-12-18 14:10 tidak ada jawaban (akan retry)
+admiralyeoh               0/0       0    0/0            -  -                -
+admiralzimmermann         0/0       0    0/0            -  -                -
+agung66makmur             0/0       1    0/0            -  -                -
+agungagung                0/0       0    0/0            -  -                -
+agungberdaya              0/0       0    0/0            -  -                -
+agungberjaya              0/0       0    0/0            -  -                -
+agungbermartabat          0/0       0    0/0            -  -                -
+agungbertuah              0/0       0    0/0            -  -                -
+agungberwibawa            0/0       0    0/0            -  -                -
+agungbestari              0/0       0    0/0            -  -                -
+agungbrio                 0/0       1    0/0            -  -                -
+agungbuana                1/0       0    0/0            -  2026-12-18 14:13 tidak ada jawaban (akan retry)
+agungbudiman              0/0       0    0/0            -  -                -
+agungcemerlang            0/0       0    0/0            -  -                -
+agungcipta                0/0       0    0/0            -  -                -
+agungdelima               0/0       0    0/0            -  -                -
+agungdharma               0/0       0    0/0            -  -                -
+agunggemilang             0/0       0    0/0            -  -                -
+agungindah                0/0       0    0/0            -  -                -
+agungjaya                 0/0       0    0/0            -  -                -
+agungkapuase4             0/0       0    0/0            -  -                -
+agungkarsa                1/0       0    0/0            -  2026-12-18 14:21 tidak ada jawaban (akan retry)
+agungkarya                0/0       0    0/0            -  -                -
+agungkencana              0/0       1    0/0            -  -                -
+agungkesuma               0/0       0    0/0            -  -                -
+agungkokoh                0/0       0    0/0            -  -                -
+agungkusuma               0/0       0    0/0            -  -                -
+agungluhur                0/0       0    0/0            -  -                -
+agungmahardika            0/0       0    0/0            -  -                -
+agungmakmur               1/0       0    0/0            -  2026-12-18 14:21 tidak ada jawaban (akan retry)
+agungmandiri              0/0       0    0/0            -  -                -
+agungmantap               0/0       0    0/0            -  -                -
+agungmegah                0/0       0    0/0            -  -                -
+agungmerdeka              1/0       0    0/0            -  2026-12-18 14:17 tidak ada jawaban (akan retry)
+agungmulia                0/0       0    0/0            -  -                -
+agungmustika              0/0       0    0/0            -  -                -
+agungnagari               0/0       0    0/0            -  -                -
+agungnirwana              0/0       0    0/0            -  -                -
+agungnusa                 1/0       0    0/0            -  2026-12-18 14:13 tidak ada jawaban (akan retry)
+agungperdana              1/0       0    0/0            -  2026-12-18 14:13 tidak ada jawaban (akan retry)
+agungperkasa              0/0       0    0/0            -  -                -
+agungpermai               0/0       0    0/0            -  -                -
+agungpermata              0/0       1    0/0            -  -                -
+agungpertala              0/0       0    0/0            -  -                -
+agungperwira              0/0       0    0/0            -  -                -
+agungpraja                0/0       0    0/0            -  -                -
+agungprima                0/0       0    0/0            -  -                -
+agungratna                0/0       0    0/0            -  -                -
+agungsatria               0/0       0    0/0            -  -                -
+agungsejati               0/0       0    0/0            -  -                -
+agungsentana              0/0       0    0/0            -  -                -
+agungsentosa              0/0       0    0/0            -  -                -
+agungsurya                0/0       0    0/0            -  -                -
+agungtangguh              0/0       0    0/0            -  -                -
+agungutama                0/0       0    0/0            -  -                -
+agungwijaya               0/0       0    0/0            -  -                -
+agungwira                 0/0       0    0/0            -  -                -
+agungyudha                0/0       0    0/0            -  -                -
+aiden28packers            0/0       0    0/0            -  -                -
+aidenfalcon87             0/0       0    0/0            -  -                -
+aidenwarriors             0/0       1    0/0            -  -                -
+akasiaampuh               1/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+akasiaberdaya             0/0       0    0/0            -  -                -
+akasiaberdikari           0/0       0    0/0            -  -                -
+akasiaberjaya             0/0       1    0/0            -  -                -
+akasiabermartabat         0/0       0    0/0            -  -                -
+akasiabertuah             0/0       0    0/0            -  -                -
+akasiaberwibawa          10/0       0    0/0            -  2026-12-19 18:12 maks percobaan
+akasiabestari             0/0       0    0/0            -  -                -
+akasiabuana               0/0       0    0/0            -  -                -
+akasiabudiman             0/0       0    0/0            -  -                -
+akasiacahaya              0/0       1    0/0            -  -                -
+akasiacemerlang           1/0       0    0/0            -  2026-12-18 14:21 tidak ada jawaban (akan retry)
+akasiacipta               0/0       0    0/0            -  -                -
+akasiadelima              0/0       0    0/0            -  -                -
+akasiadharma              0/0       0    0/0            -  -                -
+akasiagemilang            0/0       0    0/0            -  -                -
+akasiaindah               0/0       0    0/0            -  -                -
+akasiaintan               0/0       0    0/0            -  -                -
+akasiajaya                1/0       0    0/0            -  2026-12-18 14:10 tidak ada jawaban (akan retry)
+akasiakarya               0/0       0    0/0            -  -                -
+akasiakencana             0/0       0    0/0            -  -                -
+akasiakesuma              0/0       0    0/0            -  -                -
+akasiakokoh               0/0       0    0/0            -  -                -
+akasialuhur               0/0       0    0/0            -  -                -
+akasiamahardika           0/0       0    0/0            -  -                -
+akasiamakmur              0/0       0    0/0            -  -                -
+akasiamandiri             0/0       0    0/0            -  -                -
+akasiamantap              0/0       0    0/0            -  -                -
+akasiamegah               0/0       0    0/0            -  -                -
+akasiamerdeka             0/0       0    0/0            -  -                -
+akasiamulia               0/0       0    0/0            -  -                -
+akasiamustika             0/0       0    0/0            -  -                -
+akasianagari              1/0       0    0/0            -  2026-12-18 14:21 tidak ada jawaban (akan retry)
+akasianegara              0/0       0    0/0            -  -                -
+akasianirwana             0/0       0    0/0            -  -                -
+akasianusa                0/0       0    0/0            -  -                -
+akasiaperdana             0/0       0    0/0            -  -                -
+akasiaperkasa             0/0       0    0/0            -  -                -
+akasiapermai              0/0       1    0/0            -  -                -
+akasiapermata             0/0       0    0/0            -  -                -
+akasiapersada             0/0       0    0/0            -  -                -
+akasiapertala             0/0       0    0/0            -  -                -
+akasiaperwira             0/0       0    0/0            -  -                -
+akasiapraja               0/0       0    0/0            -  -                -
+akasiaprima               0/0       0    0/0            -  -                -
+akasiaratna               0/0       0    0/0            -  -                -
+akasiasakti               1/0       0    0/0            -  2026-12-18 14:21 tidak ada jawaban (akan retry)
+akasiasatria              0/0       0    0/0            -  -                -
+akasiasentosa             1/0       0    0/0            -  2026-12-18 14:13 tidak ada jawaban (akan retry)
+akasiasurya               0/0       0    0/0            -  -                -
+akasiatangguh             0/0       0    0/0            -  -                -
+akasiateguh               0/0       0    0/0            -  -                -
+akasiaunggul              0/0       0    0/0            -  -                -
+akasiawijaya              1/0       0    0/0            -  2026-12-18 14:17 tidak ada jawaban (akan retry)
+akasiawira                0/0       0    0/0            -  -                -
+akasiayudha               0/0       0    0/0            -  -                -
+akasiazamrud              0/0       0    0/0            -  -                -
+alapabadi                 0/0       0    0/0            -  -                -
+alapagung                 0/0       0    0/0            -  -                -
+alapampuh                 0/0       0    0/0            -  -                -
+alapberdaya               0/0       0    0/0            -  -                -
+alapberjaya              13/0       1    0/0            -  2026-12-19 18:14 maks percobaan
+alapbertuah               0/0       0    0/0            -  -                -
+alapberwibawa             1/0       0    0/0            -  2026-12-18 14:10 tidak ada jawaban (akan retry)
+alapbestari               0/0       0    0/0            -  -                -
+alapbuana                 0/0       0    0/0            -  -                -
+alapcahaya                1/0       0    0/0            -  2026-12-18 14:17 tidak ada jawaban (akan retry)
+alapcemerlang             0/0       0    0/0            -  -                -
+alapcipta                 0/0       0    0/0            -  -                -
+alapdelima                0/0       0    0/0            -  -                -
+alapdharma                0/0       0    0/0            -  -                -
+alapgemilang              0/0       0    0/0            -  -                -
+alapindah                 0/0       0    0/0            -  -                -
+alapintan                 0/0       0    0/0            -  -                -
+alapkarsa                 0/0       0    0/0            -  -                -
+alapkarya                 0/0       0    0/0            -  -                -
+alapkencana               0/0       0    0/0            -  -                -
+alapkesuma                0/0       0    0/0            -  -                -
+alapkokoh                 1/0       0    0/0            -  2026-12-18 14:10 Asking the faucet for the agent grant; w
+alapkusuma                0/0       0    0/0            -  -                -
+alapluhur                 0/0       0    0/0            -  -                -
+alapmahardika             0/0       0    0/0            -  -                -
+alapmandiri               0/0       0    0/0            -  -                -
+alapmantap                0/0       0    0/0            -  -                -
+alapmegah                 0/0       0    0/0            -  -                -
+alapmerdeka               0/0       0    0/0            -  -                -
+alapmulia                 0/0       0    0/0            -  -                -
+alapmustika               1/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+alapnagari                0/0       0    0/0            -  -                -
+alapnegara                0/0       0    0/0            -  -                -
+alapnirwana               0/0       0    0/0            -  -                -
+alapnusa                  0/0       0    0/0            -  -                -
+alapperdana               0/0       0    0/0            -  -                -
+alapperkasa               0/0       0    0/0            -  -                -
+alappermata               0/0       0    0/0            -  -                -
+alappersada               0/0       0    0/0            -  -                -
+alappertala               0/0       0    0/0            -  -                -
+alappraja                 0/0       0    0/0            -  -                -
+alapprima                 0/0       0    0/0            -  -                -
+alapsakti                 0/0       0    0/0            -  -                -
+alapsatria                1/0       0    0/0            -  2026-12-18 14:13 tidak ada jawaban (akan retry)
+alapsejati                0/0       0    0/0            -  -                -
+alapsentana               0/0       0    0/0            -  -                -
+alapsentosa               0/0       0    0/0            -  -                -
+alapsurya                 1/0       0    0/0            -  2026-12-18 14:21 tidak ada jawaban (akan retry)
+alaptangguh               0/0       0    0/0            -  -                -
+alapteguh                 0/0       0    0/0            -  -                -
+alapunggul                0/0       0    0/0            -  -                -
+alaputama                 1/0       0    0/0            -  2026-12-18 14:09 Asking the faucet for the agent grant; w
+alapwijaya                1/0       0    0/0            -  2026-12-18 14:13 tidak ada jawaban (akan retry)
+alapwira                  0/0       0    0/0            -  -                -
+alapyudha                 0/0       0    0/0            -  -                -
+alapzamrud                0/0       0    0/0            -  -                -
+alaskajackson             0/0       0    0/0            -  -                -
+alaskasophia              0/0       0    0/0            -  -                -
+alexander37schwarz        1/0       1    0/0            -  2026-12-18 14:10 tidak ada jawaban (akan retry)
+alexanderadler34          0/0       0    0/0            -  -                -
+alexanderadler60          0/0       0    0/0            -  -                -
+alexanderbecker           0/0       0    0/0            -  -                -
+alexandermeyer58          0/0       0    0/0            -  -                -
+alexanderschalke          0/0       0    0/0            -  -                -
+alif12kapuas              0/0       0    0/0            -  -                -
+alifborneo12              0/0       0    0/0            -  -                -
+alifcelebesb2             0/0       0    0/0            -  -                -
+alifgaruda75              0/0       0    0/0            -  -                -
+alifhartono49             0/0       0    0/0            -  -                -
+alifkapuas                0/0       0    0/0            -  -                -
+alifkusuma92              0/0       0    0/0            -  -                -
+alifutomo                 0/0       0    0/0            -  -                -
+allenlincoln              0/0       0    0/0            -  -                -
+alphaabadi                0/0       0    0/0            -  -                -
+alphabestari              0/0       0    0/0            -  -                -
+alphacemerlang            0/0       0    0/0            -  -                -
+alphagemilang             0/0       0    0/0            -  -                -
+alphagoh                  0/0       0    0/0            -  -                -
+alphalee                  1/0       0    0/0            -  2026-12-18 11:32 Asking the faucet for the agent grant; w
+alphalim                  0/0       0    0/0            -  -                -
+alphamakmur               0/0       0    0/0            -  -                -
+alphamerdeka              0/0       0    0/0            -  -                -
+alphang                   0/0       0    0/0            -  -                -
+alphaong                  0/0       0    0/0            -  -                -
+alphasaujana              1/0       0    0/0            -  2026-12-18 08:21 … try 11: the faucet is busy (capacity f
+alphasejahtera            0/0       1    0/0            -  -                -
+alphasentosa              0/0       0    0/0            -  -                -
+alphatan                  0/0       0    0/0            -  -                -
+alphateo                  2/0       0    0/0            -  2026-12-18 14:21 tidak ada jawaban (akan retry)
+alphautama                0/0       0    0/0            -  -                -
+alvin35quek               0/0       0    0/0            -  -                -
+alvinmazda97              1/0       0    0/0            -  2026-12-18 09:46 … try 1: the faucet is busy (capacity fu
+alyssa70honda             0/0       0    0/0            -  -                -
+alyssaserangoon7          1/0       0    0/0            -  2026-12-18 08:49 … try 1: the faucet is busy (capacity fu
+ameliamanhattan79         0/0       0    0/0            -  -                -
+ameliamiller0c            0/0       0    0/0            -  -                -
+ameliapackers23           0/0       0    0/0            -  -                -
+angga41persebaya          0/0       0    0/0            -  -                -
+angga57salak              0/0       0    0/0            -  -                -
+anggaabadi                1/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+anggadurian               0/0       0    0/0            -  -                -
+anggakapuas               0/0       0    0/0            -  -                -
+anggatoba9                0/0       1    0/0            -  -                -
+anggaxenia67              0/0       0    0/0            -  -                -
+anggrekabadi              0/0       0    0/0            -  -                -
+anggrekagung              0/0       0    0/0            -  -                -
+anggrekampuh              0/0       0    0/0            -  -                -
+anggrekbermartabat        0/0       0    0/0            -  -                -
+anggrekbertuah            0/0       0    0/0            -  -                -
+anggrekberwibawa          0/0       0    0/0            -  -                -
+anggrekbestari            0/0       0    0/0            -  -                -
+anggrekbuana              0/0       0    0/0            -  -                -
+anggrekcahaya             0/0       0    0/0            -  -                -
+anggrekcipta              0/0       0    0/0            -  -                -
+anggrekdharma             0/0       0    0/0            -  -                -
+anggrekindah              8/0       0    0/0            -  2026-12-19 18:09 maks percobaan
+anggrekintan              0/0       0    0/0            -  -                -
+anggrekjaya               0/0       0    0/0            -  -                -
+anggrekkarsa              0/0       0    0/0            -  -                -
+anggrekkarya              0/0       0    0/0            -  -                -
+anggrekkencana            0/0       0    0/0            -  -                -
+anggrekkesuma             0/0       0    0/0            -  -                -
+anggrekkokoh              0/0       0    0/0            -  -                -
+anggrekkusuma             0/0       0    0/0            -  -                -
+anggrekluhur              0/0       0    0/0            -  -                -
+anggrekmahardika          0/0       0    0/0            -  -                -
+anggrekmakmur             0/0       0    0/0            -  -                -
+anggrekmandiri            0/0       0    0/0            -  -                -
+anggrekmantap             0/0       0    0/0            -  -                -
+anggrekmegah              0/0       0    0/0            -  -                -
+anggrekmerdeka            7/0       0    0/0            -  2026-12-19 17:39 maks percobaan
+anggreknagari             5/0       1    1/0            -  2026-12-19 17:53 … try 2: the faucet is busy (capacity fu
+anggreknegara             0/0       0    0/0            -  -                -
+anggreknirwana            0/0       0    0/0            -  -                -
+anggreknusa               0/0       0    0/0            -  -                -
+anggrekperdana            1/0       0    0/0            -  2026-12-18 14:21 tidak ada jawaban (akan retry)
+anggrekperkasa            0/0       0    0/0            -  -                -
+anggrekpermata            0/0       0    0/0            -  -                -
+anggrekpersada            1/0       0    0/0            -  2026-12-18 14:21 tidak ada jawaban (akan retry)
+anggrekpertala            0/0       1    0/0            -  -                -
+anggrekperwira            1/0       0    0/0            -  2026-12-18 14:21 tidak ada jawaban (akan retry)
+anggrekpraja              0/0       0    0/0            -  -                -
+anggrekprima              1/0       0    0/0            -  2026-12-18 14:17 tidak ada jawaban (akan retry)
+anggrekratna              0/0       0    0/0            -  -                -
+anggreksakti              0/0       0    0/0            -  -                -
+anggreksatria             0/0       0    0/0            -  -                -
+anggreksejati             0/0       1    0/0            -  -                -
+anggreksentana            0/0       0    0/0            -  -                -
+anggreksentosa            0/0       0    0/0            -  -                -
+anggreksurya              0/0       0    0/0            -  -                -
+anggrektangguh            0/0       0    0/0            -  -                -
+anggrekteguh              1/0       0    0/0            -  2026-12-18 14:17 tidak ada jawaban (akan retry)
+anggrekunggul             0/0       0    0/0            -  -                -
+anggrekutama              0/0       1    0/0            -  -                -
+anggrekwijaya             0/0       0    0/0            -  -                -
+anggrekwira               0/0       0    0/0            -  -                -
+anggrekyudha              0/0       0    0/0            -  -                -
+anggrekzamrud             0/0       0    0/0            -  -                -
+angkasaabadi              0/0       0    0/0            -  -                -
+angkasaampuh              0/0       0    0/0            -  -                -
+angkasaberdaya            0/0       0    0/0            -  -                -
+angkasaberdikari          0/0       0    0/0            -  -                -
+angkasaberjaya            0/0       0    0/0            -  -                -
+angkasabermartabat        1/0       0    0/0            -  2026-12-18 14:21 tidak ada jawaban (akan retry)
+angkasabertuah            0/0       0    0/0            -  -                -
+angkasaberwibawa          0/0       0    0/0            -  -                -
+angkasabestari            0/0       0    0/0            -  -                -
+angkasabudiman            0/0       0    0/0            -  -                -
+angkasacahaya             0/0       0    0/0            -  -                -
+angkasacipta              0/0       0    0/0            -  -                -
+angkasadelima             0/0       0    0/0            -  -                -
+angkasadharma             0/0       0    0/0            -  -                -
+angkasagemilang           0/0       0    0/0            -  -                -
+angkasaindah              0/0       0    0/0            -  -                -
+angkasaintan             16/0       1    0/0            -  2026-12-19 18:15 maks percobaan
+angkasakarsa              0/0       0    0/0            -  -                -
+angkasakarya              0/0       0    0/0            -  -                -
+angkasakencana            0/0       0    0/0            -  -                -
+angkasakesuma             0/0       0    0/0            -  -                -
+angkasakokoh              0/0       0    0/0            -  -                -
+angkasakusuma             0/0       0    0/0            -  -                -
+angkasaluhur              0/0       0    0/0            -  -                -
+angkasamakmur             0/0       0    0/0            -  -                -
+angkasamandiri            0/0       0    0/0            -  -                -
+angkasamantap             0/0       0    0/0            -  -                -
+angkasamegah              0/0       0    0/0            -  -                -
+angkasamerdeka            0/0       0    0/0            -  -                -
+angkasamulia              0/0       0    0/0            -  -                -
+angkasanagari             0/0       0    0/0            -  -                -
+angkasanegara             0/0       0    0/0            -  -                -
+angkasanirwana            0/0       0    0/0            -  -                -
+angkasanusa               0/0       0    0/0            -  -                -
+angkasaperdana            0/0       0    0/0            -  -                -
+angkasaperkasa            0/0       0    0/0            -  -                -
+angkasapermai             0/0       0    0/0            -  -                -
+angkasapermata            0/0       0    0/0            -  -                -
+angkasapersada            0/0       1    0/0            -  -                -
+angkasapertala            0/0       0    0/0            -  -                -
+angkasaperwira            0/0       0    0/0            -  -                -
+angkasaprima              0/0       0    0/0            -  -                -
+angkasaratna              0/0       0    0/0            -  -                -
+angkasasakti              0/0       0    0/0            -  -                -
+angkasasejati             0/0       0    0/0            -  -                -
+angkasasentana            0/0       0    0/0            -  -                -
+angkasasentosa            0/0       0    0/0            -  -                -
+angkasasurya             20/0       1    0/0            -  2026-12-19 18:16 maks percobaan
+angkasatangguh            0/0       0    0/0            -  -                -
+angkasateguh              0/0       0    0/0            -  -                -
+angkasaunggul             0/0       0    0/0            -  -                -
+angkasautama              0/0       0    0/0            -  -                -
+angkasawira               0/0       0    0/0            -  -                -
+angkasayudha              1/0       1    0/0            -  2026-12-18 14:21 Asking the faucet for the agent grant; w
+angkasazamrud             0/0       1    0/0            -  -                -
+anisa79santoso            0/0       0    0/0            -  -                -
+anisabeat                 0/0       0    0/0            -  -                -
+anisapersija0c            0/0       0    0/0            -  -                -
+anisasaputra71            0/0       0    0/0            -  -                -
+anisatoba                 0/0       0    0/0            -  -                -
+anita64innova             0/0       0    0/0            -  -                -
+anitabeat50               0/0       0    0/0            -  -                -
+anitarinjani74            0/0       0    0/0            -  -                -
+anitawijaya               0/0       0    0/0            -  -                -
+anna17schmidt             0/0       0    0/0            -  -                -
+anna67falke               0/0       0    0/0            -  -                -
+annahamburgd7             0/0       0    0/0            -  -                -
+annamunchen17             0/0       0    0/0            -  -                -
+anoaberdaya               0/0       0    0/0            -  -                -
+anoaberdikari            10/0       0    0/0            -  2026-12-19 17:25 maks percobaan
+anoaberjaya               0/0       0    0/0            -  -                -
+anoabermartabat           0/0       0    0/0            -  -                -
+anoabertuah               0/0       0    0/0            -  -                -
+anoaberwibawa             0/0       0    0/0            -  -                -
+anoabuana                 1/0       0    0/0            -  2026-12-18 14:10 tidak ada jawaban (akan retry)
+anoabudiman               0/0       0    0/0            -  -                -
+anoacahaya                0/0       0    0/0            -  -                -
+anoacemerlang             0/0       0    0/0            -  -                -
+anoacipta                 0/0       0    0/0            -  -                -
+anoadelima                0/0       0    0/0            -  -                -
+anoadewatabenteng         0/0       0    0/0            -  -                -
+anoadewataberdaulat       0/0       1    0/0            -  -                -
+anoadewatacemerlang       0/0       0    0/0            -  -                -
+anoadewatadigdaya         0/0       0    0/0            -  -                -
+anoadewatakencana         0/0       0    0/0            -  -                -
+anoadewataksatria         0/0       0    0/0            -  -                -
+anoadewataluhur           0/0       0    0/0            -  -                -
+anoadewatamahkota         0/0       0    0/0            -  -                -
+anoadewatamakmur          1/0       0    0/0            -  2026-12-18 12:37 … try 3: the faucet is busy (capacity fu
+anoadewatamandraguna      1/0       0    0/0            -  2026-12-19 17:14 … try 12: the faucet is busy (capacity f
+anoadewatamulia           1/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+anoadewatapembina         0/0       1    0/0            -  -                -
+anoadewataperisai         0/0       0    0/0            -  -                -
+anoadewataperkasa         0/0       0    0/0            -  -                -
+anoadewatasejahtera       0/0       0    0/0            -  -                -
+anoadewatasinggasana      0/0       0    0/0            -  -                -
+anoadewatautama           0/0       0    0/0            -  -                -
+anoadharma                0/0       0    0/0            -  -                -
+anoagemilang              0/0       0    0/0            -  -                -
+anoaindah                 0/0       0    0/0            -  -                -
+anoaintan                 0/0       0    0/0            -  -                -
+anoajaya                  0/0       0    0/0            -  -                -
+anoakarsa                 0/0       0    0/0            -  -                -
+anoakencana               0/0       0    0/0            -  -                -
+anoakokoh                 0/0       0    0/0            -  -                -
+anoakusuma                0/0       0    0/0            -  -                -
+anoaluhur                 0/0       0    0/0            -  -                -
+anoamahardika             0/0       0    0/0            -  -                -
+anoamakmur                0/0       0    0/0            -  -                -
+anoamandiri               0/0       0    0/0            -  -                -
+anoamantap                0/0       0    0/0            -  -                -
+anoamegah                 2/0       0    0/0            -  2026-12-18 15:02 … try 1: the faucet is busy (capacity fu
+anoamerdeka               0/0       0    0/0            -  -                -
+anoamulia                 0/0       0    0/0            -  -                -
+anoamustika               0/0       0    0/0            -  -                -
+anoanagari                8/0       1    0/0            -  2026-12-19 18:12 maks percobaan
+anoanegara                0/0       0    0/0            -  -                -
+anoanirwana               0/0       0    0/0            -  -                -
+anoaperdana               0/0       0    0/0            -  -                -
+anoaperkasa               0/0       0    0/0            -  -                -
+anoapermai                0/0       0    0/0            -  -                -
+anoapermata               0/0       0    0/0            -  -                -
+anoapersada               0/0       1    0/0            -  -                -
+anoapertala               0/0       0    0/0            -  -                -
+anoaperwira               1/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+anoapraja                 1/0       0    0/0            -  2026-12-18 14:13 tidak ada jawaban (akan retry)
+anoaprima                 0/0       1    0/0            -  -                -
+anoaratna                 0/0       0    0/0            -  -                -
+anoasakti                 0/0       0    0/0            -  -                -
+anoasatria                1/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+anoasejati                0/0       0    0/0            -  -                -
+anoasentana               0/0       0    0/0            -  -                -
+anoasurya                 0/0       0    0/0            -  -                -
+anoatangguh               0/0       0    0/0            -  -                -
+anoateguh                 0/0       0    0/0            -  -                -
+anoaunggul                0/0       0    0/0            -  -                -
+anoautama                 0/0       0    0/0            -  -                -
+anoawijaya                0/0       0    0/0            -  -                -
+anoawira                  0/0       1    0/0            -  -                -
+anoayudha                 0/0       0    0/0            -  -                -
+antarejaabadi             0/0       0    0/0            -  -                -
+antarejaagung             1/0       0    0/0            -  2026-12-18 14:13 tidak ada jawaban (akan retry)
+antarejaberdaulat         0/0       0    0/0            -  -                -
+antarejaberdikari         0/0       0    0/0            -  -                -
+antarejaberjaya           0/0       0    0/0            -  -                -
+antarejabermartabat       0/0       0    0/0            -  -                -
+antarejabertuah           1/0       0    0/0            -  2026-12-18 14:10 tidak ada jawaban (akan retry)
+antarejabestari           0/0       0    0/0            -  -                -
+antarejabuana             0/0       0    0/0            -  -                -
+antarejabudiman           0/0       0    0/0            -  -                -
+antarejacahaya            0/0       1    0/0            -  -                -
+antarejacemerlang         0/0       0    0/0            -  -                -
+antarejadelima            0/0       0    0/0            -  -                -
+antarejadigdaya           0/0       0    0/0            -  -                -
+antarejagemilang          1/0       0    0/0            -  2026-12-18 14:10 tidak ada jawaban (akan retry)
+antarejaindah             0/0       0    0/0            -  -                -
+antarejaintan             0/0       0    0/0            -  -                -
+antarejajaya              0/0       0    0/0            -  -                -
+antarejakarsa             0/0       0    0/0            -  -                -
+antarejakarya             0/0       0    0/0            -  -                -
+antarejakencana           0/0       0    0/0            -  -                -
+antarejakeris             0/0       0    0/0            -  -                -
+antarejakesuma            0/0       0    0/0            -  -                -
+antarejakokoh             0/0       0    0/0            -  -                -
+antarejaksatria           0/0       0    0/0            -  -                -
+antarejakusuma            0/0       0    0/0            -  -                -
+antarejamahardika         0/0       1    0/0            -  -                -
+antarejamakmur            0/0       0    0/0            -  -                -
+antarejamandiri           0/0       0    0/0            -  -                -
+antarejamandraguna        0/0       0    0/0            -  -                -
+antarejamantap            0/0       0    0/0            -  -                -
+antarejamegah             0/0       0    0/0            -  -                -
+antarejamerdeka           0/0       0    0/0            -  -                -
+antarejamustika           0/0       0    0/0            -  -                -
+antarejanagari            0/0       0    0/0            -  -                -
+antarejanegara            0/0       0    0/0            -  -                -
+antarejanusa              0/0       0    0/0            -  -                -
+antarejapedang            0/0       0    0/0            -  -                -
+antarejaperdana           0/0       0    0/0            -  -                -
+antarejaperkasa           1/0       0    0/0            -  2026-12-18 14:10 tidak ada jawaban (akan retry)
+antarejapermai            0/0       0    0/0            -  -                -
+antarejapermata           0/0       1    0/0            -  -                -
+antarejapersada           0/0       1    0/0            -  -                -
+antarejapertala           0/0       0    0/0            -  -                -
+antarejaperwira           0/0       0    0/0            -  -                -
+antarejapraja             0/0       0    0/0            -  -                -
+antarejaprima             0/0       0    0/0            -  -                -
+antarejaratna             6/0       0    0/0            -  2026-12-19 17:11 maks percobaan
+antarejasakti             0/0       0    0/0            -  -                -
+antarejasatria            0/0       0    0/0            -  -                -
+antarejasejahtera         0/0       0    0/0            -  -                -
+antarejasejati            0/0       0    0/0            -  -                -
+antarejasurya             0/0       0    0/0            -  -                -
+antarejatangguh           1/0       0    0/0            -  2026-12-18 14:13 tidak ada jawaban (akan retry)
+antarejateguh             0/0       0    0/0            -  -                -
+antarejaunggul            0/0       0    0/0            -  -                -
+antarejautama             0/0       0    0/0            -  -                -
+antarejawibawa            0/0       0    0/0            -  -                -
+antarejawijaya            0/0       0    0/0            -  -                -
+antarejawira              0/0       0    0/0            -  -                -
+antarejayudha             1/0       0    0/0            -  2026-12-18 14:13 tidak ada jawaban (akan retry)
+antarejazamrud            0/0       0    0/0            -  -                -
+anton41rhein              2/0       0    0/0            -  2026-12-18 14:17 tidak ada jawaban (akan retry)
+antonbayern83             0/0       0    0/0            -  -                -
+antonerdbeere             0/0       0    0/0            -  -                -
+antonhoffmann             0/0       0    0/0            -  -                -
+antonkirsche8d            0/0       0    0/0            -  -                -
+antonkrause7              0/0       0    0/0            -  -                -
+apexbestari               0/0       0    0/0            -  -                -
+apexbintang               0/0       0    0/0            -  -                -
+apexbradford              0/0       0    0/0            -  -                -
+apexbriggs                0/0       0    0/0            -  -                -
+apexcarrington            0/0       0    0/0            -  -                -
+apexchapman               1/0       0    0/0            -  2026-12-18 10:45 … try 5: the faucet is busy (capacity fu
+apexcheng                 0/0       0    0/0            -  -                -
+apexcrawford              0/0       0    0/0            -  -                -
+apexcross                 0/0       0    0/0            -  -                -
+apexellis                 1/0       0    0/0            -  2026-12-18 07:59 … try 1: the faucet is busy (capacity fu
+apexgemilang              0/0       0    0/0            -  -                -
+apexgoh                   1/0       0    0/0            -  2026-12-18 14:17 tidak ada jawaban (akan retry)
+apexharmoni               0/0       0    0/0            -  -                -
+apexhollis                0/0       0    0/0            -  -                -
+apexlee                   0/0       0    0/0            -  -                -
+apexlim                   0/0       0    0/0            -  -                -
+apexmegah                 1/0       0    0/0            -  2026-12-18 14:14 tidak ada jawaban (akan retry)
+apexmercer                0/0       0    0/0            -  -                -
+apexmontgomery            0/0       0    0/0            -  -                -
+apexmorrison              1/0       1    0/0            -  2026-12-18 10:49 Asking the faucet for the agent grant; w
+apexng                    0/0       0    0/0            -  -                -
+apexpalmer                0/0       0    0/0            -  -                -
+apexpierce                1/0       0    0/0            -  2026-12-18 10:52 … try 1: the faucet is busy (capacity fu
+apexprescott              0/0       0    0/0            -  -                -
+apexsaujana               1/0       0    0/0            -  2026-12-18 08:05 … try 10: the faucet is busy (capacity f
+apexsejahtera             0/0       0    0/0            -  -                -
+apexsentosa               1/0       0    0/0            -  2026-12-18 14:17 tidak ada jawaban (akan retry)
+apexsinclair              0/0       0    0/0            -  -                -
+apexteo                   0/0       0    0/0            -  -                -
+apexthornton              0/0       0    0/0            -  -                -
+apexvance                 0/0       0    0/0            -  -                -
+apexwawasan               0/0       0    0/0            -  -                -
+apexwinchester            1/0       0    0/0            -  2026-12-18 14:17 tidak ada jawaban (akan retry)
+apfelerik                 0/0       0    0/0            -  -                -
+appledaniel               0/0       0    0/0            -  -                -
+appledylan                1/0       0    0/0            -  2026-12-18 14:13 tidak ada jawaban (akan retry)
+appleisabella             0/0       0    0/0            -  -                -
+appleowen                 0/0       0    0/0            -  -                -
+aremalestari              0/0       0    0/0            -  -                -
+aremarina                 0/0       0    0/0            -  -                -
+aremasurya                0/0       0    0/0            -  -                -
+aria92hawk                0/0       0    0/0            -  -                -
+ariabison9f               0/0       0    0/0            -  -                -
+ariablueberry             0/0       0    0/0            -  -                -
+ariacampbell89            0/0       0    0/0            -  -                -
+ariamiami                 0/0       0    0/0            -  -                -
+ariefsaputra07            0/0       0    0/0            -  -                -
+ariefvariod1              0/0       0    0/0            -  -                -
+ariefxenia48              0/0       0    0/0            -  -                -
+ariflestaride             1/0       0    0/0            -  2026-12-18 14:10 tidak ada jawaban (akan retry)
+arifpersib                0/0       0    0/0            -  -                -
+arjunaabadi               1/0       0    0/0            -  2026-12-18 14:20 HTTP 429 | The faucet briefly rate-limit
+arjunaagung               1/0       0    0/0            -  2026-12-18 14:21 tidak ada jawaban (akan retry)
+arjunaampuh               0/0       0    0/0            -  -                -
+arjunabenteng             1/0       0    0/0            -  2026-12-18 11:56 … try 9: the faucet is busy (capacity fu
+arjunaberdaulat           0/0       0    0/0            -  -                -
+arjunaberdaya             1/0       0    0/0            -  2026-12-18 14:10 tidak ada jawaban (akan retry)
+arjunaberjaya             0/0       0    0/0            -  -                -
+arjunabermartabat         0/0       0    0/0            -  -                -
+arjunabertuah             0/0       0    0/0            -  -                -
+arjunaberwibawa           0/0       0    0/0            -  -                -
+arjunabestari             1/0       0    0/0            -  2026-12-18 14:17 tidak ada jawaban (akan retry)
+arjunabuana               1/0       1    0/0            -  2026-12-18 14:17 tidak ada jawaban (akan retry)
+arjunabudiman             0/0       0    0/0            -  -                -
+arjunacahaya              0/0       0    0/0            -  -                -
+arjunacemerlang           0/0       0    0/0            -  -                -
+arjunacipta               0/0       0    0/0            -  -                -
+arjunadelima              0/0       0    0/0            -  -                -
+arjunadharma              0/0       0    0/0            -  -                -
+arjunadigdaya             0/0       0    0/0            -  -                -
+arjunagemilang            0/0       0    0/0            -  -                -
+arjunaindah               0/0       0    0/0            -  -                -
+arjunaintan               0/0       0    0/0            -  -                -
+arjunajaya                1/0       0    0/0            -  2026-12-18 08:57 Asking the faucet for the agent grant; w
+arjunakarya               0/0       0    0/0            -  -                -
+arjunakencana             0/0       0    0/0            -  -                -
+arjunakeris               0/0       0    0/0            -  -                -
+arjunakokoh               0/0       0    0/0            -  -                -
+arjunaksatria             0/0       0    0/0            -  -                -
+arjunakusuma              0/0       0    0/0            -  -                -
+arjunaluhur               0/0       0    0/0            -  -                -
+arjunamakmur              0/0       0    0/0            -  -                -
+arjunamandiri             0/0       0    0/0            -  -                -
+arjunamandraguna          0/0       0    0/0            -  -                -
+arjunamantap              0/0       0    0/0            -  -                -
+arjunamegah               0/0       0    0/0            -  -                -
+arjunamerdeka             0/0       1    0/0            -  -                -
+arjunamulia               0/0       0    0/0            -  -                -
+arjunamustika             0/0       0    0/0            -  -                -
+arjunanagari              0/0       0    0/0            -  -                -
+arjunanirwana             0/0       0    0/0            -  -                -
+arjunapembina             0/0       0    0/0            -  -                -
+arjunaperisai             0/0       0    0/0            -  -                -
+arjunaperkasa             0/0       0    0/0            -  -                -
+arjunapermai              0/0       0    0/0            -  -                -
+arjunapermata             0/0       0    0/0            -  -                -
+arjunapertala             0/0       1    0/0            -  -                -
+arjunaperwira             0/0       0    0/0            -  -                -
+arjunapraja               0/0       1    0/0            -  -                -
+arjunaprima               1/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+arjunaratna               0/0       0    0/0            -  -                -
+arjunasatria              1/0       0    0/0            -  2026-12-18 14:10 tidak ada jawaban (akan retry)
+arjunasejahtera           1/0       0    0/0            -  2026-12-18 14:17 tidak ada jawaban (akan retry)
+arjunasejati              0/0       0    0/0            -  -                -
+arjunasentana             0/0       0    0/0            -  -                -
+arjunasentosa             0/0       0    0/0            -  -                -
+arjunasinggasana          0/0       0    0/0            -  -                -
+arjunasurya               0/0       0    0/0            -  -                -
+arjunatangguh             0/0       0    0/0            -  -                -
+arjunateguh               0/0       0    0/0            -  -                -
+arjunaunggul              0/0       0    0/0            -  -                -
+arjunautama               0/0       0    0/0            -  -                -
+arjunawijaya              0/0       0    0/0            -  -                -
+arjunawira                0/0       0    0/0            -  -                -
+arjunayudha               0/0       0    0/0            -  -                -
+arjunazamrud             17/0       0    0/0            -  2026-12-19 18:11 maks percobaan
+aubrey24broncos           0/0       0    0/0            -  -                -
+aubrey37chiefs            0/0       0    0/0            -  -                -
+aubreyallen               0/0       0    0/0            -  -                -
+aubreyanderson83          1/0       0    0/0            -  2026-12-18 14:14 tidak ada jawaban (akan retry)
+aubreymustangf3           0/0       0    0/0            -  -                -
+aubreyseahawks56          0/0       0    0/0            -  -                -
+aubreywolf                0/0       0    0/0            -  -                -
+aubreyyankees11           0/0       0    0/0            -  -                -
+audifinn                  0/0       0    0/0            -  -                -
+audipaul                  0/0       0    0/0            -  -                -
+auroraabadi               0/0       0    0/0            -  -                -
+auroracahaya              0/0       0    0/0            -  -                -
+auroracemerlang           0/0       0    0/0            -  -                -
+auroragemilang            0/0       0    0/0            -  -                -
+auroragoh                 0/0       1    0/0            -  -                -
+aurorajaya                0/0       0    0/0            -  -                -
+aurorakhoo                0/0       0    0/0            -  -                -
+auroralee                 0/0       0    0/0            -  -                -
+auroramakmur              0/0       0    0/0            -  -                -
+auroramegah               1/0       0    0/0            -  2026-12-18 10:36 … try 11: the faucet is busy (capacity f
+auroramerdeka             0/0       0    0/0            -  -                -
+aurorang                  0/0       0    0/0            -  -                -
+auroraong                 1/0       0    0/0            -  2026-12-18 14:13 tidak ada jawaban (akan retry)
+auroraperdana             1/0       0    0/0            -  2026-12-18 08:03 … try 21: the faucet is busy (capacity f
+aurorasuria               1/0       0    0/0            -  2026-12-18 14:17 tidak ada jawaban (akan retry)
+aurorateo                 0/0       0    0/0            -  -                -
+auroraterbilang           0/0       0    0/0            -  -                -
+auroraunggul              0/0       0    0/0            -  -                -
+aurorawawasan             0/0       0    0/0            -  -                -
+austin22cowboys           0/0       0    0/0            -  -                -
+austinalaska              1/0       0    0/0            -  2026-12-18 10:36 Asking the faucet for the agent grant; w
+austinappled3             0/0       0    0/0            -  -                -
+austincampbell75          0/0       0    0/0            -  -                -
+austinramirez78           0/0       0    0/0            -  -                -
+ava19bronco               1/0       0    0/0            -  2026-12-19 17:17 tidak ada jawaban (akan retry)
+ava44wrangler             0/0       0    0/0            -  -                -
+avabroncos26              0/0       0    0/0            -  -                -
+avahawaii38               0/0       0    0/0            -  -                -
+avamiller7                1/0       0    0/0            -  2026-12-18 14:10 tidak ada jawaban (akan retry)
+avanzaindra               0/0       0    0/0            -  -                -
+avanzakartika             0/0       1    0/0            -  -                -
+avanzawawan               0/0       0    0/0            -  -                -
+avawolf58                 0/0       0    0/0            -  -                -
+avery56corvette           2/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+avery70blueberry          0/0       0    0/0            -  -                -
+avery73viper              0/0       0    0/0            -  -                -
+averycorvette13           1/0       1    0/0            -  2026-12-18 11:39 Asking the faucet for the agent grant; w
+ayuhartono97              0/0       0    0/0            -  -                -
+ayumerapic4               0/0       0    0/0            -  -                -
+ayurambutan15             1/0       0    0/0            -  2026-12-18 08:27 … try 10: the faucet is busy (capacity f
+ayuscoopy                 0/0       0    0/0            -  -                -
+babirusaabadi             0/0       0    0/0            -  -                -
+babirusaagung             0/0       0    0/0            -  -                -
+babirusaampuh             0/0       0    0/0            -  -                -
+babirusaberdaya           0/0       0    0/0            -  -                -
+babirusaberdikari         1/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+babirusaberjaya           0/0       0    0/0            -  -                -
+babirusabertuah           0/0       0    0/0            -  -                -
+babirusaberwibawa         0/0       0    0/0            -  -                -
+babirusabestari           0/0       0    0/0            -  -                -
+babirusabudiman           1/0       0    0/0            -  2026-12-18 14:13 tidak ada jawaban (akan retry)
+babirusacahaya            0/0       0    0/0            -  -                -
+babirusacemerlang         0/0       0    0/0            -  -                -
+babirusacipta             0/0       0    0/0            -  -                -
+babirusadelima            1/0       0    0/0            -  2026-12-18 14:21 tidak ada jawaban (akan retry)
+babirusadharma            0/0       0    0/0            -  -                -
+babirusaindah             0/0       0    0/0            -  -                -
+babirusaintan             0/0       0    0/0            -  -                -
+babirusajaya              0/0       0    0/0            -  -                -
+babirusakarsa             0/0       0    0/0            -  -                -
+babirusakarya             0/0       0    0/0            -  -                -
+babirusakencana           0/0       0    0/0            -  -                -
+babirusakesuma            0/0       0    0/0            -  -                -
+babirusaluhur             1/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+babirusamahardika         0/0       0    0/0            -  -                -
+babirusamakmur            0/0       0    0/0            -  -                -
+babirusamandiri           0/0       0    0/0            -  -                -
+babirusamantap            0/0       0    0/0            -  -                -
+babirusamegah             0/0       0    0/0            -  -                -
+babirusamerdeka           1/0       0    0/0            -  2026-12-18 14:10 tidak ada jawaban (akan retry)
+babirusamulia             0/0       0    0/0            -  -                -
+babirusamustika           0/0       0    0/0            -  -                -
+babirusanagari            0/0       0    0/0            -  -                -
+babirusanirwana           0/0       0    0/0            -  -                -
+babirusanusa              0/0       0    0/0            -  -                -
+babirusaperdana           0/0       0    0/0            -  -                -
+babirusaperkasa           0/0       0    0/0            -  -                -
+babirusapermata           1/0       0    0/0            -  2026-12-18 14:25 tidak ada jawaban (akan retry)
+babirusapersada           0/0       0    0/0            -  -                -
+babirusapertala           0/0       0    0/0            -  -                -
+babirusaperwira           0/0       0    0/0            -  -                -
+babirusapraja             0/0       0    0/0            -  -                -
+babirusaprima             1/0       0    0/0            -  2026-12-18 14:17 tidak ada jawaban (akan retry)
+babirusasakti             0/0       0    0/0            -  -                -
+babirusasatria            1/0       0    0/0            -  2026-12-18 14:17 tidak ada jawaban (akan retry)
+babirusasejati            0/0       0    0/0            -  -                -
+babirusasentana           0/0       0    0/0            -  -                -
+babirusasentosa           0/0       0    0/0            -  -                -
+babirusasurya             0/0       0    0/0            -  -                -
+babirusatangguh           0/0       0    0/0            -  -                -
+babirusateguh             0/0       0    0/0            -  -                -
+babirusaunggul            0/0       0    0/0            -  -                -
+babirusautama             0/0       0    0/0            -  -                -
+babirusawijaya            0/0       0    0/0            -  -                -
+babirusawira              0/0       0    0/0            -  -                -
+babirusazamrud            0/0       0    0/0            -  -                -
+badakabadi                1/0       0    0/0            -  2026-12-18 14:10 tidak ada jawaban (akan retry)

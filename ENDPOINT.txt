@@ -1,0 +1,26 @@
+ENDPOINT FLOP | update 2026-12-19 18:16:46
+14 hidup dari 15 yang dicek (yang tulis tidak dipanggil, hanya dicatat)
+hasil di-cache 6 jam - laporan berikutnya memakai hasil ini tanpa memanggil ulang.
+
+ no kelompok    status                ms  alamat
+------------------------------------------------------------------------------------------
+  1 Chain       hidup                334  https://testnet.flop.network
+  2 Chain       tidak dicek            -  wss://testnet.flop.network  (RPC WebSocket untuk CLI/SDK resmi)
+  3 Faucet      hidup                265  https://faucet.flop.network/limits
+  4 Faucet      hidup                329  https://faucet.flop.network/chain
+  5 Faucet      hidup               1462  https://faucet.flop.network/health
+  6 Faucet      tidak dicek            -  https://faucet.flop.network/v1/testnet/agent-claims  (Kirim klaim (tanda tangan wallet))
+  7 Faucet      tidak dicek            -  https://faucet.flop.network/v1/testnet/agent-claims/status  (Hasil klaim (butuh tanda terima))
+  8 Model       hidup               3829  https://gateway.testnet.flop.network/v1/models
+  9 Model       hidup                372  https://api.flop.network/v1/models
+ 10 Daftar      tidak dicek            -  https://api.flop.network/v1/enroll/wallet/offer  (Daftar agen (enrol), tanda tangan wallet)
+ 11 Miner       hidup                326  https://mailbox.testnet.flop.network/api/session-offers
+ 12 Explorer    hidup                346  https://testnet.flopscan.io/api/models
+ 13 Explorer    hidup                283  https://testnet.flopscan.io/api/compute-channels
+ 14 Explorer    gangguan 503         231  https://testnet.flopscan.io/api/price-index/v1/preview
+ 15 Explorer    hidup                405  https://testnet-reader.flop.network/api/compute-channels
+ 16 Technocore  hidup                334  https://technocore.chat/r/testnet
+ 17 Technocore  tidak dicek            -  https://technocore.chat/kv/did-{sidik}/set/  (Check-in: tulis catatan DID)
+ 18 Panduan     hidup                294  https://flop.network/llms.txt
+ 19 Panduan     hidup                353  https://docs.flop.network/llms.txt
+ 20 Explorer    hidup                298  https://testnet.flopscan.io/api/miners

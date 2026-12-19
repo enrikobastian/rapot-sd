@@ -1,0 +1,27 @@
+RAPOT ANAKSD | update 2026-12-19 18:16:46
+repo ini hanya membaca data lokal (folder faucet & belanja) - tidak memanggil endpoint,
+jadi setelah semua akun punya laporan tidak ada lagi yang perlu dicek ke jaringan.
+
+=== ISI ===
+  poin1/POIN1.txt: ada | DETAIL1.txt: ada | mining1/MINING1.txt: ada
+  poin2/POIN2.txt: ada | DETAIL2.txt: ada | mining2/MINING2.txt: ada
+  poin3/POIN3.txt: ada | DETAIL3.txt: ada | mining3/MINING3.txt: ada
+  poin4/POIN4.txt: ada | DETAIL4.txt: ada | mining4/MINING4.txt: ada
+  poin5/POIN5.txt: ada | DETAIL5.txt: ada | mining5/MINING5.txt: ada
+  poin6/POIN6.txt: ada | DETAIL6.txt: ada | mining6/MINING6.txt: ada
+  poin7/POIN7.txt: ada | DETAIL7.txt: ada | mining7/MINING7.txt: ada
+  poin8/POIN8.txt: ada | DETAIL8.txt: ada | mining8/MINING8.txt: ada
+  poin9/POIN9.txt: ada | DETAIL9.txt: ada | mining9/MINING9.txt: ada
+  poin10/POIN10.txt: ada | DETAIL10.txt: ada | mining10/MINING10.txt: ada
+  poin11/POIN11.txt: ada | DETAIL11.txt: ada | mining11/MINING11.txt: ada
+
+=== GUDANG ===
+  https://github.com/enrikobastian/anaksdrapot/blob/main/GUDANG-LAPORAN.txt
+  https://github.com/enrikobastian/anaksdrapot/blob/main/ENDPOINT.txt
+
+=== CARA BACA ===
+  POINn.txt  peringkat poin 1.000 wallet (klaim x20 + settled x50 + FLOP x5)
+  DETAILn.txt  per akun: klaim brp kali, isi ulang, spend settled, saldo cache
+  MININGn.txt  buku hitung langkah demi langkah (gaya anak sekolah)
+  ENDPOINT.txt  status titik akhir FLOP (hasil cache 6 jam)
+  terakhir disusun: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11
