@@ -1,4 +1,4 @@
-RAPOT ANAKSD | update 2026-12-19 18:16:46
+RAPOT ANAKSD | update 2026-12-19 19:00:44
 repo ini hanya membaca data lokal (folder faucet & belanja) - tidak memanggil endpoint,
 jadi setelah semua akun punya laporan tidak ada lagi yang perlu dicek ke jaringan.
 
@@ -16,8 +16,8 @@ jadi setelah semua akun punya laporan tidak ada lagi yang perlu dicek ke jaringa
   poin11/POIN11.txt: ada | DETAIL11.txt: ada | mining11/MINING11.txt: ada
 
 === GUDANG ===
-  https://github.com/enrikobastian/anaksdrapot/blob/main/GUDANG-LAPORAN.txt
-  https://github.com/enrikobastian/anaksdrapot/blob/main/ENDPOINT.txt
+  https://github.com/enrikobastian/rapot-sd/blob/main/GUDANG-LAPORAN.txt
+  https://github.com/enrikobastian/rapot-sd/blob/main/ENDPOINT.txt
 
 === CARA BACA ===
   POINn.txt  peringkat poin 1.000 wallet (klaim x20 + settled x50 + FLOP x5)

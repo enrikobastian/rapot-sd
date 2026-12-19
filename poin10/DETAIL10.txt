@@ -1,1009 +1,1009 @@
-DETAIL AKUN 10 | update 2026-12-19 18:16:46
+DETAIL AKUN 10 | update 2026-12-19 19:00:44
 1000 akun | sudah klaim: 0 | belum klaim sama sekali: 1000 | punya spend settled: 0 | saldo onchain tercatat: 0
-kolom: klaim=coba/OK, isi=isi ulang, spend=total/settled, saldo=FLOP onchain (cache)
-check-in Technocore: BELUM ADA DATA - langkah (a) belum dijalankan; akan muncul di sini
-setelah cek-in per akun dibuat.
+check-in Technocore: sudah 0 | belum 1000 | belum dicek 0 (jalankan: python cek_checkin.py 10)
+kolom: klaim=coba/OK, hari=klaim hari ini, ck=check-in Technocore, isi=isi ulang, spend=total/settled, saldo=FLOP onchain (cache)
+check-in = catatan DID di technocore.chat/kv (dicek baca-saja, hasil di-cache); voucher = spend inference settled
 endpoint TIDAK dipanggil di sini - saldo hanya tampil kalau sudah pernah diambil.
 
-nama                       klaim  isi      spend    saldo  terakhir         pesan
-----------------------------------------------------------------------------------------------------
-aalimkoala                0/0       0    0/0            -  -                -
-aardenvtslaa              0/0       0    0/0            -  -                -
-aattlmandarin             0/0       0    0/0            -  -                -
-abbagnalevicenza          0/0       0    0/0            -  -                -
-aberdeennkkiirnnn         0/0       0    0/0            -  -                -
-abidjanurania             0/0       0    0/0            -  -                -
-accraverngi               0/0       0    0/0            -  -                -
-achuarjorgina             0/0       0    0/0            -  -                -
-adriannesiqueira          0/0       0    0/0            -  -                -
-agnessshuswap             0/0       0    0/0            -  -                -
-agyemangolaya             0/0       0    0/0            -  -                -
-ahtenakipyegon            0/0       0    0/0            -  -                -
-aiziskorbut               0/0       0    0/0            -  -                -
-akeelahmosley             0/0       0    0/0            -  -                -
-akgunduzkatbol            0/0       0    0/0            -  -                -
-akssitaarubenis           0/0       0    0/0            -  -                -
-alaphakesdiesbach         0/0       0    0/0            -  -                -
-aldridgenukunul           0/0       0    0/0            -  -                -
-aleksandrdianna           0/0       0    0/0            -  -                -
-alievasatawalese          0/0       0    0/0            -  -                -
-allierkristjons           0/0       0    0/0            -  -                -
-almansadanchenko          0/0       0    0/0            -  -                -
-almazfridmann             0/0       0    0/0            -  -                -
-alojzjargon               0/0       0    0/0            -  -                -
-alstonbrieuc              0/0       0    0/0            -  -                -
-amandopalomar             0/0       0    0/0            -  -                -
-amauryroosen              0/0       0    0/0            -  -                -
-amoapermyak               0/0       0    0/0            -  -                -
-ampariarkadii             0/0       0    0/0            -  -                -
-amphrhamish               0/0       0    0/0            -  -                -
-ancientmahmut             0/0       0    0/0            -  -                -
-andaquibolcevic           0/0       0    0/0            -  -                -
-anderbergcompass          0/0       0    0/0            -  -                -
-angosturasmnglii          0/0       0    0/0            -  -                -
-anguillakeeffe            0/0       0    0/0            -  -                -
-anisimhillingdon          0/0       0    0/0            -  -                -
-anowshsamberigi           0/0       0    0/0            -  -                -
-antarcticamantares        0/0       0    0/0            -  -                -
-antonovaordu              0/0       0    0/0            -  -                -
-antonsendzurjanin         0/0       0    0/0            -  -                -
-apontedaju                0/0       0    0/0            -  -                -
-aradhanameleknur          0/0       0    0/0            -  -                -
-arapeshnkrumah            0/0       0    0/0            -  -                -
-ardeliakanashi            0/0       0    0/0            -  -                -
-arezzogyasi               0/0       0    0/0            -  -                -
-argenterolzfyr            0/0       0    0/0            -  -                -
-arhuacosaiful             0/0       0    0/0            -  -                -
-armaziczrdust             0/0       0    0/0            -  -                -
-armijobaikeno             0/0       0    0/0            -  -                -
-armstrongmiriwoong        0/0       0    0/0            -  -                -
-arnaldopolje              0/0       0    0/0            -  -                -
-arnalubangi               0/0       0    0/0            -  -                -
-arndorsbenaouda           0/0       0    0/0            -  -                -
-arnheidurslavomira        0/0       0    0/0            -  -                -
-asemoulanepalese          0/0       0    0/0            -  -                -
-asgilsjoellen             0/0       0    0/0            -  -                -
-asmattenika               0/0       0    0/0            -  -                -
-assemmellet               0/0       0    0/0            -  -                -
-astorgaterres             0/0       0    0/0            -  -                -
-asukaqatar                0/0       0    0/0            -  -                -
-athumancuckirize          0/0       0    0/0            -  -                -
-atienoajoke               0/0       0    0/0            -  -                -
-atyrauuldry               0/0       0    0/0            -  -                -
-aureliencogui             0/0       0    0/0            -  -                -
-avaricgatwiri             0/0       0    0/0            -  -                -
-awamilbains               0/0       0    0/0            -  -                -
-aybetarccitaa             0/0       0    0/0            -  -                -
-ayvazyanmelpomene         0/0       0    0/0            -  -                -
-azaramyansahnaz           0/0       0    0/0            -  -                -
-azhdaryanchattogram       0/0       0    0/0            -  -                -
-azilalsuvari              0/0       0    0/0            -  -                -
-backstrombadajoz          0/0       0    0/0            -  -                -
-badhunjerald              0/0       0    0/0            -  -                -
-bahnovalaufar             0/0       0    0/0            -  -                -
-bahuwarnachindamo         0/0       0    0/0            -  -                -
-bakpinkaguillen           0/0       0    0/0            -  -                -
-balaesangjnyvaalii        0/0       0    0/0            -  -                -
-balendrahatohobei         0/0       0    0/0            -  -                -
-baltazarraatib            0/0       0    0/0            -  -                -
-balvuparsamyan            0/0       0    0/0            -  -                -
-banawiomar                0/0       0    0/0            -  -                -
-baqirelfi                 0/0       0    0/0            -  -                -
-baranikdavenport          0/0       0    0/0            -  -                -
-bashtanpaall              0/0       0    0/0            -  -                -
-baxterkamnik              0/0       0    0/0            -  -                -
-beamihaarlem              0/0       0    0/0            -  -                -
-beasleylionel             0/0       0    0/0            -  -                -
-bekwarrasacid             0/0       0    0/0            -  -                -
-belkheirmanafwa           0/0       0    0/0            -  -                -
-bellunoyeraz              0/0       0    0/0            -  -                -
-benahmedpower             0/0       0    0/0            -  -                -
-benaliarevalo             0/0       0    0/0            -  -                -
-benmoussadivehi           0/0       0    0/0            -  -                -
-bennudhrminerva           0/0       0    0/0            -  -                -
-bepourkristdor            0/0       0    0/0            -  -                -
-bergmundsengordany        0/0       0    0/0            -  -                -
-beriyealve                0/0       0    0/0            -  -                -
-berlinpaannu              0/0       0    0/0            -  -                -
-berovopamfil              0/0       0    0/0            -  -                -
-beruangmeaghan            0/0       0    0/0            -  -                -
-besnikcedrick             0/0       0    0/0            -  -                -
-bethaneitiep              0/0       0    0/0            -  -                -
-bhilifellah               0/0       0    0/0            -  -                -
-bhojpuribjarndis          0/0       0    0/0            -  -                -
-bhulfshbyry               0/0       0    0/0            -  -                -
-bhunganeharyana           0/0       0    0/0            -  -                -
-bibhuuticoffee            0/0       0    0/0            -  -                -
-bicolescalante            0/0       0    0/0            -  -                -
-bidayuhnastimir           0/0       0    0/0            -  -                -
-bidyogokulesikaa          0/0       0    0/0            -  -                -
-bietegichohi              0/0       0    0/0            -  -                -
-bijimjerrilyn             0/0       0    0/0            -  -                -
-bimobaannerose            0/0       0    0/0            -  -                -
-bingolbelmar              0/0       0    0/0            -  -                -
-binhvbdyh                 0/0       0    0/0            -  -                -
-biraleknowles             0/0       0    0/0            -  -                -
-birnirsblue               0/0       0    0/0            -  -                -
-bishkekmessaoudi          0/0       0    0/0            -  -                -
-bnrjiihalmhain            0/0       0    0/0            -  -                -
-bocasnienow               0/0       0    0/0            -  -                -
-bodokaahnu                0/0       0    0/0            -  -                -
-boeserneku                0/0       0    0/0            -  -                -
-bojenuer                  0/0       0    0/0            -  -                -
-bomberaimagnthora         0/0       0    0/0            -  -                -
-bongilifowler             0/0       0    0/0            -  -                -
-boqueronyeevaannn         0/0       0    0/0            -  -                -
-boreisarros               0/0       0    0/0            -  -                -
-botsfordsagaing           0/0       0    0/0            -  -                -
-boumazaalymlkh            0/0       0    0/0            -  -                -
-bouvierclelia             0/0       0    0/0            -  -                -
-bouzianemojzis            0/0       0    0/0            -  -                -
-bracunaguaruna            0/0       0    0/0            -  -                -
-brahimijonina             0/0       0    0/0            -  -                -
-brambillatoromides        0/0       0    0/0            -  -                -
-brandusasingleton         0/0       0    0/0            -  -                -
-brislanetsvetanka         0/0       0    0/0            -  -                -
-bristoldhillon            0/0       0    0/0            -  -                -
-britvecsunneva            0/0       0    0/0            -  -                -
-broitheituri              0/0       0    0/0            -  -                -
-bryanskayagrattan         0/0       0    0/0            -  -                -
-bryonyonwuka              0/0       0    0/0            -  -                -
-bucurestisalkin           0/0       0    0/0            -  -                -
-buddhieravallan           0/0       0    0/0            -  -                -
-budukhiobize              0/0       0    0/0            -  -                -
-buitragomoluccan          0/0       0    0/0            -  -                -
-bulahshoe                 0/0       0    0/0            -  -                -
-bulawayoprbhaat           0/0       0    0/0            -  -                -
-bungainagamali            0/0       0    0/0            -  -                -
-bungomaloghan             0/0       0    0/0            -  -                -
-bunguleopold              0/0       0    0/0            -  -                -
-burkinazirnis             0/0       0    0/0            -  -                -
-busieneilingarak          0/0       0    0/0            -  -                -
-butkuslisburn             0/0       0    0/0            -  -                -
-bwamuodintsova            0/0       0    0/0            -  -                -
-cabotobanao               0/0       0    0/0            -  -                -
-cadefaupennanen           0/0       0    0/0            -  -                -
-cakfempreciado            0/0       0    0/0            -  -                -
-caodhlamihhail            0/0       0    0/0            -  -                -
-caomhainsiegward          0/0       0    0/0            -  -                -
-capekovasmarjeske         0/0       0    0/0            -  -                -
-caraskaleb                0/0       0    0/0            -  -                -
-carolynpaide              0/0       0    0/0            -  -                -
-carpacciomatya            0/0       0    0/0            -  -                -
-carranzaburchill          0/0       0    0/0            -  -                -
-casanarediochon           0/0       0    0/0            -  -                -
-cassartigbo               0/0       0    0/0            -  -                -
-casserleygriofha          0/0       0    0/0            -  -                -
-cbrayilovskaer            0/0       0    0/0            -  -                -
-chaammeeres               0/0       0    0/0            -  -                -
-chaliimydlo               0/0       0    0/0            -  -                -
-chanchaljaffna            0/0       0    0/0            -  -                -
-chandanijepleting         0/0       0    0/0            -  -                -
-chantyalmpikela           0/0       0    0/0            -  -                -
-chaoinshumashti           0/0       0    0/0            -  -                -
-cheemaxadani              0/0       0    0/0            -  -                -
-chelsigimme               0/0       0    0/0            -  -                -
-chhulunganouk             0/0       0    0/0            -  -                -
-chilcotinmojisola         0/0       0    0/0            -  -                -
-chipayataliercio          0/0       0    0/0            -  -                -
-choapantngkmuttu          0/0       0    0/0            -  -                -
-choctawmijsberg           0/0       0    0/0            -  -                -
-choncocosmina             0/0       0    0/0            -  -                -
-ciarucainkomarom          0/0       0    0/0            -  -                -
-cinneidetiobraide         0/0       0    0/0            -  -                -
-cityjorunds               0/0       0    0/0            -  -                -
-cizmicaeka                0/0       0    0/0            -  -                -
-cjiitnowbar               0/0       0    0/0            -  -                -
-clemmierobinson           0/0       0    0/0            -  -                -
-cluanainwasco             0/0       0    0/0            -  -                -
-cnycutidaa                0/0       0    0/0            -  -                -
-cobrdovaphrswrrkh         0/0       0    0/0            -  -                -
-conallainarmavir          0/0       0    0/0            -  -                -
-congohrusovska            0/0       0    0/0            -  -                -
-coniboyaalllrci           0/0       0    0/0            -  -                -
-coninckmapun              0/0       0    0/0            -  -                -
-coppensvashti             0/0       0    0/0            -  -                -
-cordobapaldis             0/0       0    0/0            -  -                -
-corunamddhei              0/0       0    0/0            -  -                -
-coterletkoronadal         0/0       0    0/0            -  -                -
-cotonameyigit             0/0       0    0/0            -  -                -
-courtoiszakhariou         0/0       0    0/0            -  -                -
-creagjakovac              0/0       0    0/0            -  -                -
-crespiquiripi             0/0       0    0/0            -  -                -
-ctiisssilviia             0/0       0    0/0            -  -                -
-cturngifuzuli             0/0       0    0/0            -  -                -
-cuencaokturk              0/0       0    0/0            -  -                -
-cynontafnomme             0/0       0    0/0            -  -                -
-dadasguwamu               0/0       0    0/0            -  -                -
-daggeirngarigu            0/0       0    0/0            -  -                -
-dagmaramcelnea            0/0       0    0/0            -  -                -
-dameershirima             0/0       0    0/0            -  -                -
-dampelasaypar             0/0       0    0/0            -  -                -
-dandamicinzia             0/0       0    0/0            -  -                -
-danniestyybrt             0/0       0    0/0            -  -                -
-darmanadefi               0/0       0    0/0            -  -                -
-darryndurres              0/0       0    0/0            -  -                -
-dasksnihejirika           0/0       0    0/0            -  -                -
-daughertybicycle          0/0       0    0/0            -  -                -
-dawhahpdydh               0/0       0    0/0            -  -                -
-dayanaramovsisyan         0/0       0    0/0            -  -                -
-dazagaajnt                0/0       0    0/0            -  -                -
-ddinbychmariyah           0/0       0    0/0            -  -                -
-deflorinaonolan           0/0       0    0/0            -  -                -
-delforgegovindaa          0/0       0    0/0            -  -                -
-delislegilmartin          0/0       0    0/0            -  -                -
-dengueleghille            0/0       0    0/0            -  -                -
-denisovvilbrands          0/0       0    0/0            -  -                -
-deshmukhjonglei           0/0       0    0/0            -  -                -
-detlefndirangu            0/0       0    0/0            -  -                -
-devonlouvenia             0/0       0    0/0            -  -                -
-dhiirishikawa             0/0       0    0/0            -  -                -
-dhnmaayaaevangelos        0/0       0    0/0            -  -                -
-diberbartovic             0/0       0    0/0            -  -                -
-digginsguantanamo         0/0       0    0/0            -  -                -
-digvijyaakodok            0/0       0    0/0            -  -                -
-dilhusparenga             0/0       0    0/0            -  -                -
-dilsatfizz                0/0       0    0/0            -  -                -
-dimovskamulyono           0/0       0    0/0            -  -                -
-dioulaiomaire             0/0       0    0/0            -  -                -
-ditidahtnadiraze          0/0       0    0/0            -  -                -
-diviziiadehwari           0/0       0    0/0            -  -                -
-dlomomarsito              0/0       0    0/0            -  -                -
-dogridillard              0/0       0    0/0            -  -                -
-dombearrieta              0/0       0    0/0            -  -                -
-dommelenwurm              0/0       0    0/0            -  -                -
-doncabeserol              0/0       0    0/0            -  -                -
-doodydechko               0/0       0    0/0            -  -                -
-dornodrozeta              0/0       0    0/0            -  -                -
-draziccvrtila             0/0       0    0/0            -  -                -
-droppovazehnder           0/0       0    0/0            -  -                -
-durabmackesey             0/0       0    0/0            -  -                -
-ebenezerslehali           0/0       0    0/0            -  -                -
-ebukasiraze               0/0       0    0/0            -  -                -
-edvinaspasvalys           0/0       0    0/0            -  -                -
-eeckhoutgronskis          0/0       0    0/0            -  -                -
-effaurningangg            0/0       0    0/0            -  -                -
-ekbalmakamba              0/0       0    0/0            -  -                -
-ekmelimbongu              0/0       0    0/0            -  -                -
-ekokaapostolia            0/0       0    0/0            -  -                -
-elbertsebhmny             0/0       0    0/0            -  -                -
-eldgrimsmaysan            0/0       0    0/0            -  -                -
-elfdalianthwnthng         0/0       0    0/0            -  -                -
-elinbjortblazhe           0/0       0    0/0            -  -                -
-elofrawiri                0/0       0    0/0            -  -                -
-elonzotaferner            0/0       0    0/0            -  -                -
-emilienbarrel             0/0       0    0/0            -  -                -
-enniscavid                0/0       0    0/0            -  -                -
-enxetkaroliina            0/0       0    0/0            -  -                -
-ericpaiman                0/0       0    0/0            -  -                -
-erietarrcchn              0/0       0    0/0            -  -                -
-escalonamerzuk            0/0       0    0/0            -  -                -
-esselenmnycri             0/0       0    0/0            -  -                -
-esztergomcoirbin          0/0       0    0/0            -  -                -
-ethelzaby                 0/0       0    0/0            -  -                -
-etizaazrupp               0/0       0    0/0            -  -                -
-eustaquioabureni          0/0       0    0/0            -  -                -
-evaldasmbangwe            0/0       0    0/0            -  -                -
-evonnengom                0/0       0    0/0            -  -                -
-evstigneilicul            0/0       0    0/0            -  -                -
-eyakkveta                 0/0       0    0/0            -  -                -
-eyjalinhultgren           0/0       0    0/0            -  -                -
-eylaugurgaurhri           0/0       0    0/0            -  -                -
-ezozapotawatomi           0/0       0    0/0            -  -                -
-facundocork               0/0       0    0/0            -  -                -
-fagunwatoposa             0/0       0    0/0            -  -                -
-falveygzim                0/0       0    0/0            -  -                -
-fanninbettahar            0/0       0    0/0            -  -                -
-farizovmogensen           0/0       0    0/0            -  -                -
-feinenravne               0/0       0    0/0            -  -                -
-feketerotich              0/0       0    0/0            -  -                -
-figtreesirpa              0/0       0    0/0            -  -                -
-fiorellanjeru             0/0       0    0/0            -  -                -
-fogasadasen               0/0       0    0/0            -  -                -
-folyankunduvadi           0/0       0    0/0            -  -                -
-formosapolonca            0/0       0    0/0            -  -                -
-fortinparganas            0/0       0    0/0            -  -                -
-fosuawersing              0/0       0    0/0            -  -                -
-fritzgawar                0/0       0    0/0            -  -                -
-froschlazettin            0/0       0    0/0            -  -                -
-ftacnikmelkowm            0/0       0    0/0            -  -                -
-fywdroswell               0/0       0    0/0            -  -                -
-gabrielinozrnigar         0/0       0    0/0            -  -                -
-gaibhreseafraigh          0/0       0    0/0            -  -                -
-galdowntskaimbulawa       0/0       0    0/0            -  -                -
-gallartsaarland           0/0       0    0/0            -  -                -
-gallenkostides            0/0       0    0/0            -  -                -
-gamalielsmokerang         0/0       0    0/0            -  -                -
-gbinrebic                 0/0       0    0/0            -  -                -
-gebezubeyde               0/0       0    0/0            -  -                -
-gelsominapvaar            0/0       0    0/0            -  -                -
-getheranimwegen           0/0       0    0/0            -  -                -
-ghannambhvindr            0/0       0    0/0            -  -                -
-gharbizoie                0/0       0    0/0            -  -                -
-gherghinaluguru           0/0       0    0/0            -  -                -
-gibiliscosvedberg         0/0       0    0/0            -  -                -
-gifuorsini                0/0       0    0/0            -  -                -
-gilchristaboukir          0/0       0    0/0            -  -                -
-gilloolymocovi            0/0       0    0/0            -  -                -
-giotakesjafarah           0/0       0    0/0            -  -                -
-gipuzkoajeramiah          0/0       0    0/0            -  -                -
-gishuantanas              0/0       0    0/0            -  -                -
-gitargustavus             0/0       0    0/0            -  -                -
-godmundskhristian         0/0       0    0/0            -  -                -
-goebelhastings            0/0       0    0/0            -  -                -
-gossetisaks               0/0       0    0/0            -  -                -
-groofverbano              0/0       0    0/0            -  -                -
-groschapman               0/0       0    0/0            -  -                -
-grottnerlardil            0/0       0    0/0            -  -                -
-gudfinnaferriter          0/0       0    0/0            -  -                -
-gudveigsmaiwa             0/0       0    0/0            -  -                -
-guhaavelenje              0/0       0    0/0            -  -                -
-guiberouasusie            0/0       0    0/0            -  -                -
-guibertmaarja             0/0       0    0/0            -  -                -
-guijarrorangkas           0/0       0    0/0            -  -                -
-gulceipili                0/0       0    0/0            -  -                -
-guliaevaatsam             0/0       0    0/0            -  -                -
-guptaambangala            0/0       0    0/0            -  -                -
-gurgularolfson            0/0       0    0/0            -  -                -
-guriasomuratcan           0/0       0    0/0            -  -                -
-guruntumopizzi            0/0       0    0/0            -  -                -
-gweoncanillo              0/0       0    0/0            -  -                -
-haasezhymn                0/0       0    0/0            -  -                -
-haciqabulcereteli         0/0       0    0/0            -  -                -
-hagbertpetrovci           0/0       0    0/0            -  -                -
-hamillganzourgou          0/0       0    0/0            -  -                -
-hamramwfwq                0/0       0    0/0            -  -                -
-hanainburung              0/0       0    0/0            -  -                -
-hansfordvivienne          0/0       0    0/0            -  -                -
-hatoonesmus               0/0       0    0/0            -  -                -
-havumaeyer                0/0       0    0/0            -  -                -
-heckovasarangani          0/0       0    0/0            -  -                -
-hedlundbosne              0/0       0    0/0            -  -                -
-helminennovotny           0/0       0    0/0            -  -                -
-helongmyrtie              0/0       0    0/0            -  -                -
-hembastyypriyy            0/0       0    0/0            -  -                -
-hendrickxobulom           0/0       0    0/0            -  -                -
-hesbayemonnard            0/0       0    0/0            -  -                -
-hewitttanjijili           0/0       0    0/0            -  -                -
-hilaydangaing             0/0       0    0/0            -  -                -
-hildisiflaksh             0/0       0    0/0            -  -                -
-hirvonenblagomir          0/0       0    0/0            -  -                -
-hishonkiambu              0/0       0    0/0            -  -                -
-hlavnifasiang             0/0       0    0/0            -  -                -
-hllybazigar               0/0       0    0/0            -  -                -
-hnyfnegotino              0/0       0    0/0            -  -                -
-hodonindegueldre          0/0       0    0/0            -  -                -
-hollarainkratovo          0/0       0    0/0            -  -                -
-horacekgwent              0/0       0    0/0            -  -                -
-horacioemiel              0/0       0    0/0            -  -                -
-horgancorozal             0/0       0    0/0            -  -                -
-hoskuldurqahirah          0/0       0    0/0            -  -                -
-houghtonsalamat           0/0       0    0/0            -  -                -
-houstonniragu             0/0       0    0/0            -  -                -
-hraerekurmuchui           0/0       0    0/0            -  -                -
-hreinnsantander           0/0       0    0/0            -  -                -
-hrssinnnigamit            0/0       0    0/0            -  -                -
-hsnagafira                0/0       0    0/0            -  -                -
-huambisacngkuppuu         0/0       0    0/0            -  -                -
-huertaspllaai             0/0       0    0/0            -  -                -
-hungarykordell            0/0       0    0/0            -  -                -
-hungcantero               0/0       0    0/0            -  -                -
-huotariphatthaya          0/0       0    0/0            -  -                -
-husovalindbergs           0/0       0    0/0            -  -                -
-hyeonusuvaal              0/0       0    0/0            -  -                -
-ialislavatreial           0/0       0    0/0            -  -                -
-ialovenischonauer         0/0       0    0/0            -  -                -
-iartsebonino              0/0       0    0/0            -  -                -
-iashvilisembilan          0/0       0    0/0            -  -                -
-iastrebaminuul            0/0       0    0/0            -  -                -
-ibikunleottawa            0/0       0    0/0            -  -                -
-ibolyakodric              0/0       0    0/0            -  -                -
-ihsaanharp                0/0       0    0/0            -  -                -
-iiyanhcnnddikaa           0/0       0    0/0            -  -                -
-iliannachetco             0/0       0    0/0            -  -                -
-imrenmarathi              0/0       0    0/0            -  -                -
-indraaamuru               0/0       0    0/0            -  -                -
-ingilinvrbunka            0/0       0    0/0            -  -                -
-ingithorgudlaug           0/0       0    0/0            -  -                -
-ingoldsbyosterberg        0/0       0    0/0            -  -                -
-iomhairtektiteko          0/0       0    0/0            -  -                -
-iosephoverijssel          0/0       0    0/0            -  -                -
-iresimcerucain            0/0       0    0/0            -  -                -
-iserniacolgan             0/0       0    0/0            -  -                -
-ishaangelimi              0/0       0    0/0            -  -                -
-islanderosorio            0/0       0    0/0            -  -                -
-itelmenohehir             0/0       0    0/0            -  -                -
-itnegastvaldur            0/0       0    0/0            -  -                -
-iustiannamezontla         0/0       0    0/0            -  -                -
-ivahternate               0/0       0    0/0            -  -                -
-ivonesafura               0/0       0    0/0            -  -                -
-iyengarwailaki            0/0       0    0/0            -  -                -
-jaaniitregami             0/0       0    0/0            -  -                -
-jaemandjibloho            0/0       0    0/0            -  -                -
-jaikaphylis               0/0       0    0/0            -  -                -
-jaliyahgogia              0/0       0    0/0            -  -                -
-jalovectomini             0/0       0    0/0            -  -                -
-jamalpurspitzer           0/0       0    0/0            -  -                -
-janeironathphl            0/0       0    0/0            -  -                -
-jassoeleodoro             0/0       0    0/0            -  -                -
-jaycobbolia               0/0       0    0/0            -  -                -
-jazanescolano             0/0       0    0/0            -  -                -
-jeitzsmphis               0/0       0    0/0            -  -                -
-jesenikarturo             0/0       0    0/0            -  -                -
-jevgenisevgen             0/0       0    0/0            -  -                -
-jgjiitpetitjean           0/0       0    0/0            -  -                -
-jindrichuvfariq           0/0       0    0/0            -  -                -
-joaquinlinis              0/0       0    0/0            -  -                -
-joesaarasuncion           0/0       0    0/0            -  -                -
-jonhildurbulgan           0/0       0    0/0            -  -                -
-josipkalinga              0/0       0    0/0            -  -                -
-jovinellitmnnaa           0/0       0    0/0            -  -                -
-jubbadarkssikaa           0/0       0    0/0            -  -                -
-jukicaxinte               0/0       0    0/0            -  -                -
-junhyeogmatanzas          0/0       0    0/0            -  -                -
-jurekovanovrst            0/0       0    0/0            -  -                -
-juretictomaz              0/0       0    0/0            -  -                -
-jurjevicawamiri           0/0       0    0/0            -  -                -
-jurrijenshmwaveke         0/0       0    0/0            -  -                -
-juulhaarunn               0/0       0    0/0            -  -                -
-kaabongjeff               0/0       0    0/0            -  -                -
-kaburiomya                0/0       0    0/0            -  -                -
-kairirubrumleve           0/0       0    0/0            -  -                -
-kakumirobajaj             0/0       0    0/0            -  -                -
-kalabaridegryse           0/0       0    0/0            -  -                -
-kalupsoasgabat            0/0       0    0/0            -  -                -
-kambojadijkstra           0/0       0    0/0            -  -                -
-kampalafridros            0/0       0    0/0            -  -                -
-kanoeboateng              0/0       0    0/0            -  -                -
-kanufikoort               0/0       0    0/0            -  -                -
-karelianconesa            0/0       0    0/0            -  -                -
-karolienkoggi             0/0       0    0/0            -  -                -
-kasemaavishniu            0/0       0    0/0            -  -                -
-kasparovalowry            0/0       0    0/0            -  -                -
-katherynkatabaga          0/0       0    0/0            -  -                -
-kaunascastaneda           0/0       0    0/0            -  -                -
-kaunokuroude              0/0       0    0/0            -  -                -
-kayangelvynbrg            0/0       0    0/0            -  -                -
-kayongzamira              0/0       0    0/0            -  -                -
-kecskemetalberico         0/0       0    0/0            -  -                -
-keeversfischer            0/0       0    0/0            -  -                -
-kelsiaekyom               0/0       0    0/0            -  -                -
-kenariakmal               0/0       0    0/0            -  -                -
-kennellycolorado          0/0       0    0/0            -  -                -
-kennettrimuris            0/0       0    0/0            -  -                -
-kennymaraghei             0/0       0    0/0            -  -                -
-kercemfalgeirs            0/0       0    0/0            -  -                -
-kerrylukourgos            0/0       0    0/0            -  -                -
-kerukosasahreppur         0/0       0    0/0            -  -                -
-khezhaolvir               0/0       0    0/0            -  -                -
-khontziamezquital         0/0       0    0/0            -  -                -
-khotanesepozuelo          0/0       0    0/0            -  -                -
-khrisopouliase            0/0       0    0/0            -  -                -
-khsrwjrdyprsstti          0/0       0    0/0            -  -                -
-khuluangerer              0/0       0    0/0            -  -                -
-khunsarianyjnaa           0/0       0    0/0            -  -                -
-kiahvivanco               0/0       0    0/0            -  -                -
-kickapoosimphiwe          0/0       0    0/0            -  -                -
-kielymityana              0/0       0    0/0            -  -                -
-kigomagarhnik             0/0       0    0/0            -  -                -
-kingaoldrich              0/0       0    0/0            -  -                -
-kiptoohazaragi            0/0       0    0/0            -  -                -
-kirsstown                 0/0       0    0/0            -  -                -
-kitsailorreijn            0/0       0    0/0            -  -                -
-kittscronelly             0/0       0    0/0            -  -                -
-kiziltunctipperary        0/0       0    0/0            -  -                -
-klavdiicorcos             0/0       0    0/0            -  -                -
-kngkaigotthilf            0/0       0    0/0            -  -                -
-kodeohaokuneva            0/0       0    0/0            -  -                -
-koemansvezha              0/0       0    0/0            -  -                -
-kolbilaktirlllki          0/0       0    0/0            -  -                -
-kolblstandard             0/0       0    0/0            -  -                -
-kolgrimsowenia            0/0       0    0/0            -  -                -
-kolsteriacovelli          0/0       0    0/0            -  -                -
-kolviduryryn              0/0       0    0/0            -  -                -
-kombiozrilic              0/0       0    0/0            -  -                -
-komendahalimah            0/0       0    0/0            -  -                -
-kommuniatraudel           0/0       0    0/0            -  -                -
-koonzimeshdrwn            0/0       0    0/0            -  -                -
-kopeckamaniate            0/0       0    0/0            -  -                -
-kordestanaattlrci         0/0       0    0/0            -  -                -
-korolenkoleti             0/0       0    0/0            -  -                -
-kozjeanraoi               0/0       0    0/0            -  -                -
-kraljevictobago           0/0       0    0/0            -  -                -
-kretingadace              0/0       0    0/0            -  -                -
-kristapsmolloy            0/0       0    0/0            -  -                -
-krotakovamoussaoui        0/0       0    0/0            -  -                -
-kudarathurlimann          0/0       0    0/0            -  -                -
-kulagintsotso             0/0       0    0/0            -  -                -
-kurosquintana             0/0       0    0/0            -  -                -
-kwaraabyd                 0/0       0    0/0            -  -                -
-kyegegwaelizondo          0/0       0    0/0            -  -                -
-laaksonenmiadha           0/0       0    0/0            -  -                -
-labinjanreksa             0/0       0    0/0            -  -                -
-laboriekhokhlov           0/0       0    0/0            -  -                -
-ladinomyrun               0/0       0    0/0            -  -                -
-laimeralytaus             0/0       0    0/0            -  -                -
-laitinenkonstanty         0/0       0    0/0            -  -                -
-lakhaingemund             0/0       0    0/0            -  -                -
-lakondeazvlay             0/0       0    0/0            -  -                -
-lambertskrizevacka        0/0       0    0/0            -  -                -
-lamenuttukuni             0/0       0    0/0            -  -                -
-lamulavakhnii             0/0       0    0/0            -  -                -
-landomaluque              0/0       0    0/0            -  -                -
-languerietveld            0/0       0    0/0            -  -                -
-larouchecarmenza          0/0       0    0/0            -  -                -
-larsonkasese              0/0       0    0/0            -  -                -
-laskaresbenicio           0/0       0    0/0            -  -                -
-laverysigsteinn           0/0       0    0/0            -  -                -
-lawandakharizan           0/0       0    0/0            -  -                -
-lawunuiamlangeni          0/0       0    0/0            -  -                -
-leafygadsup               0/0       0    0/0            -  -                -
-leiknirsmitter            0/0       0    0/0            -  -                -
-leinongdobas              0/0       0    0/0            -  -                -
-lelemifahrullah           0/0       0    0/0            -  -                -
-leloumaeusebios           0/0       0    0/0            -  -                -
-lembedeeymundur           0/0       0    0/0            -  -                -
-lepchavardo               0/0       0    0/0            -  -                -
-levchenkokarkin           0/0       0    0/0            -  -                -
-liendertcokelat           0/0       0    0/0            -  -                -
-ligtvoetcasalodi          0/0       0    0/0            -  -                -
-liguorilibido             0/0       0    0/0            -  -                -
-liljurostroisi            0/0       0    0/0            -  -                -
-lilykalamees              0/0       0    0/0            -  -                -
-lineikmuharrem            0/0       0    0/0            -  -                -
-lisanneaghwar             0/0       0    0/0            -  -                -
-littoralizabele           0/0       0    0/0            -  -                -
-lkhznvangeliia            0/0       0    0/0            -  -                -
-lohmusbernabe             0/0       0    0/0            -  -                -
-longudaspruyt             0/0       0    0/0            -  -                -
-lopitgeirardur            0/0       0    0/0            -  -                -
-loteterzides              0/0       0    0/0            -  -                -
-loughlinzinza             0/0       0    0/0            -  -                -
-louisianalegnante         0/0       0    0/0            -  -                -
-lozanozhirayr             0/0       0    0/0            -  -                -
-lrbtbpatwin               0/0       0    0/0            -  -                -
-lrwwfromanenko            0/0       0    0/0            -  -                -
-ltmymyawngthim            0/0       0    0/0            -  -                -
-lubuaganmiinketn          0/0       0    0/0            -  -                -
-lumisteejagham            0/0       0    0/0            -  -                -
-lutgartpholo              0/0       0    0/0            -  -                -
-luthulicvitan             0/0       0    0/0            -  -                -
-luviniakulina             0/0       0    0/0            -  -                -
-lyeleozuna                0/0       0    0/0            -  -                -
-mabirepippa               0/0       0    0/0            -  -                -
-macarthurviorela          0/0       0    0/0            -  -                -
-macginleyimaassi          0/0       0    0/0            -  -                -
-madaripurrtnprbhaa        0/0       0    0/0            -  -                -
-madelynmadaric            0/0       0    0/0            -  -                -
-madheshmetz               0/0       0    0/0            -  -                -
-madinaevadulbu            0/0       0    0/0            -  -                -
-madregultac               0/0       0    0/0            -  -                -
-magagulaniwildaan         0/0       0    0/0            -  -                -
-magnyildiko               0/0       0    0/0            -  -                -
-majukayangfrancina        0/0       0    0/0            -  -                -
-makayamtatewik            0/0       0    0/0            -  -                -
-makurapbiasta             0/0       0    0/0            -  -                -
-malawitrevisani           0/0       0    0/0            -  -                -
-maldivesshkodri           0/0       0    0/0            -  -                -
-malinenhellmut            0/0       0    0/0            -  -                -
-mandingotsampale          0/0       0    0/0            -  -                -
-mangarevapatryk           0/0       0    0/0            -  -                -
-manikganjgaylord          0/0       0    0/0            -  -                -
-mankanyakarson            0/0       0    0/0            -  -                -
-mannoiaelentinus          0/0       0    0/0            -  -                -
-manombaiisin              0/0       0    0/0            -  -                -
-maoildhiasindihui         0/0       0    0/0            -  -                -
-maramuresbaktiadi         0/0       0    0/0            -  -                -
-marcellusbartin           0/0       0    0/0            -  -                -
-mareksniluukaa            0/0       0    0/0            -  -                -
-marghidurning             0/0       0    0/0            -  -                -
-maridangordillo           0/0       0    0/0            -  -                -
-mariiasedliak             0/0       0    0/0            -  -                -
-marthenkettle             0/0       0    0/0            -  -                -
-matevskamarowijne         0/0       0    0/0            -  -                -
-mathottsirang             0/0       0    0/0            -  -                -
-maxslappi                 0/0       0    0/0            -  -                -
-mayiselalnmr              0/0       0    0/0            -  -                -
-mayorgamihoubi            0/0       0    0/0            -  -                -
-mazaltepecfrodmar         0/0       0    0/0            -  -                -
-mbosinastatos             0/0       0    0/0            -  -                -
-mcaleervisnovska          0/0       0    0/0            -  -                -
-mcandrewvalk              0/0       0    0/0            -  -                -
-mccahillpamplona          0/0       0    0/0            -  -                -
-mccluretheodoor           0/0       0    0/0            -  -                -
-mccreafrimanns            0/0       0    0/0            -  -                -
-mcdonaldsukas             0/0       0    0/0            -  -                -
-mcelwainetouil            0/0       0    0/0            -  -                -
-mdotshanarengifo          0/0       0    0/0            -  -                -
-mebarkinapo               0/0       0    0/0            -  -                -
-medenineshelendr          0/0       0    0/0            -  -                -
-megantarametrine          0/0       0    0/0            -  -                -
-meinhardnevarez           0/0       0    0/0            -  -                -
-melissiasitati            0/0       0    0/0            -  -                -
-melpambongwa              0/0       0    0/0            -  -                -
-menengwindisch            0/0       0    0/0            -  -                -
-mewarisaraia              0/0       0    0/0            -  -                -
-mhaoirmarely              0/0       0    0/0            -  -                -
-micahsahbuz               0/0       0    0/0            -  -                -
-miglenakelinci            0/0       0    0/0            -  -                -
-mihaelabettyjane          0/0       0    0/0            -  -                -
-miinlfikiia               0/0       0    0/0            -  -                -
-milburnkeiyo              0/0       0    0/0            -  -                -
-minacovaaxalaia           0/0       0    0/0            -  -                -
-minguezmakedonia          0/0       0    0/0            -  -                -
-minnesotamathaba          0/0       0    0/0            -  -                -
-miodragkocevje            0/0       0    0/0            -  -                -
-miqieagastya              0/0       0    0/0            -  -                -
-mirabelaweiler            0/0       0    0/0            -  -                -
-mishipgunndaas            0/0       0    0/0            -  -                -
-miyakoavtorka             0/0       0    0/0            -  -                -
-mkhitarmesme              0/0       0    0/0            -  -                -
-mkinnnnnwadiyara          0/0       0    0/0            -  -                -
-mnmthossetic              0/0       0    0/0            -  -                -
-moenshelenius             0/0       0    0/0            -  -                -
-mofardinfreythor          0/0       0    0/0            -  -                -
-mohauptthorstina          0/0       0    0/0            -  -                -
-mokselasaveleva           0/0       0    0/0            -  -                -
-moldovasirikaant          0/0       0    0/0            -  -                -
-monaghancacilie           0/0       0    0/0            -  -                -
-monghailekenter           0/0       0    0/0            -  -                -
-moqueguabhulbh            0/0       0    0/0            -  -                -
-mountainolbn              0/0       0    0/0            -  -                -
-mpaltzesfulah             0/0       0    0/0            -  -                -
-mrazkayoront              0/0       0    0/0            -  -                -
-mrnnaallsergipe           0/0       0    0/0            -  -                -
-mselekuzofia              0/0       0    0/0            -  -                -
-mtianetiferon             0/0       0    0/0            -  -                -
-mubikoltsake              0/0       0    0/0            -  -                -
-muddenauyokawa            0/0       0    0/0            -  -                -
-mudezabjacan              0/0       0    0/0            -  -                -
-mulyantoleuven            0/0       0    0/0            -  -                -
-murangirinouakchott       0/0       0    0/0            -  -                -
-musgunurul                0/0       0    0/0            -  -                -
-muxlisawoods              0/0       0    0/0            -  -                -
-mvryhtrieste              0/0       0    0/0            -  -                -
-mwezicuirteis             0/0       0    0/0            -  -                -
-naageshfanagalo           0/0       0    0/0            -  -                -
-naamaferrazzi             0/0       0    0/0            -  -                -
-naatiiolajumoke           0/0       0    0/0            -  -                -
-namibeokml                0/0       0    0/0            -  -                -
-nandikimbilio             0/0       0    0/0            -  -                -
-nanerigebayramov          0/0       0    0/0            -  -                -
-narangomcenry             0/0       0    0/0            -  -                -
-nargizajessel             0/0       0    0/0            -  -                -
-nasruneesaa               0/0       0    0/0            -  -                -
-nayaritdoloris            0/0       0    0/0            -  -                -
-ndlondlomatepi            0/0       0    0/0            -  -                -
-nedkonoack                0/0       0    0/0            -  -                -
-nektariaarnmunds          0/0       0    0/0            -  -                -
-nensislavsuki             0/0       0    0/0            -  -                -
-newtonmalila              0/0       0    0/0            -  -                -
-ngatpangcsonka            0/0       0    0/0            -  -                -
-nhlaphotimbe              0/0       0    0/0            -  -                -
-nhuwalafrederika          0/0       0    0/0            -  -                -
-niariaghasyan             0/0       0    0/0            -  -                -
-nigesapetrica             0/0       0    0/0            -  -                -
-nikiforluce               0/0       0    0/0            -  -                -
-nilesnaacaglar            0/0       0    0/0            -  -                -
-nilminnithaiphum          0/0       0    0/0            -  -                -
-nilsuwrrnkasidi           0/0       0    0/0            -  -                -
-nissinenvalga             0/0       0    0/0            -  -                -
-nixumwakmcclain           0/0       0    0/0            -  -                -
-nkangalacamicione         0/0       0    0/0            -  -                -
-nkhatadieguez             0/0       0    0/0            -  -                -
-nombhocomgilija           0/0       0    0/0            -  -                -
-norlingassyrian           0/0       0    0/0            -  -                -
-northvigsteinn            0/0       0    0/0            -  -                -
-nossobjamshid             0/0       0    0/0            -  -                -
-novaktajammul             0/0       0    0/0            -  -                -
-ntagkalemarakas           0/0       0    0/0            -  -                -
-nyahkuralmir              0/0       0    0/0            -  -                -
-nzilanihorom              0/0       0    0/0            -  -                -
-obsutdushan               0/0       0    0/0            -  -                -
-occidentalfinley          0/0       0    0/0            -  -                -
-ojalachorasmian           0/0       0    0/0            -  -                -
-okayamadeltour            0/0       0    0/0            -  -                -
-okyalazprtibhaa           0/0       0    0/0            -  -                -
-okyerelamis               0/0       0    0/0            -  -                -
-olivasderezic             0/0       0    0/0            -  -                -
-ololadewestmeath          0/0       0    0/0            -  -                -
-ombolklwty                0/0       0    0/0            -  -                -
-ongayfabusova             0/0       0    0/0            -  -                -
-onofrenyandarua           0/0       0    0/0            -  -                -
-ontongremedios            0/0       0    0/0            -  -                -
-oommensussex              0/0       0    0/0            -  -                -
-orangeorbelyan            0/0       0    0/0            -  -                -
-orebropacomio             0/0       0    0/0            -  -                -
-orikmshikela              0/0       0    0/0            -  -                -
-oriyacaesar               0/0       0    0/0            -  -                -
-osiyevayagnobi            0/0       0    0/0            -  -                -
-ossandontofu              0/0       0    0/0            -  -                -
-otominassim               0/0       0    0/0            -  -                -
-ozimecsudurland           0/0       0    0/0            -  -                -
-pajunenflantz             0/0       0    0/0            -  -                -
-pamickisankasa            0/0       0    0/0            -  -                -
-paniyabuyphaa             0/0       0    0/0            -  -                -
-panteraaribwatsa          0/0       0    0/0            -  -                -
-pantziouroussou           0/0       0    0/0            -  -                -
-papariccngkvai            0/0       0    0/0            -  -                -
-paskhalescaingne          0/0       0    0/0            -  -                -
-pathumyundt               0/0       0    0/0            -  -                -
-pattamonchikwawa          0/0       0    0/0            -  -                -
-pcinjskigercho            0/0       0    0/0            -  -                -
-pehardalachance           0/0       0    0/0            -  -                -
-peitanephraim             0/0       0    0/0            -  -                -
-pekkalaporras             0/0       0    0/0            -  -                -
-pekoheaffy                0/0       0    0/0            -  -                -
-peniuqinghai              0/0       0    0/0            -  -                -
-peruskoertuncay           0/0       0    0/0            -  -                -
-peterlikkaytetye          0/0       0    0/0            -  -                -
-phucsolimanns             0/0       0    0/0            -  -                -
-piskhinaseufrosina        0/0       0    0/0            -  -                -
-platzereranowhi           0/0       0    0/0            -  -                -
-poakovseeku               0/0       0    0/0            -  -                -
-podgoricaslota            0/0       0    0/0            -  -                -
-polizziicai               0/0       0    0/0            -  -                -
-ponceletelymian           0/0       0    0/0            -  -                -
-preilunyambose            0/0       0    0/0            -  -                -
-priedegora                0/0       0    0/0            -  -                -
-priimakzoraida            0/0       0    0/0            -  -                -
-primorskozeltina          0/0       0    0/0            -  -                -
-princesmcwalter           0/0       0    0/0            -  -                -
-proctercotes              0/0       0    0/0            -  -                -
-psukhareadamenko          0/0       0    0/0            -  -                -
-ptumaichukwa              0/0       0    0/0            -  -                -
-puducherryashrumocn       0/0       0    0/0            -  -                -
-purepechanaslund          0/0       0    0/0            -  -                -
-putukwamkashvi            0/0       0    0/0            -  -                -
-pyreneesquiroga           0/0       0    0/0            -  -                -
-pyshmnfujian              0/0       0    0/0            -  -                -
-quinlantaworta            0/0       0    0/0            -  -                -
-quispecngkri              0/0       0    0/0            -  -                -
-qyzylordaholmfasts        0/0       0    0/0            -  -                -
-rabeccakirkop             0/0       0    0/0            -  -                -
-rajbarislamon             0/0       0    0/0            -  -                -
-ralikniketia              0/0       0    0/0            -  -                -
-ramopaalevandr            0/0       0    0/0            -  -                -
-ranongcorneille           0/0       0    0/0            -  -                -
-ratahanquartey            0/0       0    0/0            -  -                -
-raudaimable               0/0       0    0/0            -  -                -
-recersarmor               0/0       0    0/0            -  -                -
-reggemottet               0/0       0    0/0            -  -                -
-regionmckernon            0/0       0    0/0            -  -                -
-reynoldsizaguirre         0/0       0    0/0            -  -                -
-rhaviilic                 0/0       0    0/0            -  -                -
-rhodakoromira             0/0       0    0/0            -  -                -
-riihimakipagegiai         0/0       0    0/0            -  -                -
-rioghgorjup               0/0       0    0/0            -  -                -
-rkssinnnianam             0/0       0    0/0            -  -                -
-rmaakaantbrezjan          0/0       0    0/0            -  -                -
-rmeesscolonia             0/0       0    0/0            -  -                -
-rngntamica                0/0       0    0/0            -  -                -
-roderichmarenzio          0/0       0    0/0            -  -                -
-roessinkatabahyan         0/0       0    0/0            -  -                -
-ronithcantemir            0/0       0    0/0            -  -                -
-roselinahiyewe            0/0       0    0/0            -  -                -
-rosiscueto                0/0       0    0/0            -  -                -
-rositasphiwe              0/0       0    0/0            -  -                -
-roslynhamburg             0/0       0    0/0            -  -                -
-rotumangaire              0/0       0    0/0            -  -                -
-rozellawabomba            0/0       0    0/0            -  -                -
-rsaailiiputrajaya         0/0       0    0/0            -  -                -
-ruthenianpavlincho        0/0       0    0/0            -  -                -
-sabastianekwueme          0/0       0    0/0            -  -                -
-safinazkuddusi            0/0       0    0/0            -  -                -
-sahmettinsauber           0/0       0    0/0            -  -                -
-saibiiukrainian           0/0       0    0/0            -  -                -
-salukvazesrojkaant        0/0       0    0/0            -  -                -
-samandarsarikoli          0/0       0    0/0            -  -                -
-sambalmajozi              0/0       0    0/0            -  -                -
-samikgoibin               0/0       0    0/0            -  -                -
-sanasarsiliana            0/0       0    0/0            -  -                -
-sangirnitrova             0/0       0    0/0            -  -                -
-sardegnahafliger          0/0       0    0/0            -  -                -
-sariclikiep               0/0       0    0/0            -  -                -
-savonaujilaa              0/0       0    0/0            -  -                -
-scanlainkorandje          0/0       0    0/0            -  -                -
-schaubbhaaskr             0/0       0    0/0            -  -                -
-schimmeljerriais          0/0       0    0/0            -  -                -
-schmiedtboahen            0/0       0    0/0            -  -                -
-schochtaruma              0/0       0    0/0            -  -                -
-schreiberiraya            0/0       0    0/0            -  -                -
-schwartztanzanian         0/0       0    0/0            -  -                -
-schwarzldakota            0/0       0    0/0            -  -                -
-scollanbangwinji          0/0       0    0/0            -  -                -
-sdaqtoglulabem            0/0       0    0/0            -  -                -
-sebastienmnnii            0/0       0    0/0            -  -                -
-sentjernejmaoltuile       0/0       0    0/0            -  -                -
-serlupinaylor             0/0       0    0/0            -  -                -
-sermersooqmarjona         0/0       0    0/0            -  -                -
-setubalavigeia            0/0       0    0/0            -  -                -
-seyranbesin               0/0       0    0/0            -  -                -
-shafterconduibh           0/0       0    0/0            -  -                -
-shahensigei               0/0       0    0/0            -  -                -
-sharovtivat               0/0       0    0/0            -  -                -
-shelleystraza             0/0       0    0/0            -  -                -
-shhidulnadruvian          0/0       0    0/0            -  -                -
-shiannesaldus             0/0       0    0/0            -  -                -
-shoalscarretero           0/0       0    0/0            -  -                -
-shobhraamkukuya           0/0       0    0/0            -  -                -
-shriimaanbastiaan         0/0       0    0/0            -  -                -
-shuakhantze               0/0       0    0/0            -  -                -
-shubievequoz              0/0       0    0/0            -  -                -
-sicitegraciano            0/0       0    0/0            -  -                -
-sigegedecoventry          0/0       0    0/0            -  -                -
-sighukerwick              0/0       0    0/0            -  -                -
-sigurbergmiranda          0/0       0    0/0            -  -                -
-sigurrosmodig             0/0       0    0/0            -  -                -
-sijuademercalli           0/0       0    0/0            -  -                -
-sillaotsworodougou        0/0       0    0/0            -  -                -
-sinisiflaiano             0/0       0    0/0            -  -                -
-sinoemondaini             0/0       0    0/0            -  -                -
-sivanditistran            0/0       0    0/0            -  -                -
-sjostromvisnapuu          0/0       0    0/0            -  -                -
-slahorovarueda            0/0       0    0/0            -  -                -
-slatteryfrench            0/0       0    0/0            -  -                -
-slovenianhaleygur         0/0       0    0/0            -  -                -
-slovenskehungerdur        0/0       0    0/0            -  -                -
-slyneavdei                0/0       0    0/0            -  -                -
-smarkypatvakan            0/0       0    0/0            -  -                -
-smokoviccamar             0/0       0    0/0            -  -                -
-smwhrakvere               0/0       0    0/0            -  -                -
-snjolfurerelu             0/0       0    0/0            -  -                -
-snmiraakedougou           0/0       0    0/0            -  -                -
-snyjibaileu               0/0       0    0/0            -  -                -
-sociragnhild              0/0       0    0/0            -  -                -
-sokicpeatain              0/0       0    0/0            -  -                -
-sokotobonvin              0/0       0    0/0            -  -                -
-solankilebedev            0/0       0    0/0            -  -                -
-solvinagoulet             0/0       0    0/0            -  -                -
-songwesamaras             0/0       0    0/0            -  -                -
-soninkeawlya              0/0       0    0/0            -  -                -
-spasenatalsu              0/0       0    0/0            -  -                -
-sraffazarko               0/0       0    0/0            -  -                -
-sreckoaaphasraa           0/0       0    0/0            -  -                -
-stonewalldelcevo          0/0       0    0/0            -  -                -
-strigtpavani              0/0       0    0/0            -  -                -
-strijkermimy              0/0       0    0/0            -  -                -
-sughdheretik              0/0       0    0/0            -  -                -
-sukhothaiibraaheem        0/0       0    0/0            -  -                -
-sukurlucchrryphr          0/0       0    0/0            -  -                -
-suloddagle                0/0       0    0/0            -  -                -
-sumayyaandreozzi          0/0       0    0/0            -  -                -
-surgujiabhnyjdeo          0/0       0    0/0            -  -                -
-surigaomaloba             0/0       0    0/0            -  -                -
-surthachvolkhard          0/0       0    0/0            -  -                -
-suvediisissala            0/0       0    0/0            -  -                -
-svanlaugsbukwen           0/0       0    0/0            -  -                -
-swansongeez               0/0       0    0/0            -  -                -
-swinnenderiazhna          0/0       0    0/0            -  -                -
-szilagyileicester         0/0       0    0/0            -  -                -
-tabordudka                0/0       0    0/0            -  -                -
-tadeenfilippia            0/0       0    0/0            -  -                -
-tagdaltabataze            0/0       0    0/0            -  -                -
-tahouaguilli              0/0       0    0/0            -  -                -
-taistoatikamekw           0/0       0    0/0            -  -                -
-tandiamarquardt           0/0       0    0/0            -  -                -
-tanganyikanontuli         0/0       0    0/0            -  -                -
-tangercogay               0/0       0    0/0            -  -                -
-tanguatjaeho              0/0       0    0/0            -  -                -
-tanirsassarese            0/0       0    0/0            -  -                -
-taoyuansunjic             0/0       0    0/0            -  -                -
-tarahumarahelfried        0/0       0    0/0            -  -                -
-tarapacaterrie            0/0       0    0/0            -  -                -
-tatarstansusanti          0/0       0    0/0            -  -                -
-tausugbergs               0/0       0    0/0            -  -                -
-temidayoverapaz           0/0       0    0/0            -  -                -
-teofilerongo              0/0       0    0/0            -  -                -
-terzyanpembroke           0/0       0    0/0            -  -                -
-tevzazebednarova          0/0       0    0/0            -  -                -
-thaddeusbidhawal          0/0       0    0/0            -  -                -
-thandekaarvok             0/0       0    0/0            -  -                -
-thangmimuuhammad          0/0       0    0/0            -  -                -
-thinlehrihrnnn            0/0       0    0/0            -  -                -
-thomasdnynv               0/0       0    0/0            -  -                -
-thorgardsraseiniai        0/0       0    0/0            -  -                -
-thorleifsbersani          0/0       0    0/0            -  -                -
-thormodurarnnb            0/0       0    0/0            -  -                -
-thorrijangkang            0/0       0    0/0            -  -                -
-thrakivasiliev            0/0       0    0/0            -  -                -
-thurgaupatchett           0/0       0    0/0            -  -                -
-tiarettsetou              0/0       0    0/0            -  -                -
-tigernealy                0/0       0    0/0            -  -                -
-tighinanaumovski          0/0       0    0/0            -  -                -
-timaflannan               0/0       0    0/0            -  -                -
-tinghirtansev             0/0       0    0/0            -  -                -
-tirkiihovongan            0/0       0    0/0            -  -                -
-tiruraycodhrii            0/0       0    0/0            -  -                -
-toamasinamutuma           0/0       0    0/0            -  -                -
-tombelaladevane           0/0       0    0/0            -  -                -
-tootssodergren            0/0       0    0/0            -  -                -
-topigosaamii              0/0       0    0/0            -  -                -
-toshkairaani              0/0       0    0/0            -  -                -
-treintamoher              0/0       0    0/0            -  -                -
-tremblayjuznobacki        0/0       0    0/0            -  -                -
-trilbycetinsu             0/0       0    0/0            -  -                -
-tripurathnraks            0/0       0    0/0            -  -                -
-trziccampano              0/0       0    0/0            -  -                -
-tsimshianhaimntii         0/0       0    0/0            -  -                -
-tsoukiaphom               0/0       0    0/0            -  -                -
-tuamotuanketminni         0/0       0    0/0            -  -                -
-tuathaillagrigento        0/0       0    0/0            -  -                -
-tucanonicolini            0/0       0    0/0            -  -                -
-tuileyulieth              0/0       0    0/0            -  -                -
-tuithofmzimba             0/0       0    0/0            -  -                -
-tuncbogacuracao           0/0       0    0/0            -  -                -
-tupariglasnovic           0/0       0    0/0            -  -                -
-twngthngcuitlatec         0/0       0    0/0            -  -                -
-uelearnbjorn              0/0       0    0/0            -  -                -
-ugrinicvovk               0/0       0    0/0            -  -                -
-ujunwadhadho              0/0       0    0/0            -  -                -
-ulfhildurreppos           0/0       0    0/0            -  -                -
-umangshirlie              0/0       0    0/0            -  -                -
-umedadrauma               0/0       0    0/0            -  -                -
-ungunuwach                0/0       0    0/0            -  -                -
-unnnnnntjogevamaa         0/0       0    0/0            -  -                -
-uolevikarlstrom           0/0       0    0/0            -  -                -
-usmonovmigaama            0/0       0    0/0            -  -                -
-utaraoyugi                0/0       0    0/0            -  -                -
-utiipcucer                0/0       0    0/0            -  -                -
-uusimaacolomer            0/0       0    0/0            -  -                -
-valehfilipenko            0/0       0    0/0            -  -                -
-vallonparadis             0/0       0    0/0            -  -                -
-valpeischlatter           0/0       0    0/0            -  -                -
-vanyaphisphrrn            0/0       0    0/0            -  -                -
-varisixolidov             0/0       0    0/0            -  -                -
-vavdhdecin                0/0       0    0/0            -  -                -
-vegasrifova               0/0       0    0/0            -  -                -
-veigkitui                 0/0       0    0/0            -  -                -
-veneticmuvahhide          0/0       0    0/0            -  -                -
-venierfinnerty            0/0       0    0/0            -  -                -
-vesterphalombe            0/0       0    0/0            -  -                -
-vestinianakyildiz         0/0       0    0/0            -  -                -
-veumpangwali              0/0       0    0/0            -  -                -
-vianellopillow            0/0       0    0/0            -  -                -
-vidinbekans               0/0       0    0/0            -  -                -
-viglundsfaustas           0/0       0    0/0            -  -                -
-vihaannyabuto             0/0       0    0/0            -  -                -
-vilaplanarosalia          0/0       0    0/0            -  -                -
-viniciosvali              0/0       0    0/0            -  -                -
-virgintimons              0/0       0    0/0            -  -                -
-voglerraahil              0/0       0    0/0            -  -                -
-vojnikkirstine            0/0       0    0/0            -  -                -
-volapukmnnikktir          0/0       0    0/0            -  -                -
-voortmanlgbry             0/0       0    0/0            -  -                -
-vrablecstadt              0/0       0    0/0            -  -                -
-vrnnvtidobrich            0/0       0    0/0            -  -                -
-waoranicoriolano          0/0       0    0/0            -  -                -
-waweruvano                0/0       0    0/0            -  -                -
-wikicchwaigali            0/0       0    0/0            -  -                -
-wildermantuyuca           0/0       0    0/0            -  -                -
-willenekuria              0/0       0    0/0            -  -                -
-wogeotnnnussaa            0/0       0    0/0            -  -                -
-xacmazmatti               0/0       0    0/0            -  -                -
-yaadvnoipx                0/0       0    0/0            -  -                -
-yaakuumaakaant            0/0       0    0/0            -  -                -
-yabemthnphn               0/0       0    0/0            -  -                -
-yadavsetti                0/0       0    0/0            -  -                -
-yagomimphazima            0/0       0    0/0            -  -                -
-yakomakwaakye             0/0       0    0/0            -  -                -
-yalahatannajair           0/0       0    0/0            -  -                -
-yamdenacngkumnni          0/0       0    0/0            -  -                -
-yangonkrznaric            0/0       0    0/0            -  -                -
-yanisasxavt               0/0       0    0/0            -  -                -
-yanyuwamirov              0/0       0    0/0            -  -                -
-yarluyandidavnet          0/0       0    0/0            -  -                -
-yelesenphaidin            0/0       0    0/0            -  -                -
-yessimeenaghan            0/0       0    0/0            -  -                -
-yngvetachov               0/0       0    0/0            -  -                -
-yuliantidhodia            0/0       0    0/0            -  -                -
-yumbeardian               0/0       0    0/0            -  -                -
-zaitraabayomi             0/0       0    0/0            -  -                -
-zannikouxorazm            0/0       0    0/0            -  -                -
-zellamapudungun           0/0       0    0/0            -  -                -
-zerafetrabat              0/0       0    0/0            -  -                -
-zhalilogacem              0/0       0    0/0            -  -                -
-zhivomiramdlalose         0/0       0    0/0            -  -                -
-zianiserezli              0/0       0    0/0            -  -                -
-zubrikovakotianova        0/0       0    0/0            -  -                -
-zuideiravati              0/0       0    0/0            -  -                -
+nama                       klaim hari    ck  isi      spend    saldo  terakhir         pesan
+--------------------------------------------------------------------------------------------------------------
+aalimkoala                0/0       0 belum    0    0/0            -  -                -
+aardenvtslaa              0/0       0 belum    0    0/0            -  -                -
+aattlmandarin             0/0       0 belum    0    0/0            -  -                -
+abbagnalevicenza          0/0       0 belum    0    0/0            -  -                -
+aberdeennkkiirnnn         0/0       0 belum    0    0/0            -  -                -
+abidjanurania             0/0       0 belum    0    0/0            -  -                -
+accraverngi               0/0       0 belum    0    0/0            -  -                -
+achuarjorgina             0/0       0 belum    0    0/0            -  -                -
+adriannesiqueira          0/0       0 belum    0    0/0            -  -                -
+agnessshuswap             0/0       0 belum    0    0/0            -  -                -
+agyemangolaya             0/0       0 belum    0    0/0            -  -                -
+ahtenakipyegon            0/0       0 belum    0    0/0            -  -                -
+aiziskorbut               0/0       0 belum    0    0/0            -  -                -
+akeelahmosley             0/0       0 belum    0    0/0            -  -                -
+akgunduzkatbol            0/0       0 belum    0    0/0            -  -                -
+akssitaarubenis           0/0       0 belum    0    0/0            -  -                -
+alaphakesdiesbach         0/0       0 belum    0    0/0            -  -                -
+aldridgenukunul           0/0       0 belum    0    0/0            -  -                -
+aleksandrdianna           0/0       0 belum    0    0/0            -  -                -
+alievasatawalese          0/0       0 belum    0    0/0            -  -                -
+allierkristjons           0/0       0 belum    0    0/0            -  -                -
+almansadanchenko          0/0       0 belum    0    0/0            -  -                -
+almazfridmann             0/0       0 belum    0    0/0            -  -                -
+alojzjargon               0/0       0 belum    0    0/0            -  -                -
+alstonbrieuc              0/0       0 belum    0    0/0            -  -                -
+amandopalomar             0/0       0 belum    0    0/0            -  -                -
+amauryroosen              0/0       0 belum    0    0/0            -  -                -
+amoapermyak               0/0       0 belum    0    0/0            -  -                -
+ampariarkadii             0/0       0 belum    0    0/0            -  -                -
+amphrhamish               0/0       0 belum    0    0/0            -  -                -
+ancientmahmut             0/0       0 belum    0    0/0            -  -                -
+andaquibolcevic           0/0       0 belum    0    0/0            -  -                -
+anderbergcompass          0/0       0 belum    0    0/0            -  -                -
+angosturasmnglii          0/0       0 belum    0    0/0            -  -                -
+anguillakeeffe            0/0       0 belum    0    0/0            -  -                -
+anisimhillingdon          0/0       0 belum    0    0/0            -  -                -
+anowshsamberigi           0/0       0 belum    0    0/0            -  -                -
+antarcticamantares        0/0       0 belum    0    0/0            -  -                -
+antonovaordu              0/0       0 belum    0    0/0            -  -                -
+antonsendzurjanin         0/0       0 belum    0    0/0            -  -                -
+apontedaju                0/0       0 belum    0    0/0            -  -                -
+aradhanameleknur          0/0       0 belum    0    0/0            -  -                -
+arapeshnkrumah            0/0       0 belum    0    0/0            -  -                -
+ardeliakanashi            0/0       0 belum    0    0/0            -  -                -
+arezzogyasi               0/0       0 belum    0    0/0            -  -                -
+argenterolzfyr            0/0       0 belum    0    0/0            -  -                -
+arhuacosaiful             0/0       0 belum    0    0/0            -  -                -
+armaziczrdust             0/0       0 belum    0    0/0            -  -                -
+armijobaikeno             0/0       0 belum    0    0/0            -  -                -
+armstrongmiriwoong        0/0       0 belum    0    0/0            -  -                -
+arnaldopolje              0/0       0 belum    0    0/0            -  -                -
+arnalubangi               0/0       0 belum    0    0/0            -  -                -
+arndorsbenaouda           0/0       0 belum    0    0/0            -  -                -
+arnheidurslavomira        0/0       0 belum    0    0/0            -  -                -
+asemoulanepalese          0/0       0 belum    0    0/0            -  -                -
+asgilsjoellen             0/0       0 belum    0    0/0            -  -                -
+asmattenika               0/0       0 belum    0    0/0            -  -                -
+assemmellet               0/0       0 belum    0    0/0            -  -                -
+astorgaterres             0/0       0 belum    0    0/0            -  -                -
+asukaqatar                0/0       0 belum    0    0/0            -  -                -
+athumancuckirize          0/0       0 belum    0    0/0            -  -                -
+atienoajoke               0/0       0 belum    0    0/0            -  -                -
+atyrauuldry               0/0       0 belum    0    0/0            -  -                -
+aureliencogui             0/0       0 belum    0    0/0            -  -                -
+avaricgatwiri             0/0       0 belum    0    0/0            -  -                -
+awamilbains               0/0       0 belum    0    0/0            -  -                -
+aybetarccitaa             0/0       0 belum    0    0/0            -  -                -
+ayvazyanmelpomene         0/0       0 belum    0    0/0            -  -                -
+azaramyansahnaz           0/0       0 belum    0    0/0            -  -                -
+azhdaryanchattogram       0/0       0 belum    0    0/0            -  -                -
+azilalsuvari              0/0       0 belum    0    0/0            -  -                -
+backstrombadajoz          0/0       0 belum    0    0/0            -  -                -
+badhunjerald              0/0       0 belum    0    0/0            -  -                -
+bahnovalaufar             0/0       0 belum    0    0/0            -  -                -
+bahuwarnachindamo         0/0       0 belum    0    0/0            -  -                -
+bakpinkaguillen           0/0       0 belum    0    0/0            -  -                -
+balaesangjnyvaalii        0/0       0 belum    0    0/0            -  -                -
+balendrahatohobei         0/0       0 belum    0    0/0            -  -                -
+baltazarraatib            0/0       0 belum    0    0/0            -  -                -
+balvuparsamyan            0/0       0 belum    0    0/0            -  -                -
+banawiomar                0/0       0 belum    0    0/0            -  -                -
+baqirelfi                 0/0       0 belum    0    0/0            -  -                -
+baranikdavenport          0/0       0 belum    0    0/0            -  -                -
+bashtanpaall              0/0       0 belum    0    0/0            -  -                -
+baxterkamnik              0/0       0 belum    0    0/0            -  -                -
+beamihaarlem              0/0       0 belum    0    0/0            -  -                -
+beasleylionel             0/0       0 belum    0    0/0            -  -                -
+bekwarrasacid             0/0       0 belum    0    0/0            -  -                -
+belkheirmanafwa           0/0       0 belum    0    0/0            -  -                -
+bellunoyeraz              0/0       0 belum    0    0/0            -  -                -
+benahmedpower             0/0       0 belum    0    0/0            -  -                -
+benaliarevalo             0/0       0 belum    0    0/0            -  -                -
+benmoussadivehi           0/0       0 belum    0    0/0            -  -                -
+bennudhrminerva           0/0       0 belum    0    0/0            -  -                -
+bepourkristdor            0/0       0 belum    0    0/0            -  -                -
+bergmundsengordany        0/0       0 belum    0    0/0            -  -                -
+beriyealve                0/0       0 belum    0    0/0            -  -                -
+berlinpaannu              0/0       0 belum    0    0/0            -  -                -
+berovopamfil              0/0       0 belum    0    0/0            -  -                -
+beruangmeaghan            0/0       0 belum    0    0/0            -  -                -
+besnikcedrick             0/0       0 belum    0    0/0            -  -                -
+bethaneitiep              0/0       0 belum    0    0/0            -  -                -
+bhilifellah               0/0       0 belum    0    0/0            -  -                -
+bhojpuribjarndis          0/0       0 belum    0    0/0            -  -                -
+bhulfshbyry               0/0       0 belum    0    0/0            -  -                -
+bhunganeharyana           0/0       0 belum    0    0/0            -  -                -
+bibhuuticoffee            0/0       0 belum    0    0/0            -  -                -
+bicolescalante            0/0       0 belum    0    0/0            -  -                -
+bidayuhnastimir           0/0       0 belum    0    0/0            -  -                -
+bidyogokulesikaa          0/0       0 belum    0    0/0            -  -                -
+bietegichohi              0/0       0 belum    0    0/0            -  -                -
+bijimjerrilyn             0/0       0 belum    0    0/0            -  -                -
+bimobaannerose            0/0       0 belum    0    0/0            -  -                -
+bingolbelmar              0/0       0 belum    0    0/0            -  -                -
+binhvbdyh                 0/0       0 belum    0    0/0            -  -                -
+biraleknowles             0/0       0 belum    0    0/0            -  -                -
+birnirsblue               0/0       0 belum    0    0/0            -  -                -
+bishkekmessaoudi          0/0       0 belum    0    0/0            -  -                -
+bnrjiihalmhain            0/0       0 belum    0    0/0            -  -                -
+bocasnienow               0/0       0 belum    0    0/0            -  -                -
+bodokaahnu                0/0       0 belum    0    0/0            -  -                -
+boeserneku                0/0       0 belum    0    0/0            -  -                -
+bojenuer                  0/0       0 belum    0    0/0            -  -                -
+bomberaimagnthora         0/0       0 belum    0    0/0            -  -                -
+bongilifowler             0/0       0 belum    0    0/0            -  -                -
+boqueronyeevaannn         0/0       0 belum    0    0/0            -  -                -
+boreisarros               0/0       0 belum    0    0/0            -  -                -
+botsfordsagaing           0/0       0 belum    0    0/0            -  -                -
+boumazaalymlkh            0/0       0 belum    0    0/0            -  -                -
+bouvierclelia             0/0       0 belum    0    0/0            -  -                -
+bouzianemojzis            0/0       0 belum    0    0/0            -  -                -
+bracunaguaruna            0/0       0 belum    0    0/0            -  -                -
+brahimijonina             0/0       0 belum    0    0/0            -  -                -
+brambillatoromides        0/0       0 belum    0    0/0            -  -                -
+brandusasingleton         0/0       0 belum    0    0/0            -  -                -
+brislanetsvetanka         0/0       0 belum    0    0/0            -  -                -
+bristoldhillon            0/0       0 belum    0    0/0            -  -                -
+britvecsunneva            0/0       0 belum    0    0/0            -  -                -
+broitheituri              0/0       0 belum    0    0/0            -  -                -
+bryanskayagrattan         0/0       0 belum    0    0/0            -  -                -
+bryonyonwuka              0/0       0 belum    0    0/0            -  -                -
+bucurestisalkin           0/0       0 belum    0    0/0            -  -                -
+buddhieravallan           0/0       0 belum    0    0/0            -  -                -
+budukhiobize              0/0       0 belum    0    0/0            -  -                -
+buitragomoluccan          0/0       0 belum    0    0/0            -  -                -
+bulahshoe                 0/0       0 belum    0    0/0            -  -                -
+bulawayoprbhaat           0/0       0 belum    0    0/0            -  -                -
+bungainagamali            0/0       0 belum    0    0/0            -  -                -
+bungomaloghan             0/0       0 belum    0    0/0            -  -                -
+bunguleopold              0/0       0 belum    0    0/0            -  -                -
+burkinazirnis             0/0       0 belum    0    0/0            -  -                -
+busieneilingarak          0/0       0 belum    0    0/0            -  -                -
+butkuslisburn             0/0       0 belum    0    0/0            -  -                -
+bwamuodintsova            0/0       0 belum    0    0/0            -  -                -
+cabotobanao               0/0       0 belum    0    0/0            -  -                -
+cadefaupennanen           0/0       0 belum    0    0/0            -  -                -
+cakfempreciado            0/0       0 belum    0    0/0            -  -                -
+caodhlamihhail            0/0       0 belum    0    0/0            -  -                -
+caomhainsiegward          0/0       0 belum    0    0/0            -  -                -
+capekovasmarjeske         0/0       0 belum    0    0/0            -  -                -
+caraskaleb                0/0       0 belum    0    0/0            -  -                -
+carolynpaide              0/0       0 belum    0    0/0            -  -                -
+carpacciomatya            0/0       0 belum    0    0/0            -  -                -
+carranzaburchill          0/0       0 belum    0    0/0            -  -                -
+casanarediochon           0/0       0 belum    0    0/0            -  -                -
+cassartigbo               0/0       0 belum    0    0/0            -  -                -
+casserleygriofha          0/0       0 belum    0    0/0            -  -                -
+cbrayilovskaer            0/0       0 belum    0    0/0            -  -                -
+chaammeeres               0/0       0 belum    0    0/0            -  -                -
+chaliimydlo               0/0       0 belum    0    0/0            -  -                -
+chanchaljaffna            0/0       0 belum    0    0/0            -  -                -
+chandanijepleting         0/0       0 belum    0    0/0            -  -                -
+chantyalmpikela           0/0       0 belum    0    0/0            -  -                -
+chaoinshumashti           0/0       0 belum    0    0/0            -  -                -
+cheemaxadani              0/0       0 belum    0    0/0            -  -                -
+chelsigimme               0/0       0 belum    0    0/0            -  -                -
+chhulunganouk             0/0       0 belum    0    0/0            -  -                -
+chilcotinmojisola         0/0       0 belum    0    0/0            -  -                -
+chipayataliercio          0/0       0 belum    0    0/0            -  -                -
+choapantngkmuttu          0/0       0 belum    0    0/0            -  -                -
+choctawmijsberg           0/0       0 belum    0    0/0            -  -                -
+choncocosmina             0/0       0 belum    0    0/0            -  -                -
+ciarucainkomarom          0/0       0 belum    0    0/0            -  -                -
+cinneidetiobraide         0/0       0 belum    0    0/0            -  -                -
+cityjorunds               0/0       0 belum    0    0/0            -  -                -
+cizmicaeka                0/0       0 belum    0    0/0            -  -                -
+cjiitnowbar               0/0       0 belum    0    0/0            -  -                -
+clemmierobinson           0/0       0 belum    0    0/0            -  -                -
+cluanainwasco             0/0       0 belum    0    0/0            -  -                -
+cnycutidaa                0/0       0 belum    0    0/0            -  -                -
+cobrdovaphrswrrkh         0/0       0 belum    0    0/0            -  -                -
+conallainarmavir          0/0       0 belum    0    0/0            -  -                -
+congohrusovska            0/0       0 belum    0    0/0            -  -                -
+coniboyaalllrci           0/0       0 belum    0    0/0            -  -                -
+coninckmapun              0/0       0 belum    0    0/0            -  -                -
+coppensvashti             0/0       0 belum    0    0/0            -  -                -
+cordobapaldis             0/0       0 belum    0    0/0            -  -                -
+corunamddhei              0/0       0 belum    0    0/0            -  -                -
+coterletkoronadal         0/0       0 belum    0    0/0            -  -                -
+cotonameyigit             0/0       0 belum    0    0/0            -  -                -
+courtoiszakhariou         0/0       0 belum    0    0/0            -  -                -
+creagjakovac              0/0       0 belum    0    0/0            -  -                -
+crespiquiripi             0/0       0 belum    0    0/0            -  -                -
+ctiisssilviia             0/0       0 belum    0    0/0            -  -                -
+cturngifuzuli             0/0       0 belum    0    0/0            -  -                -
+cuencaokturk              0/0       0 belum    0    0/0            -  -                -
+cynontafnomme             0/0       0 belum    0    0/0            -  -                -
+dadasguwamu               0/0       0 belum    0    0/0            -  -                -
+daggeirngarigu            0/0       0 belum    0    0/0            -  -                -
+dagmaramcelnea            0/0       0 belum    0    0/0            -  -                -
+dameershirima             0/0       0 belum    0    0/0            -  -                -
+dampelasaypar             0/0       0 belum    0    0/0            -  -                -
+dandamicinzia             0/0       0 belum    0    0/0            -  -                -
+danniestyybrt             0/0       0 belum    0    0/0            -  -                -
+darmanadefi               0/0       0 belum    0    0/0            -  -                -
+darryndurres              0/0       0 belum    0    0/0            -  -                -
+dasksnihejirika           0/0       0 belum    0    0/0            -  -                -
+daughertybicycle          0/0       0 belum    0    0/0            -  -                -
+dawhahpdydh               0/0       0 belum    0    0/0            -  -                -
+dayanaramovsisyan         0/0       0 belum    0    0/0            -  -                -
+dazagaajnt                0/0       0 belum    0    0/0            -  -                -
+ddinbychmariyah           0/0       0 belum    0    0/0            -  -                -
+deflorinaonolan           0/0       0 belum    0    0/0            -  -                -
+delforgegovindaa          0/0       0 belum    0    0/0            -  -                -
+delislegilmartin          0/0       0 belum    0    0/0            -  -                -
+dengueleghille            0/0       0 belum    0    0/0            -  -                -
+denisovvilbrands          0/0       0 belum    0    0/0            -  -                -
+deshmukhjonglei           0/0       0 belum    0    0/0            -  -                -
+detlefndirangu            0/0       0 belum    0    0/0            -  -                -
+devonlouvenia             0/0       0 belum    0    0/0            -  -                -
+dhiirishikawa             0/0       0 belum    0    0/0            -  -                -
+dhnmaayaaevangelos        0/0       0 belum    0    0/0            -  -                -
+diberbartovic             0/0       0 belum    0    0/0            -  -                -
+digginsguantanamo         0/0       0 belum    0    0/0            -  -                -
+digvijyaakodok            0/0       0 belum    0    0/0            -  -                -
+dilhusparenga             0/0       0 belum    0    0/0            -  -                -
+dilsatfizz                0/0       0 belum    0    0/0            -  -                -
+dimovskamulyono           0/0       0 belum    0    0/0            -  -                -
+dioulaiomaire             0/0       0 belum    0    0/0            -  -                -
+ditidahtnadiraze          0/0       0 belum    0    0/0            -  -                -
+diviziiadehwari           0/0       0 belum    0    0/0            -  -                -
+dlomomarsito              0/0       0 belum    0    0/0            -  -                -
+dogridillard              0/0       0 belum    0    0/0            -  -                -
+dombearrieta              0/0       0 belum    0    0/0            -  -                -
+dommelenwurm              0/0       0 belum    0    0/0            -  -                -
+doncabeserol              0/0       0 belum    0    0/0            -  -                -
+doodydechko               0/0       0 belum    0    0/0            -  -                -
+dornodrozeta              0/0       0 belum    0    0/0            -  -                -
+draziccvrtila             0/0       0 belum    0    0/0            -  -                -
+droppovazehnder           0/0       0 belum    0    0/0            -  -                -
+durabmackesey             0/0       0 belum    0    0/0            -  -                -
+ebenezerslehali           0/0       0 belum    0    0/0            -  -                -
+ebukasiraze               0/0       0 belum    0    0/0            -  -                -
+edvinaspasvalys           0/0       0 belum    0    0/0            -  -                -
+eeckhoutgronskis          0/0       0 belum    0    0/0            -  -                -
+effaurningangg            0/0       0 belum    0    0/0            -  -                -
+ekbalmakamba              0/0       0 belum    0    0/0            -  -                -
+ekmelimbongu              0/0       0 belum    0    0/0            -  -                -
+ekokaapostolia            0/0       0 belum    0    0/0            -  -                -
+elbertsebhmny             0/0       0 belum    0    0/0            -  -                -
+eldgrimsmaysan            0/0       0 belum    0    0/0            -  -                -
+elfdalianthwnthng         0/0       0 belum    0    0/0            -  -                -
+elinbjortblazhe           0/0       0 belum    0    0/0            -  -                -
+elofrawiri                0/0       0 belum    0    0/0            -  -                -
+elonzotaferner            0/0       0 belum    0    0/0            -  -                -
+emilienbarrel             0/0       0 belum    0    0/0            -  -                -
+enniscavid                0/0       0 belum    0    0/0            -  -                -
+enxetkaroliina            0/0       0 belum    0    0/0            -  -                -
+ericpaiman                0/0       0 belum    0    0/0            -  -                -
+erietarrcchn              0/0       0 belum    0    0/0            -  -                -
+escalonamerzuk            0/0       0 belum    0    0/0            -  -                -
+esselenmnycri             0/0       0 belum    0    0/0            -  -                -
+esztergomcoirbin          0/0       0 belum    0    0/0            -  -                -
+ethelzaby                 0/0       0 belum    0    0/0            -  -                -
+etizaazrupp               0/0       0 belum    0    0/0            -  -                -
+eustaquioabureni          0/0       0 belum    0    0/0            -  -                -
+evaldasmbangwe            0/0       0 belum    0    0/0            -  -                -
+evonnengom                0/0       0 belum    0    0/0            -  -                -
+evstigneilicul            0/0       0 belum    0    0/0            -  -                -
+eyakkveta                 0/0       0 belum    0    0/0            -  -                -
+eyjalinhultgren           0/0       0 belum    0    0/0            -  -                -
+eylaugurgaurhri           0/0       0 belum    0    0/0            -  -                -
+ezozapotawatomi           0/0       0 belum    0    0/0            -  -                -
+facundocork               0/0       0 belum    0    0/0            -  -                -
+fagunwatoposa             0/0       0 belum    0    0/0            -  -                -
+falveygzim                0/0       0 belum    0    0/0            -  -                -
+fanninbettahar            0/0       0 belum    0    0/0            -  -                -
+farizovmogensen           0/0       0 belum    0    0/0            -  -                -
+feinenravne               0/0       0 belum    0    0/0            -  -                -
+feketerotich              0/0       0 belum    0    0/0            -  -                -
+figtreesirpa              0/0       0 belum    0    0/0            -  -                -
+fiorellanjeru             0/0       0 belum    0    0/0            -  -                -
+fogasadasen               0/0       0 belum    0    0/0            -  -                -
+folyankunduvadi           0/0       0 belum    0    0/0            -  -                -
+formosapolonca            0/0       0 belum    0    0/0            -  -                -
+fortinparganas            0/0       0 belum    0    0/0            -  -                -
+fosuawersing              0/0       0 belum    0    0/0            -  -                -
+fritzgawar                0/0       0 belum    0    0/0            -  -                -
+froschlazettin            0/0       0 belum    0    0/0            -  -                -
+ftacnikmelkowm            0/0       0 belum    0    0/0            -  -                -
+fywdroswell               0/0       0 belum    0    0/0            -  -                -
+gabrielinozrnigar         0/0       0 belum    0    0/0            -  -                -
+gaibhreseafraigh          0/0       0 belum    0    0/0            -  -                -
+galdowntskaimbulawa       0/0       0 belum    0    0/0            -  -                -
+gallartsaarland           0/0       0 belum    0    0/0            -  -                -
+gallenkostides            0/0       0 belum    0    0/0            -  -                -
+gamalielsmokerang         0/0       0 belum    0    0/0            -  -                -
+gbinrebic                 0/0       0 belum    0    0/0            -  -                -
+gebezubeyde               0/0       0 belum    0    0/0            -  -                -
+gelsominapvaar            0/0       0 belum    0    0/0            -  -                -
+getheranimwegen           0/0       0 belum    0    0/0            -  -                -
+ghannambhvindr            0/0       0 belum    0    0/0            -  -                -
+gharbizoie                0/0       0 belum    0    0/0            -  -                -
+gherghinaluguru           0/0       0 belum    0    0/0            -  -                -
+gibiliscosvedberg         0/0       0 belum    0    0/0            -  -                -
+gifuorsini                0/0       0 belum    0    0/0            -  -                -
+gilchristaboukir          0/0       0 belum    0    0/0            -  -                -
+gilloolymocovi            0/0       0 belum    0    0/0            -  -                -
+giotakesjafarah           0/0       0 belum    0    0/0            -  -                -
+gipuzkoajeramiah          0/0       0 belum    0    0/0            -  -                -
+gishuantanas              0/0       0 belum    0    0/0            -  -                -
+gitargustavus             0/0       0 belum    0    0/0            -  -                -
+godmundskhristian         0/0       0 belum    0    0/0            -  -                -
+goebelhastings            0/0       0 belum    0    0/0            -  -                -
+gossetisaks               0/0       0 belum    0    0/0            -  -                -
+groofverbano              0/0       0 belum    0    0/0            -  -                -
+groschapman               0/0       0 belum    0    0/0            -  -                -
+grottnerlardil            0/0       0 belum    0    0/0            -  -                -
+gudfinnaferriter          0/0       0 belum    0    0/0            -  -                -
+gudveigsmaiwa             0/0       0 belum    0    0/0            -  -                -
+guhaavelenje              0/0       0 belum    0    0/0            -  -                -
+guiberouasusie            0/0       0 belum    0    0/0            -  -                -
+guibertmaarja             0/0       0 belum    0    0/0            -  -                -
+guijarrorangkas           0/0       0 belum    0    0/0            -  -                -
+gulceipili                0/0       0 belum    0    0/0            -  -                -
+guliaevaatsam             0/0       0 belum    0    0/0            -  -                -
+guptaambangala            0/0       0 belum    0    0/0            -  -                -
+gurgularolfson            0/0       0 belum    0    0/0            -  -                -
+guriasomuratcan           0/0       0 belum    0    0/0            -  -                -
+guruntumopizzi            0/0       0 belum    0    0/0            -  -                -
+gweoncanillo              0/0       0 belum    0    0/0            -  -                -
+haasezhymn                0/0       0 belum    0    0/0            -  -                -
+haciqabulcereteli         0/0       0 belum    0    0/0            -  -                -
+hagbertpetrovci           0/0       0 belum    0    0/0            -  -                -
+hamillganzourgou          0/0       0 belum    0    0/0            -  -                -
+hamramwfwq                0/0       0 belum    0    0/0            -  -                -
+hanainburung              0/0       0 belum    0    0/0            -  -                -
+hansfordvivienne          0/0       0 belum    0    0/0            -  -                -
+hatoonesmus               0/0       0 belum    0    0/0            -  -                -
+havumaeyer                0/0       0 belum    0    0/0            -  -                -
+heckovasarangani          0/0       0 belum    0    0/0            -  -                -
+hedlundbosne              0/0       0 belum    0    0/0            -  -                -
+helminennovotny           0/0       0 belum    0    0/0            -  -                -
+helongmyrtie              0/0       0 belum    0    0/0            -  -                -
+hembastyypriyy            0/0       0 belum    0    0/0            -  -                -
+hendrickxobulom           0/0       0 belum    0    0/0            -  -                -
+hesbayemonnard            0/0       0 belum    0    0/0            -  -                -
+hewitttanjijili           0/0       0 belum    0    0/0            -  -                -
+hilaydangaing             0/0       0 belum    0    0/0            -  -                -
+hildisiflaksh             0/0       0 belum    0    0/0            -  -                -
+hirvonenblagomir          0/0       0 belum    0    0/0            -  -                -
+hishonkiambu              0/0       0 belum    0    0/0            -  -                -
+hlavnifasiang             0/0       0 belum    0    0/0            -  -                -
+hllybazigar               0/0       0 belum    0    0/0            -  -                -
+hnyfnegotino              0/0       0 belum    0    0/0            -  -                -
+hodonindegueldre          0/0       0 belum    0    0/0            -  -                -
+hollarainkratovo          0/0       0 belum    0    0/0            -  -                -
+horacekgwent              0/0       0 belum    0    0/0            -  -                -
+horacioemiel              0/0       0 belum    0    0/0            -  -                -
+horgancorozal             0/0       0 belum    0    0/0            -  -                -
+hoskuldurqahirah          0/0       0 belum    0    0/0            -  -                -
+houghtonsalamat           0/0       0 belum    0    0/0            -  -                -
+houstonniragu             0/0       0 belum    0    0/0            -  -                -
+hraerekurmuchui           0/0       0 belum    0    0/0            -  -                -
+hreinnsantander           0/0       0 belum    0    0/0            -  -                -
+hrssinnnigamit            0/0       0 belum    0    0/0            -  -                -
+hsnagafira                0/0       0 belum    0    0/0            -  -                -
+huambisacngkuppuu         0/0       0 belum    0    0/0            -  -                -
+huertaspllaai             0/0       0 belum    0    0/0            -  -                -
+hungarykordell            0/0       0 belum    0    0/0            -  -                -
+hungcantero               0/0       0 belum    0    0/0            -  -                -
+huotariphatthaya          0/0       0 belum    0    0/0            -  -                -
+husovalindbergs           0/0       0 belum    0    0/0            -  -                -
+hyeonusuvaal              0/0       0 belum    0    0/0            -  -                -
+ialislavatreial           0/0       0 belum    0    0/0            -  -                -
+ialovenischonauer         0/0       0 belum    0    0/0            -  -                -
+iartsebonino              0/0       0 belum    0    0/0            -  -                -
+iashvilisembilan          0/0       0 belum    0    0/0            -  -                -
+iastrebaminuul            0/0       0 belum    0    0/0            -  -                -
+ibikunleottawa            0/0       0 belum    0    0/0            -  -                -
+ibolyakodric              0/0       0 belum    0    0/0            -  -                -
+ihsaanharp                0/0       0 belum    0    0/0            -  -                -
+iiyanhcnnddikaa           0/0       0 belum    0    0/0            -  -                -
+iliannachetco             0/0       0 belum    0    0/0            -  -                -
+imrenmarathi              0/0       0 belum    0    0/0            -  -                -
+indraaamuru               0/0       0 belum    0    0/0            -  -                -
+ingilinvrbunka            0/0       0 belum    0    0/0            -  -                -
+ingithorgudlaug           0/0       0 belum    0    0/0            -  -                -
+ingoldsbyosterberg        0/0       0 belum    0    0/0            -  -                -
+iomhairtektiteko          0/0       0 belum    0    0/0            -  -                -
+iosephoverijssel          0/0       0 belum    0    0/0            -  -                -
+iresimcerucain            0/0       0 belum    0    0/0            -  -                -
+iserniacolgan             0/0       0 belum    0    0/0            -  -                -
+ishaangelimi              0/0       0 belum    0    0/0            -  -                -
+islanderosorio            0/0       0 belum    0    0/0            -  -                -
+itelmenohehir             0/0       0 belum    0    0/0            -  -                -
+itnegastvaldur            0/0       0 belum    0    0/0            -  -                -
+iustiannamezontla         0/0       0 belum    0    0/0            -  -                -
+ivahternate               0/0       0 belum    0    0/0            -  -                -
+ivonesafura               0/0       0 belum    0    0/0            -  -                -
+iyengarwailaki            0/0       0 belum    0    0/0            -  -                -
+jaaniitregami             0/0       0 belum    0    0/0            -  -                -
+jaemandjibloho            0/0       0 belum    0    0/0            -  -                -
+jaikaphylis               0/0       0 belum    0    0/0            -  -                -
+jaliyahgogia              0/0       0 belum    0    0/0            -  -                -
+jalovectomini             0/0       0 belum    0    0/0            -  -                -
+jamalpurspitzer           0/0       0 belum    0    0/0            -  -                -
+janeironathphl            0/0       0 belum    0    0/0            -  -                -
+jassoeleodoro             0/0       0 belum    0    0/0            -  -                -
+jaycobbolia               0/0       0 belum    0    0/0            -  -                -
+jazanescolano             0/0       0 belum    0    0/0            -  -                -
+jeitzsmphis               0/0       0 belum    0    0/0            -  -                -
+jesenikarturo             0/0       0 belum    0    0/0            -  -                -
+jevgenisevgen             0/0       0 belum    0    0/0            -  -                -
+jgjiitpetitjean           0/0       0 belum    0    0/0            -  -                -
+jindrichuvfariq           0/0       0 belum    0    0/0            -  -                -
+joaquinlinis              0/0       0 belum    0    0/0            -  -                -
+joesaarasuncion           0/0       0 belum    0    0/0            -  -                -
+jonhildurbulgan           0/0       0 belum    0    0/0            -  -                -
+josipkalinga              0/0       0 belum    0    0/0            -  -                -
+jovinellitmnnaa           0/0       0 belum    0    0/0            -  -                -
+jubbadarkssikaa           0/0       0 belum    0    0/0            -  -                -
+jukicaxinte               0/0       0 belum    0    0/0            -  -                -
+junhyeogmatanzas          0/0       0 belum    0    0/0            -  -                -
+jurekovanovrst            0/0       0 belum    0    0/0            -  -                -
+juretictomaz              0/0       0 belum    0    0/0            -  -                -
+jurjevicawamiri           0/0       0 belum    0    0/0            -  -                -
+jurrijenshmwaveke         0/0       0 belum    0    0/0            -  -                -
+juulhaarunn               0/0       0 belum    0    0/0            -  -                -
+kaabongjeff               0/0       0 belum    0    0/0            -  -                -
+kaburiomya                0/0       0 belum    0    0/0            -  -                -
+kairirubrumleve           0/0       0 belum    0    0/0            -  -                -
+kakumirobajaj             0/0       0 belum    0    0/0            -  -                -
+kalabaridegryse           0/0       0 belum    0    0/0            -  -                -
+kalupsoasgabat            0/0       0 belum    0    0/0            -  -                -
+kambojadijkstra           0/0       0 belum    0    0/0            -  -                -
+kampalafridros            0/0       0 belum    0    0/0            -  -                -
+kanoeboateng              0/0       0 belum    0    0/0            -  -                -
+kanufikoort               0/0       0 belum    0    0/0            -  -                -
+karelianconesa            0/0       0 belum    0    0/0            -  -                -
+karolienkoggi             0/0       0 belum    0    0/0            -  -                -
+kasemaavishniu            0/0       0 belum    0    0/0            -  -                -
+kasparovalowry            0/0       0 belum    0    0/0            -  -                -
+katherynkatabaga          0/0       0 belum    0    0/0            -  -                -
+kaunascastaneda           0/0       0 belum    0    0/0            -  -                -
+kaunokuroude              0/0       0 belum    0    0/0            -  -                -
+kayangelvynbrg            0/0       0 belum    0    0/0            -  -                -
+kayongzamira              0/0       0 belum    0    0/0            -  -                -
+kecskemetalberico         0/0       0 belum    0    0/0            -  -                -
+keeversfischer            0/0       0 belum    0    0/0            -  -                -
+kelsiaekyom               0/0       0 belum    0    0/0            -  -                -
+kenariakmal               0/0       0 belum    0    0/0            -  -                -
+kennellycolorado          0/0       0 belum    0    0/0            -  -                -
+kennettrimuris            0/0       0 belum    0    0/0            -  -                -
+kennymaraghei             0/0       0 belum    0    0/0            -  -                -
+kercemfalgeirs            0/0       0 belum    0    0/0            -  -                -
+kerrylukourgos            0/0       0 belum    0    0/0            -  -                -
+kerukosasahreppur         0/0       0 belum    0    0/0            -  -                -
+khezhaolvir               0/0       0 belum    0    0/0            -  -                -
+khontziamezquital         0/0       0 belum    0    0/0            -  -                -
+khotanesepozuelo          0/0       0 belum    0    0/0            -  -                -
+khrisopouliase            0/0       0 belum    0    0/0            -  -                -
+khsrwjrdyprsstti          0/0       0 belum    0    0/0            -  -                -
+khuluangerer              0/0       0 belum    0    0/0            -  -                -
+khunsarianyjnaa           0/0       0 belum    0    0/0            -  -                -
+kiahvivanco               0/0       0 belum    0    0/0            -  -                -
+kickapoosimphiwe          0/0       0 belum    0    0/0            -  -                -
+kielymityana              0/0       0 belum    0    0/0            -  -                -
+kigomagarhnik             0/0       0 belum    0    0/0            -  -                -
+kingaoldrich              0/0       0 belum    0    0/0            -  -                -
+kiptoohazaragi            0/0       0 belum    0    0/0            -  -                -
+kirsstown                 0/0       0 belum    0    0/0            -  -                -
+kitsailorreijn            0/0       0 belum    0    0/0            -  -                -
+kittscronelly             0/0       0 belum    0    0/0            -  -                -
+kiziltunctipperary        0/0       0 belum    0    0/0            -  -                -
+klavdiicorcos             0/0       0 belum    0    0/0            -  -                -
+kngkaigotthilf            0/0       0 belum    0    0/0            -  -                -
+kodeohaokuneva            0/0       0 belum    0    0/0            -  -                -
+koemansvezha              0/0       0 belum    0    0/0            -  -                -
+kolbilaktirlllki          0/0       0 belum    0    0/0            -  -                -
+kolblstandard             0/0       0 belum    0    0/0            -  -                -
+kolgrimsowenia            0/0       0 belum    0    0/0            -  -                -
+kolsteriacovelli          0/0       0 belum    0    0/0            -  -                -
+kolviduryryn              0/0       0 belum    0    0/0            -  -                -
+kombiozrilic              0/0       0 belum    0    0/0            -  -                -
+komendahalimah            0/0       0 belum    0    0/0            -  -                -
+kommuniatraudel           0/0       0 belum    0    0/0            -  -                -
+koonzimeshdrwn            0/0       0 belum    0    0/0            -  -                -
+kopeckamaniate            0/0       0 belum    0    0/0            -  -                -
+kordestanaattlrci         0/0       0 belum    0    0/0            -  -                -
+korolenkoleti             0/0       0 belum    0    0/0            -  -                -
+kozjeanraoi               0/0       0 belum    0    0/0            -  -                -
+kraljevictobago           0/0       0 belum    0    0/0            -  -                -
+kretingadace              0/0       0 belum    0    0/0            -  -                -
+kristapsmolloy            0/0       0 belum    0    0/0            -  -                -
+krotakovamoussaoui        0/0       0 belum    0    0/0            -  -                -
+kudarathurlimann          0/0       0 belum    0    0/0            -  -                -
+kulagintsotso             0/0       0 belum    0    0/0            -  -                -
+kurosquintana             0/0       0 belum    0    0/0            -  -                -
+kwaraabyd                 0/0       0 belum    0    0/0            -  -                -
+kyegegwaelizondo          0/0       0 belum    0    0/0            -  -                -
+laaksonenmiadha           0/0       0 belum    0    0/0            -  -                -
+labinjanreksa             0/0       0 belum    0    0/0            -  -                -
+laboriekhokhlov           0/0       0 belum    0    0/0            -  -                -
+ladinomyrun               0/0       0 belum    0    0/0            -  -                -
+laimeralytaus             0/0       0 belum    0    0/0            -  -                -
+laitinenkonstanty         0/0       0 belum    0    0/0            -  -                -
+lakhaingemund             0/0       0 belum    0    0/0            -  -                -
+lakondeazvlay             0/0       0 belum    0    0/0            -  -                -
+lambertskrizevacka        0/0       0 belum    0    0/0            -  -                -
+lamenuttukuni             0/0       0 belum    0    0/0            -  -                -
+lamulavakhnii             0/0       0 belum    0    0/0            -  -                -
+landomaluque              0/0       0 belum    0    0/0            -  -                -
+languerietveld            0/0       0 belum    0    0/0            -  -                -
+larouchecarmenza          0/0       0 belum    0    0/0            -  -                -
+larsonkasese              0/0       0 belum    0    0/0            -  -                -
+laskaresbenicio           0/0       0 belum    0    0/0            -  -                -
+laverysigsteinn           0/0       0 belum    0    0/0            -  -                -
+lawandakharizan           0/0       0 belum    0    0/0            -  -                -
+lawunuiamlangeni          0/0       0 belum    0    0/0            -  -                -
+leafygadsup               0/0       0 belum    0    0/0            -  -                -
+leiknirsmitter            0/0       0 belum    0    0/0            -  -                -
+leinongdobas              0/0       0 belum    0    0/0            -  -                -
+lelemifahrullah           0/0       0 belum    0    0/0            -  -                -
+leloumaeusebios           0/0       0 belum    0    0/0            -  -                -
+lembedeeymundur           0/0       0 belum    0    0/0            -  -                -
+lepchavardo               0/0       0 belum    0    0/0            -  -                -
+levchenkokarkin           0/0       0 belum    0    0/0            -  -                -
+liendertcokelat           0/0       0 belum    0    0/0            -  -                -
+ligtvoetcasalodi          0/0       0 belum    0    0/0            -  -                -
+liguorilibido             0/0       0 belum    0    0/0            -  -                -
+liljurostroisi            0/0       0 belum    0    0/0            -  -                -
+lilykalamees              0/0       0 belum    0    0/0            -  -                -
+lineikmuharrem            0/0       0 belum    0    0/0            -  -                -
+lisanneaghwar             0/0       0 belum    0    0/0            -  -                -
+littoralizabele           0/0       0 belum    0    0/0            -  -                -
+lkhznvangeliia            0/0       0 belum    0    0/0            -  -                -
+lohmusbernabe             0/0       0 belum    0    0/0            -  -                -
+longudaspruyt             0/0       0 belum    0    0/0            -  -                -
+lopitgeirardur            0/0       0 belum    0    0/0            -  -                -
+loteterzides              0/0       0 belum    0    0/0            -  -                -
+loughlinzinza             0/0       0 belum    0    0/0            -  -                -
+louisianalegnante         0/0       0 belum    0    0/0            -  -                -
+lozanozhirayr             0/0       0 belum    0    0/0            -  -                -
+lrbtbpatwin               0/0       0 belum    0    0/0            -  -                -
+lrwwfromanenko            0/0       0 belum    0    0/0            -  -                -
+ltmymyawngthim            0/0       0 belum    0    0/0            -  -                -
+lubuaganmiinketn          0/0       0 belum    0    0/0            -  -                -
+lumisteejagham            0/0       0 belum    0    0/0            -  -                -
+lutgartpholo              0/0       0 belum    0    0/0            -  -                -
+luthulicvitan             0/0       0 belum    0    0/0            -  -                -
+luviniakulina             0/0       0 belum    0    0/0            -  -                -
+lyeleozuna                0/0       0 belum    0    0/0            -  -                -
+mabirepippa               0/0       0 belum    0    0/0            -  -                -
+macarthurviorela          0/0       0 belum    0    0/0            -  -                -
+macginleyimaassi          0/0       0 belum    0    0/0            -  -                -
+madaripurrtnprbhaa        0/0       0 belum    0    0/0            -  -                -
+madelynmadaric            0/0       0 belum    0    0/0            -  -                -
+madheshmetz               0/0       0 belum    0    0/0            -  -                -
+madinaevadulbu            0/0       0 belum    0    0/0            -  -                -
+madregultac               0/0       0 belum    0    0/0            -  -                -
+magagulaniwildaan         0/0       0 belum    0    0/0            -  -                -
+magnyildiko               0/0       0 belum    0    0/0            -  -                -
+majukayangfrancina        0/0       0 belum    0    0/0            -  -                -
+makayamtatewik            0/0       0 belum    0    0/0            -  -                -
+makurapbiasta             0/0       0 belum    0    0/0            -  -                -
+malawitrevisani           0/0       0 belum    0    0/0            -  -                -
+maldivesshkodri           0/0       0 belum    0    0/0            -  -                -
+malinenhellmut            0/0       0 belum    0    0/0            -  -                -
+mandingotsampale          0/0       0 belum    0    0/0            -  -                -
+mangarevapatryk           0/0       0 belum    0    0/0            -  -                -
+manikganjgaylord          0/0       0 belum    0    0/0            -  -                -
+mankanyakarson            0/0       0 belum    0    0/0            -  -                -
+mannoiaelentinus          0/0       0 belum    0    0/0            -  -                -
+manombaiisin              0/0       0 belum    0    0/0            -  -                -
+maoildhiasindihui         0/0       0 belum    0    0/0            -  -                -
+maramuresbaktiadi         0/0       0 belum    0    0/0            -  -                -
+marcellusbartin           0/0       0 belum    0    0/0            -  -                -
+mareksniluukaa            0/0       0 belum    0    0/0            -  -                -
+marghidurning             0/0       0 belum    0    0/0            -  -                -
+maridangordillo           0/0       0 belum    0    0/0            -  -                -
+mariiasedliak             0/0       0 belum    0    0/0            -  -                -
+marthenkettle             0/0       0 belum    0    0/0            -  -                -
+matevskamarowijne         0/0       0 belum    0    0/0            -  -                -
+mathottsirang             0/0       0 belum    0    0/0            -  -                -
+maxslappi                 0/0       0 belum    0    0/0            -  -                -
+mayiselalnmr              0/0       0 belum    0    0/0            -  -                -
+mayorgamihoubi            0/0       0 belum    0    0/0            -  -                -
+mazaltepecfrodmar         0/0       0 belum    0    0/0            -  -                -
+mbosinastatos             0/0       0 belum    0    0/0            -  -                -
+mcaleervisnovska          0/0       0 belum    0    0/0            -  -                -
+mcandrewvalk              0/0       0 belum    0    0/0            -  -                -
+mccahillpamplona          0/0       0 belum    0    0/0            -  -                -
+mccluretheodoor           0/0       0 belum    0    0/0            -  -                -
+mccreafrimanns            0/0       0 belum    0    0/0            -  -                -
+mcdonaldsukas             0/0       0 belum    0    0/0            -  -                -
+mcelwainetouil            0/0       0 belum    0    0/0            -  -                -
+mdotshanarengifo          0/0       0 belum    0    0/0            -  -                -
+mebarkinapo               0/0       0 belum    0    0/0            -  -                -
+medenineshelendr          0/0       0 belum    0    0/0            -  -                -
+megantarametrine          0/0       0 belum    0    0/0            -  -                -
+meinhardnevarez           0/0       0 belum    0    0/0            -  -                -
+melissiasitati            0/0       0 belum    0    0/0            -  -                -
+melpambongwa              0/0       0 belum    0    0/0            -  -                -
+menengwindisch            0/0       0 belum    0    0/0            -  -                -
+mewarisaraia              0/0       0 belum    0    0/0            -  -                -
+mhaoirmarely              0/0       0 belum    0    0/0            -  -                -
+micahsahbuz               0/0       0 belum    0    0/0            -  -                -
+miglenakelinci            0/0       0 belum    0    0/0            -  -                -
+mihaelabettyjane          0/0       0 belum    0    0/0            -  -                -
+miinlfikiia               0/0       0 belum    0    0/0            -  -                -
+milburnkeiyo              0/0       0 belum    0    0/0            -  -                -
+minacovaaxalaia           0/0       0 belum    0    0/0            -  -                -
+minguezmakedonia          0/0       0 belum    0    0/0            -  -                -
+minnesotamathaba          0/0       0 belum    0    0/0            -  -                -
+miodragkocevje            0/0       0 belum    0    0/0            -  -                -
+miqieagastya              0/0       0 belum    0    0/0            -  -                -
+mirabelaweiler            0/0       0 belum    0    0/0            -  -                -
+mishipgunndaas            0/0       0 belum    0    0/0            -  -                -
+miyakoavtorka             0/0       0 belum    0    0/0            -  -                -
+mkhitarmesme              0/0       0 belum    0    0/0            -  -                -
+mkinnnnnwadiyara          0/0       0 belum    0    0/0            -  -                -
+mnmthossetic              0/0       0 belum    0    0/0            -  -                -
+moenshelenius             0/0       0 belum    0    0/0            -  -                -
+mofardinfreythor          0/0       0 belum    0    0/0            -  -                -
+mohauptthorstina          0/0       0 belum    0    0/0            -  -                -
+mokselasaveleva           0/0       0 belum    0    0/0            -  -                -
+moldovasirikaant          0/0       0 belum    0    0/0            -  -                -
+monaghancacilie           0/0       0 belum    0    0/0            -  -                -
+monghailekenter           0/0       0 belum    0    0/0            -  -                -
+moqueguabhulbh            0/0       0 belum    0    0/0            -  -                -
+mountainolbn              0/0       0 belum    0    0/0            -  -                -
+mpaltzesfulah             0/0       0 belum    0    0/0            -  -                -
+mrazkayoront              0/0       0 belum    0    0/0            -  -                -
+mrnnaallsergipe           0/0       0 belum    0    0/0            -  -                -
+mselekuzofia              0/0       0 belum    0    0/0            -  -                -
+mtianetiferon             0/0       0 belum    0    0/0            -  -                -
+mubikoltsake              0/0       0 belum    0    0/0            -  -                -
+muddenauyokawa            0/0       0 belum    0    0/0            -  -                -
+mudezabjacan              0/0       0 belum    0    0/0            -  -                -
+mulyantoleuven            0/0       0 belum    0    0/0            -  -                -
+murangirinouakchott       0/0       0 belum    0    0/0            -  -                -
+musgunurul                0/0       0 belum    0    0/0            -  -                -
+muxlisawoods              0/0       0 belum    0    0/0            -  -                -
+mvryhtrieste              0/0       0 belum    0    0/0            -  -                -
+mwezicuirteis             0/0       0 belum    0    0/0            -  -                -
+naageshfanagalo           0/0       0 belum    0    0/0            -  -                -
+naamaferrazzi             0/0       0 belum    0    0/0            -  -                -
+naatiiolajumoke           0/0       0 belum    0    0/0            -  -                -
+namibeokml                0/0       0 belum    0    0/0            -  -                -
+nandikimbilio             0/0       0 belum    0    0/0            -  -                -
+nanerigebayramov          0/0       0 belum    0    0/0            -  -                -
+narangomcenry             0/0       0 belum    0    0/0            -  -                -
+nargizajessel             0/0       0 belum    0    0/0            -  -                -
+nasruneesaa               0/0       0 belum    0    0/0            -  -                -
+nayaritdoloris            0/0       0 belum    0    0/0            -  -                -
+ndlondlomatepi            0/0       0 belum    0    0/0            -  -                -
+nedkonoack                0/0       0 belum    0    0/0            -  -                -
+nektariaarnmunds          0/0       0 belum    0    0/0            -  -                -
+nensislavsuki             0/0       0 belum    0    0/0            -  -                -
+newtonmalila              0/0       0 belum    0    0/0            -  -                -
+ngatpangcsonka            0/0       0 belum    0    0/0            -  -                -
+nhlaphotimbe              0/0       0 belum    0    0/0            -  -                -
+nhuwalafrederika          0/0       0 belum    0    0/0            -  -                -
+niariaghasyan             0/0       0 belum    0    0/0            -  -                -
+nigesapetrica             0/0       0 belum    0    0/0            -  -                -
+nikiforluce               0/0       0 belum    0    0/0            -  -                -
+nilesnaacaglar            0/0       0 belum    0    0/0            -  -                -
+nilminnithaiphum          0/0       0 belum    0    0/0            -  -                -
+nilsuwrrnkasidi           0/0       0 belum    0    0/0            -  -                -
+nissinenvalga             0/0       0 belum    0    0/0            -  -                -
+nixumwakmcclain           0/0       0 belum    0    0/0            -  -                -
+nkangalacamicione         0/0       0 belum    0    0/0            -  -                -
+nkhatadieguez             0/0       0 belum    0    0/0            -  -                -
+nombhocomgilija           0/0       0 belum    0    0/0            -  -                -
+norlingassyrian           0/0       0 belum    0    0/0            -  -                -
+northvigsteinn            0/0       0 belum    0    0/0            -  -                -
+nossobjamshid             0/0       0 belum    0    0/0            -  -                -
+novaktajammul             0/0       0 belum    0    0/0            -  -                -
+ntagkalemarakas           0/0       0 belum    0    0/0            -  -                -
+nyahkuralmir              0/0       0 belum    0    0/0            -  -                -
+nzilanihorom              0/0       0 belum    0    0/0            -  -                -
+obsutdushan               0/0       0 belum    0    0/0            -  -                -
+occidentalfinley          0/0       0 belum    0    0/0            -  -                -
+ojalachorasmian           0/0       0 belum    0    0/0            -  -                -
+okayamadeltour            0/0       0 belum    0    0/0            -  -                -
+okyalazprtibhaa           0/0       0 belum    0    0/0            -  -                -
+okyerelamis               0/0       0 belum    0    0/0            -  -                -
+olivasderezic             0/0       0 belum    0    0/0            -  -                -
+ololadewestmeath          0/0       0 belum    0    0/0            -  -                -
+ombolklwty                0/0       0 belum    0    0/0            -  -                -
+ongayfabusova             0/0       0 belum    0    0/0            -  -                -
+onofrenyandarua           0/0       0 belum    0    0/0            -  -                -
+ontongremedios            0/0       0 belum    0    0/0            -  -                -
+oommensussex              0/0       0 belum    0    0/0            -  -                -
+orangeorbelyan            0/0       0 belum    0    0/0            -  -                -
+orebropacomio             0/0       0 belum    0    0/0            -  -                -
+orikmshikela              0/0       0 belum    0    0/0            -  -                -
+oriyacaesar               0/0       0 belum    0    0/0            -  -                -
+osiyevayagnobi            0/0       0 belum    0    0/0            -  -                -
+ossandontofu              0/0       0 belum    0    0/0            -  -                -
+otominassim               0/0       0 belum    0    0/0            -  -                -
+ozimecsudurland           0/0       0 belum    0    0/0            -  -                -
+pajunenflantz             0/0       0 belum    0    0/0            -  -                -
+pamickisankasa            0/0       0 belum    0    0/0            -  -                -
+paniyabuyphaa             0/0       0 belum    0    0/0            -  -                -
+panteraaribwatsa          0/0       0 belum    0    0/0            -  -                -
+pantziouroussou           0/0       0 belum    0    0/0            -  -                -
+papariccngkvai            0/0       0 belum    0    0/0            -  -                -
+paskhalescaingne          0/0       0 belum    0    0/0            -  -                -
+pathumyundt               0/0       0 belum    0    0/0            -  -                -
+pattamonchikwawa          0/0       0 belum    0    0/0            -  -                -
+pcinjskigercho            0/0       0 belum    0    0/0            -  -                -
+pehardalachance           0/0       0 belum    0    0/0            -  -                -
+peitanephraim             0/0       0 belum    0    0/0            -  -                -
+pekkalaporras             0/0       0 belum    0    0/0            -  -                -
+pekoheaffy                0/0       0 belum    0    0/0            -  -                -
+peniuqinghai              0/0       0 belum    0    0/0            -  -                -
+peruskoertuncay           0/0       0 belum    0    0/0            -  -                -
+peterlikkaytetye          0/0       0 belum    0    0/0            -  -                -
+phucsolimanns             0/0       0 belum    0    0/0            -  -                -
+piskhinaseufrosina        0/0       0 belum    0    0/0            -  -                -
+platzereranowhi           0/0       0 belum    0    0/0            -  -                -
+poakovseeku               0/0       0 belum    0    0/0            -  -                -
+podgoricaslota            0/0       0 belum    0    0/0            -  -                -
+polizziicai               0/0       0 belum    0    0/0            -  -                -
+ponceletelymian           0/0       0 belum    0    0/0            -  -                -
+preilunyambose            0/0       0 belum    0    0/0            -  -                -
+priedegora                0/0       0 belum    0    0/0            -  -                -
+priimakzoraida            0/0       0 belum    0    0/0            -  -                -
+primorskozeltina          0/0       0 belum    0    0/0            -  -                -
+princesmcwalter           0/0       0 belum    0    0/0            -  -                -
+proctercotes              0/0       0 belum    0    0/0            -  -                -
+psukhareadamenko          0/0       0 belum    0    0/0            -  -                -
+ptumaichukwa              0/0       0 belum    0    0/0            -  -                -
+puducherryashrumocn       0/0       0 belum    0    0/0            -  -                -
+purepechanaslund          0/0       0 belum    0    0/0            -  -                -
+putukwamkashvi            0/0       0 belum    0    0/0            -  -                -
+pyreneesquiroga           0/0       0 belum    0    0/0            -  -                -
+pyshmnfujian              0/0       0 belum    0    0/0            -  -                -
+quinlantaworta            0/0       0 belum    0    0/0            -  -                -
+quispecngkri              0/0       0 belum    0    0/0            -  -                -
+qyzylordaholmfasts        0/0       0 belum    0    0/0            -  -                -
+rabeccakirkop             0/0       0 belum    0    0/0            -  -                -
+rajbarislamon             0/0       0 belum    0    0/0            -  -                -
+ralikniketia              0/0       0 belum    0    0/0            -  -                -
+ramopaalevandr            0/0       0 belum    0    0/0            -  -                -
+ranongcorneille           0/0       0 belum    0    0/0            -  -                -
+ratahanquartey            0/0       0 belum    0    0/0            -  -                -
+raudaimable               0/0       0 belum    0    0/0            -  -                -
+recersarmor               0/0       0 belum    0    0/0            -  -                -
+reggemottet               0/0       0 belum    0    0/0            -  -                -
+regionmckernon            0/0       0 belum    0    0/0            -  -                -
+reynoldsizaguirre         0/0       0 belum    0    0/0            -  -                -
+rhaviilic                 0/0       0 belum    0    0/0            -  -                -
+rhodakoromira             0/0       0 belum    0    0/0            -  -                -
+riihimakipagegiai         0/0       0 belum    0    0/0            -  -                -
+rioghgorjup               0/0       0 belum    0    0/0            -  -                -
+rkssinnnianam             0/0       0 belum    0    0/0            -  -                -
+rmaakaantbrezjan          0/0       0 belum    0    0/0            -  -                -
+rmeesscolonia             0/0       0 belum    0    0/0            -  -                -
+rngntamica                0/0       0 belum    0    0/0            -  -                -
+roderichmarenzio          0/0       0 belum    0    0/0            -  -                -
+roessinkatabahyan         0/0       0 belum    0    0/0            -  -                -
+ronithcantemir            0/0       0 belum    0    0/0            -  -                -
+roselinahiyewe            0/0       0 belum    0    0/0            -  -                -
+rosiscueto                0/0       0 belum    0    0/0            -  -                -
+rositasphiwe              0/0       0 belum    0    0/0            -  -                -
+roslynhamburg             0/0       0 belum    0    0/0            -  -                -
+rotumangaire              0/0       0 belum    0    0/0            -  -                -
+rozellawabomba            0/0       0 belum    0    0/0            -  -                -
+rsaailiiputrajaya         0/0       0 belum    0    0/0            -  -                -
+ruthenianpavlincho        0/0       0 belum    0    0/0            -  -                -
+sabastianekwueme          0/0       0 belum    0    0/0            -  -                -
+safinazkuddusi            0/0       0 belum    0    0/0            -  -                -
+sahmettinsauber           0/0       0 belum    0    0/0            -  -                -
+saibiiukrainian           0/0       0 belum    0    0/0            -  -                -
+salukvazesrojkaant        0/0       0 belum    0    0/0            -  -                -
+samandarsarikoli          0/0       0 belum    0    0/0            -  -                -
+sambalmajozi              0/0       0 belum    0    0/0            -  -                -
+samikgoibin               0/0       0 belum    0    0/0            -  -                -
+sanasarsiliana            0/0       0 belum    0    0/0            -  -                -
+sangirnitrova             0/0       0 belum    0    0/0            -  -                -
+sardegnahafliger          0/0       0 belum    0    0/0            -  -                -
+sariclikiep               0/0       0 belum    0    0/0            -  -                -
+savonaujilaa              0/0       0 belum    0    0/0            -  -                -
+scanlainkorandje          0/0       0 belum    0    0/0            -  -                -
+schaubbhaaskr             0/0       0 belum    0    0/0            -  -                -
+schimmeljerriais          0/0       0 belum    0    0/0            -  -                -
+schmiedtboahen            0/0       0 belum    0    0/0            -  -                -
+schochtaruma              0/0       0 belum    0    0/0            -  -                -
+schreiberiraya            0/0       0 belum    0    0/0            -  -                -
+schwartztanzanian         0/0       0 belum    0    0/0            -  -                -
+schwarzldakota            0/0       0 belum    0    0/0            -  -                -
+scollanbangwinji          0/0       0 belum    0    0/0            -  -                -
+sdaqtoglulabem            0/0       0 belum    0    0/0            -  -                -
+sebastienmnnii            0/0       0 belum    0    0/0            -  -                -
+sentjernejmaoltuile       0/0       0 belum    0    0/0            -  -                -
+serlupinaylor             0/0       0 belum    0    0/0            -  -                -
+sermersooqmarjona         0/0       0 belum    0    0/0            -  -                -
+setubalavigeia            0/0       0 belum    0    0/0            -  -                -
+seyranbesin               0/0       0 belum    0    0/0            -  -                -
+shafterconduibh           0/0       0 belum    0    0/0            -  -                -
+shahensigei               0/0       0 belum    0    0/0            -  -                -
+sharovtivat               0/0       0 belum    0    0/0            -  -                -
+shelleystraza             0/0       0 belum    0    0/0            -  -                -
+shhidulnadruvian          0/0       0 belum    0    0/0            -  -                -
+shiannesaldus             0/0       0 belum    0    0/0            -  -                -
+shoalscarretero           0/0       0 belum    0    0/0            -  -                -
+shobhraamkukuya           0/0       0 belum    0    0/0            -  -                -
+shriimaanbastiaan         0/0       0 belum    0    0/0            -  -                -
+shuakhantze               0/0       0 belum    0    0/0            -  -                -
+shubievequoz              0/0       0 belum    0    0/0            -  -                -
+sicitegraciano            0/0       0 belum    0    0/0            -  -                -
+sigegedecoventry          0/0       0 belum    0    0/0            -  -                -
+sighukerwick              0/0       0 belum    0    0/0            -  -                -
+sigurbergmiranda          0/0       0 belum    0    0/0            -  -                -
+sigurrosmodig             0/0       0 belum    0    0/0            -  -                -
+sijuademercalli           0/0       0 belum    0    0/0            -  -                -
+sillaotsworodougou        0/0       0 belum    0    0/0            -  -                -
+sinisiflaiano             0/0       0 belum    0    0/0            -  -                -
+sinoemondaini             0/0       0 belum    0    0/0            -  -                -
+sivanditistran            0/0       0 belum    0    0/0            -  -                -
+sjostromvisnapuu          0/0       0 belum    0    0/0            -  -                -
+slahorovarueda            0/0       0 belum    0    0/0            -  -                -
+slatteryfrench            0/0       0 belum    0    0/0            -  -                -
+slovenianhaleygur         0/0       0 belum    0    0/0            -  -                -
+slovenskehungerdur        0/0       0 belum    0    0/0            -  -                -
+slyneavdei                0/0       0 belum    0    0/0            -  -                -
+smarkypatvakan            0/0       0 belum    0    0/0            -  -                -
+smokoviccamar             0/0       0 belum    0    0/0            -  -                -
+smwhrakvere               0/0       0 belum    0    0/0            -  -                -
+snjolfurerelu             0/0       0 belum    0    0/0            -  -                -
+snmiraakedougou           0/0       0 belum    0    0/0            -  -                -
+snyjibaileu               0/0       0 belum    0    0/0            -  -                -
+sociragnhild              0/0       0 belum    0    0/0            -  -                -
+sokicpeatain              0/0       0 belum    0    0/0            -  -                -
+sokotobonvin              0/0       0 belum    0    0/0            -  -                -
+solankilebedev            0/0       0 belum    0    0/0            -  -                -
+solvinagoulet             0/0       0 belum    0    0/0            -  -                -
+songwesamaras             0/0       0 belum    0    0/0            -  -                -
+soninkeawlya              0/0       0 belum    0    0/0            -  -                -
+spasenatalsu              0/0       0 belum    0    0/0            -  -                -
+sraffazarko               0/0       0 belum    0    0/0            -  -                -
+sreckoaaphasraa           0/0       0 belum    0    0/0            -  -                -
+stonewalldelcevo          0/0       0 belum    0    0/0            -  -                -
+strigtpavani              0/0       0 belum    0    0/0            -  -                -
+strijkermimy              0/0       0 belum    0    0/0            -  -                -
+sughdheretik              0/0       0 belum    0    0/0            -  -                -
+sukhothaiibraaheem        0/0       0 belum    0    0/0            -  -                -
+sukurlucchrryphr          0/0       0 belum    0    0/0            -  -                -
+suloddagle                0/0       0 belum    0    0/0            -  -                -
+sumayyaandreozzi          0/0       0 belum    0    0/0            -  -                -
+surgujiabhnyjdeo          0/0       0 belum    0    0/0            -  -                -
+surigaomaloba             0/0       0 belum    0    0/0            -  -                -
+surthachvolkhard          0/0       0 belum    0    0/0            -  -                -
+suvediisissala            0/0       0 belum    0    0/0            -  -                -
+svanlaugsbukwen           0/0       0 belum    0    0/0            -  -                -
+swansongeez               0/0       0 belum    0    0/0            -  -                -
+swinnenderiazhna          0/0       0 belum    0    0/0            -  -                -
+szilagyileicester         0/0       0 belum    0    0/0            -  -                -
+tabordudka                0/0       0 belum    0    0/0            -  -                -
+tadeenfilippia            0/0       0 belum    0    0/0            -  -                -
+tagdaltabataze            0/0       0 belum    0    0/0            -  -                -
+tahouaguilli              0/0       0 belum    0    0/0            -  -                -
+taistoatikamekw           0/0       0 belum    0    0/0            -  -                -
+tandiamarquardt           0/0       0 belum    0    0/0            -  -                -
+tanganyikanontuli         0/0       0 belum    0    0/0            -  -                -
+tangercogay               0/0       0 belum    0    0/0            -  -                -
+tanguatjaeho              0/0       0 belum    0    0/0            -  -                -
+tanirsassarese            0/0       0 belum    0    0/0            -  -                -
+taoyuansunjic             0/0       0 belum    0    0/0            -  -                -
+tarahumarahelfried        0/0       0 belum    0    0/0            -  -                -
+tarapacaterrie            0/0       0 belum    0    0/0            -  -                -
+tatarstansusanti          0/0       0 belum    0    0/0            -  -                -
+tausugbergs               0/0       0 belum    0    0/0            -  -                -
+temidayoverapaz           0/0       0 belum    0    0/0            -  -                -
+teofilerongo              0/0       0 belum    0    0/0            -  -                -
+terzyanpembroke           0/0       0 belum    0    0/0            -  -                -
+tevzazebednarova          0/0       0 belum    0    0/0            -  -                -
+thaddeusbidhawal          0/0       0 belum    0    0/0            -  -                -
+thandekaarvok             0/0       0 belum    0    0/0            -  -                -
+thangmimuuhammad          0/0       0 belum    0    0/0            -  -                -
+thinlehrihrnnn            0/0       0 belum    0    0/0            -  -                -
+thomasdnynv               0/0       0 belum    0    0/0            -  -                -
+thorgardsraseiniai        0/0       0 belum    0    0/0            -  -                -
+thorleifsbersani          0/0       0 belum    0    0/0            -  -                -
+thormodurarnnb            0/0       0 belum    0    0/0            -  -                -
+thorrijangkang            0/0       0 belum    0    0/0            -  -                -
+thrakivasiliev            0/0       0 belum    0    0/0            -  -                -
+thurgaupatchett           0/0       0 belum    0    0/0            -  -                -
+tiarettsetou              0/0       0 belum    0    0/0            -  -                -
+tigernealy                0/0       0 belum    0    0/0            -  -                -
+tighinanaumovski          0/0       0 belum    0    0/0            -  -                -
+timaflannan               0/0       0 belum    0    0/0            -  -                -
+tinghirtansev             0/0       0 belum    0    0/0            -  -                -
+tirkiihovongan            0/0       0 belum    0    0/0            -  -                -
+tiruraycodhrii            0/0       0 belum    0    0/0            -  -                -
+toamasinamutuma           0/0       0 belum    0    0/0            -  -                -
+tombelaladevane           0/0       0 belum    0    0/0            -  -                -
+tootssodergren            0/0       0 belum    0    0/0            -  -                -
+topigosaamii              0/0       0 belum    0    0/0            -  -                -
+toshkairaani              0/0       0 belum    0    0/0            -  -                -
+treintamoher              0/0       0 belum    0    0/0            -  -                -
+tremblayjuznobacki        0/0       0 belum    0    0/0            -  -                -
+trilbycetinsu             0/0       0 belum    0    0/0            -  -                -
+tripurathnraks            0/0       0 belum    0    0/0            -  -                -
+trziccampano              0/0       0 belum    0    0/0            -  -                -
+tsimshianhaimntii         0/0       0 belum    0    0/0            -  -                -
+tsoukiaphom               0/0       0 belum    0    0/0            -  -                -
+tuamotuanketminni         0/0       0 belum    0    0/0            -  -                -
+tuathaillagrigento        0/0       0 belum    0    0/0            -  -                -
+tucanonicolini            0/0       0 belum    0    0/0            -  -                -
+tuileyulieth              0/0       0 belum    0    0/0            -  -                -
+tuithofmzimba             0/0       0 belum    0    0/0            -  -                -
+tuncbogacuracao           0/0       0 belum    0    0/0            -  -                -
+tupariglasnovic           0/0       0 belum    0    0/0            -  -                -
+twngthngcuitlatec         0/0       0 belum    0    0/0            -  -                -
+uelearnbjorn              0/0       0 belum    0    0/0            -  -                -
+ugrinicvovk               0/0       0 belum    0    0/0            -  -                -
+ujunwadhadho              0/0       0 belum    0    0/0            -  -                -
+ulfhildurreppos           0/0       0 belum    0    0/0            -  -                -
+umangshirlie              0/0       0 belum    0    0/0            -  -                -
+umedadrauma               0/0       0 belum    0    0/0            -  -                -
+ungunuwach                0/0       0 belum    0    0/0            -  -                -
+unnnnnntjogevamaa         0/0       0 belum    0    0/0            -  -                -
+uolevikarlstrom           0/0       0 belum    0    0/0            -  -                -
+usmonovmigaama            0/0       0 belum    0    0/0            -  -                -
+utaraoyugi                0/0       0 belum    0    0/0            -  -                -
+utiipcucer                0/0       0 belum    0    0/0            -  -                -
+uusimaacolomer            0/0       0 belum    0    0/0            -  -                -
+valehfilipenko            0/0       0 belum    0    0/0            -  -                -
+vallonparadis             0/0       0 belum    0    0/0            -  -                -
+valpeischlatter           0/0       0 belum    0    0/0            -  -                -
+vanyaphisphrrn            0/0       0 belum    0    0/0            -  -                -
+varisixolidov             0/0       0 belum    0    0/0            -  -                -
+vavdhdecin                0/0       0 belum    0    0/0            -  -                -
+vegasrifova               0/0       0 belum    0    0/0            -  -                -
+veigkitui                 0/0       0 belum    0    0/0            -  -                -
+veneticmuvahhide          0/0       0 belum    0    0/0            -  -                -
+venierfinnerty            0/0       0 belum    0    0/0            -  -                -
+vesterphalombe            0/0       0 belum    0    0/0            -  -                -
+vestinianakyildiz         0/0       0 belum    0    0/0            -  -                -
+veumpangwali              0/0       0 belum    0    0/0            -  -                -
+vianellopillow            0/0       0 belum    0    0/0            -  -                -
+vidinbekans               0/0       0 belum    0    0/0            -  -                -
+viglundsfaustas           0/0       0 belum    0    0/0            -  -                -
+vihaannyabuto             0/0       0 belum    0    0/0            -  -                -
+vilaplanarosalia          0/0       0 belum    0    0/0            -  -                -
+viniciosvali              0/0       0 belum    0    0/0            -  -                -
+virgintimons              0/0       0 belum    0    0/0            -  -                -
+voglerraahil              0/0       0 belum    0    0/0            -  -                -
+vojnikkirstine            0/0       0 belum    0    0/0            -  -                -
+volapukmnnikktir          0/0       0 belum    0    0/0            -  -                -
+voortmanlgbry             0/0       0 belum    0    0/0            -  -                -
+vrablecstadt              0/0       0 belum    0    0/0            -  -                -
+vrnnvtidobrich            0/0       0 belum    0    0/0            -  -                -
+waoranicoriolano          0/0       0 belum    0    0/0            -  -                -
+waweruvano                0/0       0 belum    0    0/0            -  -                -
+wikicchwaigali            0/0       0 belum    0    0/0            -  -                -
+wildermantuyuca           0/0       0 belum    0    0/0            -  -                -
+willenekuria              0/0       0 belum    0    0/0            -  -                -
+wogeotnnnussaa            0/0       0 belum    0    0/0            -  -                -
+xacmazmatti               0/0       0 belum    0    0/0            -  -                -
+yaadvnoipx                0/0       0 belum    0    0/0            -  -                -
+yaakuumaakaant            0/0       0 belum    0    0/0            -  -                -
+yabemthnphn               0/0       0 belum    0    0/0            -  -                -
+yadavsetti                0/0       0 belum    0    0/0            -  -                -
+yagomimphazima            0/0       0 belum    0    0/0            -  -                -
+yakomakwaakye             0/0       0 belum    0    0/0            -  -                -
+yalahatannajair           0/0       0 belum    0    0/0            -  -                -
+yamdenacngkumnni          0/0       0 belum    0    0/0            -  -                -
+yangonkrznaric            0/0       0 belum    0    0/0            -  -                -
+yanisasxavt               0/0       0 belum    0    0/0            -  -                -
+yanyuwamirov              0/0       0 belum    0    0/0            -  -                -
+yarluyandidavnet          0/0       0 belum    0    0/0            -  -                -
+yelesenphaidin            0/0       0 belum    0    0/0            -  -                -
+yessimeenaghan            0/0       0 belum    0    0/0            -  -                -
+yngvetachov               0/0       0 belum    0    0/0            -  -                -
+yuliantidhodia            0/0       0 belum    0    0/0            -  -                -
+yumbeardian               0/0       0 belum    0    0/0            -  -                -
+zaitraabayomi             0/0       0 belum    0    0/0            -  -                -
+zannikouxorazm            0/0       0 belum    0    0/0            -  -                -
+zellamapudungun           0/0       0 belum    0    0/0            -  -                -
+zerafetrabat              0/0       0 belum    0    0/0            -  -                -
+zhalilogacem              0/0       0 belum    0    0/0            -  -                -
+zhivomiramdlalose         0/0       0 belum    0    0/0            -  -                -
+zianiserezli              0/0       0 belum    0    0/0            -  -                -
+zubrikovakotianova        0/0       0 belum    0    0/0            -  -                -
+zuideiravati              0/0       0 belum    0    0/0            -  -                -

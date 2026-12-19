@@ -1,25 +1,25 @@
-GUDANG LAPORAN | update 2026-12-19 18:16:46
+GUDANG LAPORAN | update 2026-12-19 19:00:44
 11000 wallet | 23740 poin | 507 klaim OK | 16 spend settled
 satu tautan untuk semua rapot; rincian ada di file masing-masing folder
 
 === RINGKAS PER FOLDER ===
 folder    wallet     poin  klaim  spend  tautan
 ----------------------------------------------------------------------
-poin1       1000     4075     70     16  https://github.com/enrikobastian/anaksdrapot/blob/main/poin1/POIN1.txt | juara: abimanyuampuh
-poin2       1000     2025     45      0  https://github.com/enrikobastian/anaksdrapot/blob/main/poin2/POIN2.txt | juara: badakkencanapembina
-poin3       1000     4050     90      0  https://github.com/enrikobastian/anaksdrapot/blob/main/poin3/POIN3.txt | juara: liabukusanur
-poin4       1000     4545    101      0  https://github.com/enrikobastian/anaksdrapot/blob/main/poin4/POIN4.txt | juara: koningnitriansky
-poin5       1000     3105     69      0  https://github.com/enrikobastian/anaksdrapot/blob/main/poin5/POIN5.txt | juara: tehrannikssaa
-poin6       1000     1485     33      0  https://github.com/enrikobastian/anaksdrapot/blob/main/poin6/POIN6.txt | juara: keevabraxton
-poin7       1000      810     18      0  https://github.com/enrikobastian/anaksdrapot/blob/main/poin7/POIN7.txt | juara: geracinimadi
-poin8       1000        0      0      0  https://github.com/enrikobastian/anaksdrapot/blob/main/poin8/POIN8.txt | juara: bartleyxurcilava
-poin9       1000        0      0      0  https://github.com/enrikobastian/anaksdrapot/blob/main/poin9/POIN9.txt | juara: tsapralesbamun
-poin10      1000        0      0      0  https://github.com/enrikobastian/anaksdrapot/blob/main/poin10/POIN10.txt | juara: putukwamkashvi
-poin11      1000     3645     81      0  https://github.com/enrikobastian/anaksdrapot/blob/main/poin11/POIN11.txt | juara: sichuangnups
+poin1       1000     4075     70     16  https://github.com/enrikobastian/rapot-sd/blob/main/poin1/POIN1.txt | juara: siihraachkorede
+poin2       1000     2025     45      0  https://github.com/enrikobastian/rapot-sd/blob/main/poin2/POIN2.txt | juara: nykvlpotvin
+poin3       1000     4050     90      0  https://github.com/enrikobastian/rapot-sd/blob/main/poin3/POIN3.txt | juara: liabukusanur
+poin4       1000     4545    101      0  https://github.com/enrikobastian/rapot-sd/blob/main/poin4/POIN4.txt | juara: koningnitriansky
+poin5       1000     3105     69      0  https://github.com/enrikobastian/rapot-sd/blob/main/poin5/POIN5.txt | juara: tehrannikssaa
+poin6       1000     1485     33      0  https://github.com/enrikobastian/rapot-sd/blob/main/poin6/POIN6.txt | juara: keevabraxton
+poin7       1000      810     18      0  https://github.com/enrikobastian/rapot-sd/blob/main/poin7/POIN7.txt | juara: geracinimadi
+poin8       1000        0      0      0  https://github.com/enrikobastian/rapot-sd/blob/main/poin8/POIN8.txt | juara: bartleyxurcilava
+poin9       1000        0      0      0  https://github.com/enrikobastian/rapot-sd/blob/main/poin9/POIN9.txt | juara: tsapralesbamun
+poin10      1000        0      0      0  https://github.com/enrikobastian/rapot-sd/blob/main/poin10/POIN10.txt | juara: putukwamkashvi
+poin11      1000     3645     81      0  https://github.com/enrikobastian/rapot-sd/blob/main/poin11/POIN11.txt | juara: sichuangnups
 
 === TAUTAN LENGKAP ===
-- poin1..11: https://github.com/enrikobastian/anaksdrapot/blob/main/poin1/POIN1.txt (dan seterusnya)
-- detail1..11: https://github.com/enrikobastian/anaksdrapot/blob/main/poin1/DETAIL1.txt (klaim brp kali, isi ulang, settled, saldo)
-- mining1..11: https://github.com/enrikobastian/anaksdrapot/blob/main/mining1/MINING1.txt (buku hitung anak sekolah)
-- endpoint: https://github.com/enrikobastian/anaksdrapot/blob/main/ENDPOINT.txt (cek titik akhir FLOP, cache 6 jam)
-- status: https://github.com/enrikobastian/anaksdrapot/blob/main/STATUS.txt
+- poin1..11: https://github.com/enrikobastian/rapot-sd/blob/main/poin1/POIN1.txt (dan seterusnya)
+- detail1..11: https://github.com/enrikobastian/rapot-sd/blob/main/poin1/DETAIL1.txt (klaim brp kali, isi ulang, settled, saldo)
+- mining1..11: https://github.com/enrikobastian/rapot-sd/blob/main/mining1/MINING1.txt (buku hitung anak sekolah)
+- endpoint: https://github.com/enrikobastian/rapot-sd/blob/main/ENDPOINT.txt (cek titik akhir FLOP, cache 6 jam)
+- status: https://github.com/enrikobastian/rapot-sd/blob/main/STATUS.txt
