@@ -1,4 +1,4 @@
-RAPOT ANAKSD | update 2026-12-20 17:39:51
+RAPOT ANAKSD | update 2026-12-20 18:05:16
 repo ini hanya membaca data lokal (folder faucet & belanja) - tidak memanggil endpoint,
 jadi setelah semua akun punya laporan tidak ada lagi yang perlu dicek ke jaringan.
 
@@ -24,4 +24,4 @@ jadi setelah semua akun punya laporan tidak ada lagi yang perlu dicek ke jaringa
   DETAILn.txt  per akun: klaim brp kali, isi ulang, spend settled, saldo cache
   MININGn.txt  buku hitung langkah demi langkah (gaya anak sekolah)
   ENDPOINT.txt  status titik akhir FLOP (hasil cache 6 jam)
-  terakhir disusun: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11
+  terakhir disusun: 1

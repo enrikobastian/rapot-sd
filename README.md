@@ -8,6 +8,7 @@ Tidak ada endpoint yang dipanggil dari repo ini (kecuali `ENDPOINT.txt` yang dic
 - [GUDANG LAPORAN](https://github.com/enrikobastian/rapot-sd/blob/main/GUDANG-LAPORAN.txt) — semua folder dalam 1 tautan
 - [STATUS](https://github.com/enrikobastian/rapot-sd/blob/main/STATUS.txt) — sekarang bagaimana
 - [ENDPOINT](https://github.com/enrikobastian/rapot-sd/blob/main/ENDPOINT.txt) — status titik akhir FLOP
+- [EFISIENSI](https://github.com/enrikobastian/rapot-sd/blob/main/EFISIENSI.txt) — dibayar vs voucher yang didapat
 
 - poin1: [POIN1.txt](https://github.com/enrikobastian/rapot-sd/blob/main/poin1/POIN1.txt) · [DETAIL1.txt](https://github.com/enrikobastian/rapot-sd/blob/main/poin1/DETAIL1.txt) · [MINING1.txt](https://github.com/enrikobastian/rapot-sd/blob/main/mining1/MINING1.txt)
 - poin2: [POIN2.txt](https://github.com/enrikobastian/rapot-sd/blob/main/poin2/POIN2.txt) · [DETAIL2.txt](https://github.com/enrikobastian/rapot-sd/blob/main/poin2/DETAIL2.txt) · [MINING2.txt](https://github.com/enrikobastian/rapot-sd/blob/main/mining2/MINING2.txt)

@@ -1,0 +1,59 @@
+EFISIENSI SPEND | update 2026-12-20 18:05:16
+voucher = min(settled spend, tarif). tarif = 2e-8 FLOP x G_n terverifikasi.
+kalau kolom bayar >> tarif, selisihnya hangus: tidak menambah voucher.
+
+spend tercatat : 43
+  settled      : 0
+  gagal        : 26
+  tanpa field  : 43 (log lama, sebelum 5 field)
+dibayar total  : 11.5409 FLOP
+tarif total    : 0.000000 FLOP
+voucher total  : 0.000000
+efisiensi      : 0.000% (voucher/dibayar)
+overspend      : 0x tarif
+
+akun     settle        bayar       tarif    voucher       %  nama / model
+------------------------------------------------------------------------------------------------
+belanja1   ?            1.6851    0.000000          -       -  tilinnnuvn / -
+belanja1   ?            1.6851    0.000000          -       -  kaohsiungjesika / -
+belanja1   ?            0.9350    0.000000          -       -  veracruzsbuhi / -
+belanja1   ?            0.6057    0.000000          -       -  sarvarkandahar / -
+belanja1   ?            0.5100    0.000000          -       -  ubbisonikaa / -
+belanja1   ?            0.5100    0.000000          -       -  sonagavessie / -
+belanja1   ?            0.5100    0.000000          -       -  olgertsthakali / -
+belanja1   ?            0.5100    0.000000          -       -  dotyalijanneth / -
+belanja1   ?            0.5100    0.000000          -       -  siihraachkorede / -
+belanja1   ?            0.5100    0.000000          -       -  thorgautskemal / -
+belanja1   ?            0.5100    0.000000          -       -  agaliotesvelandia / -
+belanja1   ?            0.5100    0.000000          -       -  ilariesbarbaro / -
+belanja1   ?            0.5100    0.000000          -       -  thomakouremun / -
+belanja1   ?            0.5100    0.000000          -       -  macartbudaqli / -
+belanja1   ?            0.5100    0.000000          -       -  svetlanarallia / -
+belanja1   ?            0.5100    0.000000          -       -  bontokdoibhilin / -
+belanja1   ?            0.5100    0.000000          -       -  nyankoleheryanto / -
+belanja1   ?            0.0000    0.000000          -       -  nyankoleheryanto / -
+belanja1   ?            0.0000    0.000000          -       -  kaohsiungjesika / -
+belanja1   ?            0.0000    0.000000          -       -  likilahuttunen / -
+belanja1   ?            0.0000    0.000000          -       -  mhmdmynnodanga / -
+belanja1   ?            0.0000    0.000000          -       -  zenagrizzo / -
+belanja1   ?            0.0000    0.000000          -       -  wynantsmunsee / -
+belanja1   ?            0.0000    0.000000          -       -  federacijaorlena / -
+belanja1   ?            0.0000    0.000000          -       -  veyslliiliyah / -
+belanja1   ?            0.0000    0.000000          -       -  bhainingivalds / -
+belanja1   ?            0.0000    0.000000          -       -  barkahsalumets / -
+belanja1   ?            0.0000    0.000000          -       -  deividassankuru / -
+belanja1   ?            0.0000    0.000000          -       -  shrqybrantley / -
+belanja1   ?            0.0000    0.000000          -       -  alajajyanurban / -
+belanja1   ?            0.0000    0.000000          -       -  kaidenubaghara / -
+belanja1   ?            0.0000    0.000000          -       -  herrmannergonul / -
+belanja1   ?            0.0000    0.000000          -       -  gilbertmahdiev / -
+belanja1   ?            0.0000    0.000000          -       -  hartnettnomasonto / -
+belanja1   ?            0.0000    0.000000          -       -  ioneliasouthland / -
+belanja1   ?            0.0000    0.000000          -       -  daniquewaritai / -
+belanja1   ?            0.0000    0.000000          -       -  jadidaoktovius / -
+belanja1   ?            0.0000    0.000000          -       -  wirafedtheokleia / -
+belanja1   ?            0.0000    0.000000          -       -  wirafedtheokleia / -
+belanja1   ?            0.0000    0.000000          -       -  pirriyamwinzi / -
+belanja1   ?            0.0000    0.000000          -       -  guntaivrhovec / -
+belanja1   ?            0.0000    0.000000          -       -  kaohsiungjesika / -
+belanja1   ?            0.0000    0.000000          -       -  penolesudyati / -
