@@ -1,4 +1,4 @@
-POIN LEADERBOARD 7 | update 2026-12-20 17:02:57
+POIN LEADERBOARD 7 | update 2026-12-20 17:15:59
 1000 wallet | total poin 810
 cara hitung: klaim faucet OK x20 + spend settled x50 + tiap 1 FLOP klaim x5
 (angka latihan untuk latihan sekolah; bukan skor resmi FLOP)
