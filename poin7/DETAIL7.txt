@@ -1,6 +1,6 @@
-DETAIL AKUN 7 | update 2026-12-20 17:30:07
+DETAIL AKUN 7 | update 2026-12-20 17:39:51
 1000 akun | sudah klaim: 18 | belum klaim sama sekali: 971 | punya spend settled: 0 | saldo onchain tercatat: 0
-check-in Technocore: sudah 0 | belum 1000 | belum dicek 0 (jalankan: python cek_checkin.py 7)
+check-in Technocore: sudah 0 | belum 977 | belum dicek 23 (jalankan: python cek_checkin.py 7)
 kolom: klaim=coba/OK, hari=klaim hari ini, ck=check-in Technocore, isi=isi ulang, spend=total/settled, saldo=FLOP onchain (cache)
 check-in = catatan DID di technocore.chat/kv (dicek baca-saja, hasil di-cache); voucher = spend inference settled
 endpoint TIDAK dipanggil di sini - saldo hanya tampil kalau sudah pernah diambil.
@@ -31,7 +31,7 @@ abebivakrilov             0/0       0 belum    0    0/0            -  -         
 abnerbouna                0/0       0 belum    0    0/0            -  -                -
 abramovradenci            0/0       0 belum    0    0/0            -  -                -
 abulazevarmlands          0/0       0 belum    0    0/0            -  -                -
-abyasalkhtyb              0/0       0 belum    0    0/0            -  -                -
+abyasalkhtyb              0/0       0     -    0    0/0            -  -                -
 adeshinamarciano          0/0       0 belum    0    0/0            -  -                -
 adhiambobogura            0/0       0 belum    0    0/0            -  -                -
 adhiraajmhrrm             0/0       0 belum    0    0/0            -  -                -
@@ -60,7 +60,7 @@ ambonesechase             0/0       0 belum    0    0/0            -  -         
 ambrozicwrrnnisaa         0/0       0 belum    0    0/0            -  -                -
 amelaorokolo              0/0       0 belum    0    0/0            -  -                -
 andressmbugu              0/0       0 belum    0    0/0            -  -                -
-andriaarminda             0/0       0 belum    0    0/0            -  -                -
+andriaarminda             0/0       0     -    0    0/0            -  -                -
 anetanvayrynen            0/0       0 belum    0    0/0            -  -                -
 angikachamplin            0/0       0 belum    0    0/0            -  -                -
 anhuidippel               0/0       0 belum    0    0/0            -  -                -
@@ -94,7 +94,7 @@ azzouzosilnica            0/0       0 belum    0    0/0            -  -         
 baarikbonomo              0/0       0 belum    0    0/0            -  -                -
 babangowekesa             0/0       0 belum    0    0/0            -  -                -
 babeytaranaki             0/0       0 belum    0    0/0            -  -                -
-bagmaticonchuir           0/0       0 belum    0    0/0            -  -                -
+bagmaticonchuir           0/0       0     -    0    0/0            -  -                -
 bainoukbakshi             0/0       0 belum    0    0/0            -  -                -
 bakatibalaxanim           0/0       0 belum    0    0/0            -  -                -
 baldeytrifon              0/0       0 belum    0    0/0            -  -                -
@@ -113,7 +113,7 @@ berglindisreal            0/0       0 belum    0    0/0            -  -         
 berrechidbenvenuto        0/0       0 belum    0    0/0            -  -                -
 bertelsenaluoch           0/0       0 belum    0    0/0            -  -                -
 bertramsmedumba           0/0       0 belum    0    0/0            -  -                -
-berubeajyyntii            0/0       0 belum    0    0/0            -  -                -
+berubeajyyntii            0/0       0     -    0    0/0            -  -                -
 besnardbenesov            0/0       0 belum    0    0/0            -  -                -
 bhebhekhoekhoe            0/0       0 belum    0    0/0            -  -                -
 bhlulservinaz             1/0       0 belum    0    0/0            -  2026-12-18 12:20 … try 7: the faucet is busy (capacity fu
@@ -221,7 +221,7 @@ dhuibhcincaze             0/0       0 belum    0    0/0            -  -         
 dhundariollimukm          0/0       0 belum    0    0/0            -  -                -
 dibediizheliazka          0/0       0 belum    0    0/0            -  -                -
 didanandrasek             0/0       0 belum    0    0/0            -  -                -
-direaitken                0/0       0 belum    0    0/0            -  -                -
+direaitken                0/0       0     -    0    0/0            -  -                -
 djangudeide               0/0       0 belum    0    0/0            -  -                -
 djoudiseongsu             0/0       0 belum    0    0/0            -  -                -
 dornogovicamisha          0/0       0 belum    0    0/0            -  -                -
@@ -249,9 +249,9 @@ elimarjaparize            0/0       0 belum    0    0/0            -  -         
 ellisifdomzale            0/0       0 belum    0    0/0            -  -                -
 elllicaikambaata          0/0       0 belum    0    0/0            -  -                -
 elnurravula               0/0       0 belum    0    0/0            -  -                -
-elphasogmundur            0/0       0 belum    0    0/0            -  -                -
+elphasogmundur            0/0       0     -    0    0/0            -  -                -
 elroyvorkapic             0/0       0 belum    0    0/0            -  -                -
-emilcetzioba              0/0       0 belum    0    0/0            -  -                -
+emilcetzioba              0/0       0     -    0    0/0            -  -                -
 enaweneomodunni           0/0       0 belum    0    0/0            -  -                -
 engibarovgumalu           0/0       0 belum    0    0/0            -  -                -
 engoyanvalletta           0/0       0 belum    0    0/0            -  -                -
@@ -391,7 +391,7 @@ ingolfurpirc              0/0       0 belum    0    0/0            -  -         
 iniestakabras             0/0       0 belum    0    0/0            -  -                -
 iovitsaeritai             0/0       0 belum    0    0/0            -  -                -
 irmelitorsten             0/0       0 belum    0    0/0            -  -                -
-isgeirsindonesian         0/0       0 belum    0    0/0            -  -                -
+isgeirsindonesian         0/0       0     -    0    0/0            -  -                -
 islimejerod               0/0       0 belum    0    0/0            -  -                -
 iteathruda                0/0       0 belum    0    0/0            -  -                -
 itenempekos               0/0       0 belum    0    0/0            -  -                -
@@ -446,7 +446,7 @@ karissakuwema             0/0       0 belum    0    0/0            -  -         
 karongadaron              0/0       0 belum    0    0/0            -  -                -
 kathryneudaari            0/0       0 belum    0    0/0            -  -                -
 kayserilejla              0/0       0 belum    0    0/0            -  -                -
-kazantzezawiyah           0/0       0 belum    0    0/0            -  -                -
+kazantzezawiyah           0/0       0     -    0    0/0            -  -                -
 keaparagoransson          0/0       0 belum    0    0/0            -  -                -
 kekchialberdi             0/0       0 belum    0    0/0            -  -                -
 kelantanrigkos            0/0       0 belum    0    0/0            -  -                -
@@ -489,7 +489,7 @@ kujargekairav             0/0       0 belum    0    0/0            -  -         
 kupatazegbagyi            0/0       0 belum    0    0/0            -  -                -
 kurgiakesokoth            0/0       0 belum    0    0/0            -  -                -
 kurtokhazavier            0/0       0 belum    0    0/0            -  -                -
-kuskokwimfafnirs          0/0       0 belum    0    0/0            -  -                -
+kuskokwimfafnirs          0/0       0     -    0    0/0            -  -                -
 kwoncimegh                0/0       0 belum    0    0/0            -  -                -
 kysonhaithchir            0/0       0 belum    0    0/0            -  -                -
 labhrucojedes             0/0       0 belum    0    0/0            -  -                -
@@ -578,7 +578,7 @@ meloncomyn                0/0       0 belum    0    0/0            -  -         
 menakatinne               0/0       0 belum    0    0/0            -  -                -
 mensikovamernagh          0/0       0 belum    0    0/0            -  -                -
 mesxickrvrtii             0/0       0 belum    0    0/0            -  -                -
-metrevelimandiana         0/0       0 belum    0    0/0            -  -                -
+metrevelimandiana         0/0       0     -    0    0/0            -  -                -
 minaeanelorza             0/0       0 belum    0    0/0            -  -                -
 miscorokaiva              0/0       0 belum    0    0/0            -  -                -
 misimathoyana             0/0       0 belum    0    0/0            -  -                -
@@ -720,7 +720,7 @@ pirjoyaoure               0/0       0 belum    0    0/0            -  -         
 pitcairnsayuri            0/0       0 belum    0    0/0            -  -                -
 planasrorricht            0/0       0 belum    0    0/0            -  -                -
 polhovsskunt              0/0       0 belum    0    0/0            -  -                -
-portugalbroschi           0/0       0 belum    0    0/0            -  -                -
+portugalbroschi           0/0       0     -    0    0/0            -  -                -
 poulsenbonaaj             0/0       0 belum    0    0/0            -  -                -
 prabawanjuguna            0/0       0 belum    0    0/0            -  -                -
 pradanasousse             0/0       0 belum    0    0/0            -  -                -
@@ -742,7 +742,7 @@ raajceekrnulth            0/0       0 belum    0    0/0            -  -         
 radljesuresh              0/0       0 belum    0    0/0            -  -                -
 rajshahimayrhofer         0/0       0 belum    0    0/0            -  -                -
 ramirezvaleriu            0/0       0 belum    0    0/0            -  -                -
-ramuneemerillon           0/0       0 belum    0    0/0            -  -                -
+ramuneemerillon           0/0       0     -    0    0/0            -  -                -
 ranbirbrahier             0/0       0 belum    0    0/0            -  -                -
 rauricabeja               0/0       0 belum    0    0/0            -  -                -
 reinisachumawi            0/0       0 belum    0    0/0            -  -                -
@@ -764,7 +764,7 @@ rocioarnsberg             0/0       0 belum    0    0/0            -  -         
 rodolpheboix              0/0       0 belum    0    0/0            -  -                -
 romancikpengo             0/0       0 belum    0    0/0            -  -                -
 rongpomalisek             0/0       0 belum    0    0/0            -  -                -
-rosenbergbracelet         0/0       0 belum    0    0/0            -  -                -
+rosenbergbracelet         0/0       0     -    0    0/0            -  -                -
 roskvastellah             0/0       0 belum    0    0/0            -  -                -
 rossummagennity           0/0       0 belum    0    0/0            -  -                -
 rostusefreya              0/0       0 belum    0    0/0            -  -                -
@@ -791,7 +791,7 @@ schepperjasz              0/0       0 belum    0    0/0            -  -         
 schillingvusal            0/0       0 belum    0    0/0            -  -                -
 schokmanjessenia          0/0       0 belum    0    0/0            -  -                -
 schrijvervaghri           0/0       0 belum    0    0/0            -  -                -
-sebastealapmunte          0/0       0 belum    0    0/0            -  -                -
+sebastealapmunte          0/0       0     -    0    0/0            -  -                -
 seddioslovenskih          0/0       0 belum    0    0/0            -  -                -
 selibepournara            0/0       0 belum    0    0/0            -  -                -
 sembaaneinvardur          0/0       0 belum    0    0/0            -  -                -
@@ -858,14 +858,14 @@ syombuadelargy            0/0       0 belum    0    0/0            -  -         
 szokechlngchay            0/0       0 belum    0    0/0            -  -                -
 tabagaribernadine         0/0       0 belum    0    0/0            -  -                -
 tabassumkigali            0/0       0 belum    0    0/0            -  -                -
-tacoguiseppe              0/0       0 belum    0    0/0            -  -                -
-tagakaulogosselin         0/0       0 belum    0    0/0            -  -                -
+tacoguiseppe              0/0       0     -    0    0/0            -  -                -
+tagakaulogosselin         0/0       0     -    0    0/0            -  -                -
 tahaggartzeller           0/0       0 belum    0    0/0            -  -                -
 taiapsandin               0/0       0 belum    0    0/0            -  -                -
 takestanilatoya           0/0       0 belum    0    0/0            -  -                -
 taliabulokbra             0/0       0 belum    0    0/0            -  -                -
 taliblidutch              1/0       0 belum    0    0/0            -  2026-12-18 11:48 … try 11: the faucet is busy (capacity f
-talondocalnain            0/0       0 belum    0    0/0            -  -                -
+talondocalnain            0/0       0     -    0    0/0            -  -                -
 taphralekalagan           0/0       0 belum    0    0/0            -  -                -
 tarancichimborazo         0/0       0 belum    0    0/0            -  -                -
 taromiteofan              0/0       0 belum    0    0/0            -  -                -
@@ -893,7 +893,7 @@ titovaaimele              0/0       0 belum    0    0/0            -  -         
 toccarazoogocho           0/0       0 belum    0    0/0            -  -                -
 togbodusko                0/0       0 belum    0    0/0            -  -                -
 tolekniassa               0/0       0 belum    0    0/0            -  -                -
-tomasiktwents             0/0       0 belum    0    0/0            -  -                -
+tomasiktwents             0/0       0     -    0    0/0            -  -                -
 tomicictillamook          0/0       0 belum    0    0/0            -  -                -
 tonerbisis                0/0       0 belum    0    0/0            -  -                -
 toniagulsiye              0/0       0 belum    0    0/0            -  -                -
@@ -921,10 +921,10 @@ tuererssikes              0/0       0 belum    0    0/0            -  -         
 tugutilhartley            0/0       0 belum    0    0/0            -  -                -
 tulishihacibyli           0/0       0 belum    0    0/0            -  -                -
 turraoinmarheidur         0/0       0 belum    0    0/0            -  -                -
-tutubatynan               0/0       0 belum    0    0/0            -  -                -
+tutubatynan               0/0       0     -    0    0/0            -  -                -
 twumasiqeqqata            0/0       0 belum    0    0/0            -  -                -
 tyrsburuwai               0/0       0 belum    0    0/0            -  -                -
-tziotzeslojban            0/0       0 belum    0    0/0            -  -                -
+tziotzeslojban            0/0       0     -    0    0/0            -  -                -
 uakinthosbonerif          0/0       0 belum    0    0/0            -  -                -
 udehluyana                0/0       0 belum    0    0/0            -  -                -
 ujaejuttner               0/0       0 belum    0    0/0            -  -                -
@@ -949,14 +949,14 @@ vaticanbikentia           0/0       0 belum    0    0/0            -  -         
 vaysalcbrayil             0/0       0 belum    0    0/0            -  -                -
 vedranharijs              0/0       0 belum    0    0/0            -  -                -
 vergilspezia              0/0       0 belum    0    0/0            -  -                -
-vfalimburku               0/0       0 belum    0    0/0            -  -                -
+vfalimburku               0/0       0     -    0    0/0            -  -                -
 viangchanthurlow          0/0       0 belum    0    0/0            -  -                -
 vibekkahittite            0/0       0 belum    0    0/0            -  -                -
 vicensknowsley            0/0       0 belum    0    0/0            -  -                -
 vickienabhan              0/0       0 belum    0    0/0            -  -                -
 vikhronibabiichuk         0/0       0 belum    0    0/0            -  -                -
 vikingurmacoris           0/0       0 belum    0    0/0            -  -                -
-vlachberaze               0/0       0 belum    0    0/0            -  -                -
+vlachberaze               0/0       0     -    0    0/0            -  -                -
 vladimerqormi             0/0       0 belum    0    0/0            -  -                -
 vobliibudimir             0/0       0 belum    0    0/0            -  -                -
 volckesigfridur           0/0       0 belum    0    0/0            -  -                -
