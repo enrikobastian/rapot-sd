@@ -1,4 +1,4 @@
-PENDING | update 2026-12-20 17:30:13
+PENDING | update 2026-12-20 17:40:02
 1,387 wallet pending (gagal >30 menit, belum berhasil lagi) dari 3,247 kegagalan tercatat
 sumber: faucet_klaim.jsonl + belanja_klaim.jsonl semua folder (baca lokal, tanpa endpoint)
 arti pending: wallet pernah gagal, belum ada klaim OK sesudahnya
