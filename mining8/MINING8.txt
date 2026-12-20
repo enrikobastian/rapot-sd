@@ -1,4 +1,4 @@
-MINING 8 | Buku Hitung Anak Sekolah | update 2026-12-19 19:00:44
+MINING 8 | Buku Hitung Anak Sekolah | update 2026-12-20 17:02:57
 Cara pakai: baca dari atas ke bawah, angkanya dihitung pelan-pelan.
 
 --- BAB 1: Menghitung wallet ---

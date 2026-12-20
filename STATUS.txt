@@ -1,4 +1,4 @@
-RAPOT ANAKSD | update 2026-12-19 19:00:44
+RAPOT ANAKSD | update 2026-12-20 17:02:59
 repo ini hanya membaca data lokal (folder faucet & belanja) - tidak memanggil endpoint,
 jadi setelah semua akun punya laporan tidak ada lagi yang perlu dicek ke jaringan.
 

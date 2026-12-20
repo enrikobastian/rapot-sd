@@ -1,4 +1,4 @@
-MINING 2 | Buku Hitung Anak Sekolah | update 2026-12-19 19:00:43
+MINING 2 | Buku Hitung Anak Sekolah | update 2026-12-20 17:02:56
 Cara pakai: baca dari atas ke bawah, angkanya dihitung pelan-pelan.
 
 --- BAB 1: Menghitung wallet ---
@@ -7,10 +7,10 @@ Ada 1000 wallet di folder 2.
   Kalau 10 wallet per baris, ada 100 baris.
 
 --- BAB 2: Menghitung klaim ---
-Percobaan klaim tercatat: 649 kali.
+Percobaan klaim tercatat: 1533 kali.
   Yang berhasil: 220 kali.
-  Yang gagal: 429 kali.
-  220 + 429 = 649 (cocok!)
+  Yang gagal: 1313 kali.
+  220 + 1313 = 1533 (cocok!)
 
 --- BAB 3: Menghitung FLOP ---
 Perkiraan FLOP masuk: 225.00 FLOP.

@@ -1,5 +1,5 @@
-DETAIL AKUN 6 | update 2026-12-19 19:00:44
-1000 akun | sudah klaim: 33 | belum klaim sama sekali: 933 | punya spend settled: 0 | saldo onchain tercatat: 0
+DETAIL AKUN 6 | update 2026-12-20 17:02:57
+1000 akun | sudah klaim: 176 | belum klaim sama sekali: 676 | punya spend settled: 0 | saldo onchain tercatat: 0
 check-in Technocore: sudah 0 | belum 1000 | belum dicek 0 (jalankan: python cek_checkin.py 6)
 kolom: klaim=coba/OK, hari=klaim hari ini, ck=check-in Technocore, isi=isi ulang, spend=total/settled, saldo=FLOP onchain (cache)
 check-in = catatan DID di technocore.chat/kv (dicek baca-saja, hasil di-cache); voucher = spend inference settled
@@ -7,43 +7,185 @@ endpoint TIDAK dipanggil di sini - saldo hanya tampil kalau sudah pernah diambil
 
 nama                       klaim hari    ck  isi      spend    saldo  terakhir         pesan
 --------------------------------------------------------------------------------------------------------------
+aatiyrciinnu              1/1       1 belum    0    0/0            -  2026-12-20 00:23 Faucet accepted: 5 FLOP (tx 0xb561be7fd0
+aklanmoricova             1/1       1 belum    0    0/0            -  2026-12-20 00:45 Faucet accepted: 5 FLOP (tx 0x32a51e09f8
+alamblakjerrie            1/1       1 belum    0    0/0            -  2026-12-20 00:10 Faucet accepted: 5 FLOP (tx 0x4ef32d6725
+amanayezehetner           1/1       1 belum    0    0/0            -  2026-12-20 00:29 Faucet accepted: 5 FLOP (tx 0xea118247c3
+amletobakraze             1/1       1 belum    0    0/0            -  2026-12-20 00:59 Faucet accepted: 5 FLOP (tx 0x666e574309
 aoibheannmarcelle         1/1       0 belum    0    0/0            -  2026-12-18 05:47 Faucet accepted: 5 FLOP (tx 0x4e1512bfd9
+arsenakebouillon          2/1       1 belum    0    0/0            -  2026-12-20 00:05 Faucet accepted: 5 FLOP (tx 0xea141b4b1c
 ayandabipaashaa           1/1       0 belum    0    0/0            -  2026-12-18 04:56 Faucet accepted: 5 FLOP (tx 0x2c9f0ce674
 badimayarosars            1/1       0 belum    0    0/0            -  2026-12-18 05:23 Faucet accepted: 5 FLOP (tx 0x68e73e1f72
-baleriaheraldo            1/1       0 belum    0    0/0            -  2026-12-18 06:38 Faucet accepted: 5 FLOP (tx 0x9d66496c5f
+baleriaheraldo            2/1       0 belum    0    0/0            -  2026-12-20 00:19 … try 5: the faucet is busy (capacity fu
+bamideleionut             1/1       1 belum    0    0/0            -  2026-12-20 00:45 Faucet accepted: 5 FLOP (tx 0xbd6bd32fa4
+barraqmoletai             2/1       1 belum    0    0/0            -  2026-12-20 00:40 Faucet accepted: 5 FLOP (tx 0xf1cc51c68c
+becharjendekova           1/1       1 belum    0    0/0            -  2026-12-20 00:22 Faucet accepted: 5 FLOP (tx 0xf31ad55d64
+berksaynevis              1/1       1 belum    0    0/0            -  2026-12-20 01:58 Faucet accepted: 5 FLOP (tx 0x5d69078a6d
 bhjmnnteng                1/1       0 belum    0    0/0            -  2026-12-17 21:36 Faucet accepted: 5 FLOP (tx 0x6ef40bd1b7
-bolandzebulon             1/1       0 belum    0    0/0            -  2026-12-18 11:53 Faucet accepted: 5 FLOP (tx 0xbcb202ab26
-brmnsileibi               1/1       0 belum    0    0/0            -  2026-12-18 05:59 Faucet accepted: 5 FLOP (tx 0x0dbb755990
+bolandzebulon             2/1       0 belum    0    0/0            -  2026-12-20 00:33 … try 13: the faucet is busy (capacity f
+borbalaazbrgh             1/1       1 belum    0    0/0            -  2026-12-20 01:14 Faucet accepted: 5 FLOP (tx 0xeb4351b918
+boyajyanmundang           1/1       1 belum    0    0/0            -  2026-12-20 00:49 Faucet accepted: 5 FLOP (tx 0xb26292f7ac
+brmnsileibi               2/1       0 belum    0    0/0            -  2026-12-20 00:36 … try 3: the faucet is busy (capacity fu
+brunnerzepeda             1/1       1 belum    0    0/0            -  2026-12-20 01:01 Faucet accepted: 5 FLOP (tx 0xb7efd21ba0
+bukharicjunyeong          1/1       1 belum    0    0/0            -  2026-12-20 01:12 HTTP 503 | Faucet accepted: 5 FLOP (tx 0
+cagneyhettner             1/1       1 belum    0    0/0            -  2026-12-20 00:47 Faucet accepted: 5 FLOP (tx 0x312817bc71
+caoimhintrajche           1/1       1 belum    0    0/0            -  2026-12-20 00:26 Faucet accepted: 5 FLOP (tx 0x2747ecda07
+caucanotburga             2/1       1 belum    0    0/0            -  2026-12-20 01:38 Faucet accepted: 5 FLOP (tx 0x1c7c3fe780
+cenancalderdale           1/1       1 belum    0    0/0            -  2026-12-20 00:45 Faucet accepted: 5 FLOP (tx 0x56a0ff632b
+ceylonkoboko              1/1       1 belum    0    0/0            -  2026-12-20 00:18 Faucet accepted: 5 FLOP (tx 0xbb1572dae8
+chileanavrelii            1/1       1 belum    0    0/0            -  2026-12-20 00:41 Faucet accepted: 5 FLOP (tx 0x7d40c678aa
+chlefsaoraidhe            1/1       1 belum    0    0/0            -  2026-12-20 01:26 Faucet accepted: 5 FLOP (tx 0x29c8b00ea8
+chloiemekhala             1/1       1 belum    0    0/0            -  2026-12-20 01:37 Faucet accepted: 5 FLOP (tx 0x46a7ba459e
+cliffbunak                1/1       1 belum    0    0/0            -  2026-12-20 00:36 Faucet accepted: 5 FLOP (tx 0xd8af957a8d
+clippertonayesha          1/1       1 belum    0    0/0            -  2026-12-20 00:43 Faucet accepted: 5 FLOP (tx 0x1e0dd59aef
+cochabambamukbile         1/1       1 belum    0    0/0            -  2026-12-20 01:15 Faucet accepted: 5 FLOP (tx 0x6a2a4f896a
+commentnaditsa            2/1       1 belum    0    0/0            -  2026-12-20 00:50 Faucet accepted: 5 FLOP (tx 0x2bc3a302e9
+coricgarlali              1/1       1 belum    0    0/0            -  2026-12-20 01:32 Faucet accepted: 5 FLOP (tx 0x6822e6a202
 corralesargobba           1/1       0 belum    0    0/0            -  2026-12-17 20:19 Faucet accepted: 5 FLOP (tx 0x88d0650c69
-dalzielloureiro           1/1       0 belum    0    0/0            -  2026-12-18 06:51 Faucet accepted: 5 FLOP (tx 0x0a85cb7c0c
+cremonesimahasu           1/1       1 belum    0    0/0            -  2026-12-20 00:53 Faucet accepted: 5 FLOP (tx 0xbd5978c118
+cupickirya                1/1       1 belum    0    0/0            -  2026-12-20 01:41 Faucet accepted: 5 FLOP (tx 0x2eaee16048
+dalzielloureiro           2/1       0 belum    0    0/0            -  2026-12-20 01:40 maks percobaan
+dambanghjaltis            1/1       1 belum    0    0/0            -  2026-12-20 01:32 Faucet accepted: 5 FLOP (tx 0x0098cd5025
+damyantilasgerdi          1/1       1 belum    0    0/0            -  2026-12-20 01:23 Faucet accepted: 5 FLOP (tx 0xedfec542c9
+danangtogoyo              1/1       1 belum    0    0/0            -  2026-12-20 01:12 Faucet accepted: 5 FLOP (tx 0xa9937f0e9c
+darleenyaygir             1/1       1 belum    0    0/0            -  2026-12-20 00:46 Faucet accepted: 5 FLOP (tx 0xa12c7c388f
+dijkmansint               1/1       1 belum    0    0/0            -  2026-12-20 00:51 Faucet accepted: 5 FLOP (tx 0x5e8c542516
+docquieriqlim             1/1       1 belum    0    0/0            -  2026-12-20 01:29 Faucet accepted: 5 FLOP (tx 0xd8c5bddb00
+drakefynwy                1/1       1 belum    0    0/0            -  2026-12-20 00:44 Faucet accepted: 5 FLOP (tx 0x4c47a702e1
+duquecirkulane            2/1       1 belum    0    0/0            -  2026-12-20 00:19 Faucet accepted: 5 FLOP (tx 0xb213c93064
+elemagmungaka             1/1       1 belum    0    0/0            -  2026-12-20 00:32 Faucet accepted: 5 FLOP (tx 0xfcadebf7d2
 epiegbadebo               1/1       0 belum    0    0/0            -  2026-12-18 03:13 Faucet accepted: 5 FLOP (tx 0x83980f484d
+erkilicleidhinn           1/1       1 belum    0    0/0            -  2026-12-20 01:07 Faucet accepted: 5 FLOP (tx 0x7e2f50ff35
 escuintlapollie           1/1       0 belum    0    0/0            -  2026-12-18 07:06 Faucet accepted: 5 FLOP (tx 0x42565eefc9
-fdyyviolet                1/1       0 belum    0    0/0            -  2026-12-18 06:56 Faucet accepted: 5 FLOP (tx 0x4978809fb9
+espiritobioleta           1/1       1 belum    0    0/0            -  2026-12-20 01:17 Faucet accepted: 5 FLOP (tx 0x2c27fcd773
+fdyyviolet                2/1       0 belum    0    0/0            -  2026-12-20 00:22 … try 7: the faucet is busy (capacity fu
+gansuwisaar               1/1       1 belum    0    0/0            -  2026-12-20 01:47 Faucet accepted: 5 FLOP (tx 0x488f1437dd
+geshotumkurt              1/1       1 belum    0    0/0            -  2026-12-20 01:49 Faucet accepted: 5 FLOP (tx 0x9122be468d
+giesstrupp                1/1       1 belum    0    0/0            -  2026-12-20 00:35 Faucet accepted: 5 FLOP (tx 0x3cbbf99a77
+glavorbishjit             1/1       1 belum    0    0/0            -  2026-12-20 01:45 Faucet accepted: 5 FLOP (tx 0x9b933f077d
+gorklualuo                1/1       1 belum    0    0/0            -  2026-12-20 01:51 Faucet accepted: 5 FLOP (tx 0xc434e96891
+gudfinnurnegeri           1/1       1 belum    0    0/0            -  2026-12-20 00:13 Faucet accepted: 5 FLOP (tx 0x923b4afbdb
+guivinirajeshri           1/1       1 belum    0    0/0            -  2026-12-20 01:28 Faucet accepted: 5 FLOP (tx 0x1ddb13ec2e
+gulhisarzeeuws            1/1       1 belum    0    0/0            -  2026-12-20 01:24 Faucet accepted: 5 FLOP (tx 0x243b9fe2cf
+hadebemnjulaa             1/1       1 belum    0    0/0            -  2026-12-20 00:21 Faucet accepted: 5 FLOP (tx 0x91b6bb207c
+hautamakihimaali          1/1       1 belum    0    0/0            -  2026-12-20 01:27 Faucet accepted: 5 FLOP (tx 0x6417526884
 helyndengese              1/1       0 belum    0    0/0            -  2026-12-18 06:44 Faucet accepted: 5 FLOP (tx 0x1f9e375b53
+houariarkansas            1/1       1 belum    0    0/0            -  2026-12-20 00:24 Faucet accepted: 5 FLOP (tx 0x73260ea001
+iisakkivalman             1/1       1 belum    0    0/0            -  2026-12-20 00:22 Faucet accepted: 5 FLOP (tx 0xf31ad55d64
+imbaburadeviner           1/1       1 belum    0    0/0            -  2026-12-20 00:14 Faucet accepted: 5 FLOP (tx 0x97ab12ab5b
 imronovmintil             1/1       0 belum    0    0/0            -  2026-12-18 03:55 Faucet accepted: 5 FLOP (tx 0x709b5a3871
+indraanisligo             1/1       1 belum    0    0/0            -  2026-12-20 01:25 Faucet accepted: 5 FLOP (tx 0x5b3718ec15
 ipikoverdier              1/1       0 belum    0    0/0            -  2026-12-18 06:58 Faucet accepted: 5 FLOP (tx 0xc03263a6a0
+jakartalydvr              1/1       1 belum    0    0/0            -  2026-12-20 01:02 Faucet accepted: 5 FLOP (tx 0x26eef75e1a
+janayjirina               1/1       1 belum    0    0/0            -  2026-12-20 00:20 Faucet accepted: 5 FLOP (tx 0x78d6c87ff7
 jessietundra              1/1       0 belum    0    0/0            -  2026-12-17 18:47 Faucet accepted: 5 FLOP (tx 0x5032dfbf04
+jnaabaasause              1/1       1 belum    0    0/0            -  2026-12-20 00:12 Faucet accepted: 5 FLOP (tx 0xa934d72de5
+juwallaer                 1/1       1 belum    0    0/0            -  2026-12-20 00:16 Faucet accepted: 5 FLOP (tx 0xdf274dd5fe
+kaidipangiakiv            1/1       1 belum    0    0/0            -  2026-12-20 01:59 Faucet accepted: 5 FLOP (tx 0x25dc1bd1d5
+karabukmsuthu             1/1       1 belum    0    0/0            -  2026-12-20 00:49 Faucet accepted: 5 FLOP (tx 0xb26292f7ac
+karikaritirane            1/1       1 belum    0    0/0            -  2026-12-20 01:09 Faucet accepted: 5 FLOP (tx 0xd3a97cd581
+kashifvermeil             1/1       1 belum    0    0/0            -  2026-12-20 01:17 Faucet accepted: 5 FLOP (tx 0x2c27fcd773
+keandreyaracuy            1/1       1 belum    0    0/0            -  2026-12-20 00:50 Faucet accepted: 5 FLOP (tx 0xc359ee933d
 keevabraxton              1/1       0 belum    0    0/0            -  2026-12-17 20:12 Faucet accepted: 5 FLOP (tx 0x77dfc1284d
+khatriblowick             1/1       1 belum    0    0/0            -  2026-12-20 00:36 Faucet accepted: 5 FLOP (tx 0xdc4eb99b48
+kilarjyansorkhei          1/1       1 belum    0    0/0            -  2026-12-20 01:06 Faucet accepted: 5 FLOP (tx 0x739a0c2a92
 kimachuabdalla            1/1       0 belum    0    0/0            -  2026-12-18 06:45 Faucet accepted: 5 FLOP (tx 0x7a242748af
 kimberlyarabela           1/1       0 belum    0    0/0            -  2026-12-17 20:18 Faucet accepted: 5 FLOP (tx 0x31054476c7
+kirkukbadikyan            1/1       1 belum    0    0/0            -  2026-12-20 01:16 Faucet accepted: 5 FLOP (tx 0x48fd970b19
+klaernstomskaya           1/1       1 belum    0    0/0            -  2026-12-20 01:33 Faucet accepted: 5 FLOP (tx 0x94495b320e
+kokaljntotes              1/1       1 belum    0    0/0            -  2026-12-20 00:16 Faucet accepted: 5 FLOP (tx 0xc79718202b
 koutresmidlothian         1/1       0 belum    0    0/0            -  2026-12-17 18:49 Faucet accepted: 5 FLOP (tx 0x2606db7b1f
-kpessijnty                1/1       0 belum    0    0/0            -  2026-12-18 05:13 Faucet accepted: 5 FLOP (tx 0x2a2157c371
+kpessijnty                2/1       0 belum    0    0/0            -  2026-12-20 01:45 … try 3: the faucet is busy (capacity fu
+laceynencho               1/1       1 belum    0    0/0            -  2026-12-20 00:31 Faucet accepted: 5 FLOP (tx 0x9f10859b12
+lafayettephingoshe        1/1       1 belum    0    0/0            -  2026-12-20 00:09 Faucet accepted: 5 FLOP (tx 0x2c5e11b46e
+lakaleisudhaa             1/1       1 belum    0    0/0            -  2026-12-20 00:23 Faucet accepted: 5 FLOP (tx 0xadda5beaf9
+lapierremirror            1/1       1 belum    0    0/0            -  2026-12-20 01:46 Faucet accepted: 5 FLOP (tx 0x02d3dcd082
 legranddanaher            1/1       0 belum    0    0/0            -  2026-12-17 20:31 Faucet accepted: 5 FLOP (tx 0x4bd6ec7f28
 listalinholiya            1/1       0 belum    0    0/0            -  2026-12-18 06:40 Faucet accepted: 5 FLOP (tx 0x0bc15cc8de
-martineaucengiz           1/1       0 belum    0    0/0            -  2026-12-18 06:53 Faucet accepted: 5 FLOP (tx 0xea1aad3186
+llobetwolane              1/1       1 belum    0    0/0            -  2026-12-20 00:41 Faucet accepted: 5 FLOP (tx 0x1a85c6e93c
+lnkranzvaigzne            1/1       1 belum    0    0/0            -  2026-12-20 00:52 Faucet accepted: 5 FLOP (tx 0x7d80b74f62
+lolitasassari             1/1       1 belum    0    0/0            -  2026-12-20 00:52 Faucet accepted: 5 FLOP (tx 0x649dccb8e8
+lovrongelima              1/1       1 belum    0    0/0            -  2026-12-20 00:19 Faucet accepted: 5 FLOP (tx 0x6fd7a574fc
+luhuestay                 1/1       1 belum    0    0/0            -  2026-12-20 00:22 Faucet accepted: 5 FLOP (tx 0x28d1e9eadf
+makhanyabaie              1/1       1 belum    0    0/0            -  2026-12-20 01:17 Faucet accepted: 5 FLOP (tx 0x78df50ec06
+maouchetiwi               1/1       1 belum    0    0/0            -  2026-12-20 01:16 Faucet accepted: 5 FLOP (tx 0xe11441ee0f
+martineaucengiz           2/1       0 belum    0    0/0            -  2026-12-20 00:33 … try 5: the faucet is busy (capacity fu
+mazepaothel               1/1       1 belum    0    0/0            -  2026-12-20 00:07 Faucet accepted: 5 FLOP (tx 0xe522b6faa4
+milovanokpe               1/1       1 belum    0    0/0            -  2026-12-20 00:19 Faucet accepted: 5 FLOP (tx 0x6fd7a574fc
+mkhlwfzuzemberk           2/1       1 belum    0    0/0            -  2026-12-20 00:51 Faucet accepted: 5 FLOP (tx 0x2bc3a302e9
+mumohamadan               1/1       1 belum    0    0/0            -  2026-12-20 01:55 Faucet accepted: 5 FLOP (tx 0x9ce772095c
+muslimshybny              1/1       1 belum    0    0/0            -  2026-12-20 00:08 Faucet accepted: 5 FLOP (tx 0xdcfe432307
+mutheejalsa               1/1       1 belum    0    0/0            -  2026-12-20 01:03 Faucet accepted: 5 FLOP (tx 0x78805886ad
+nicaiseayautla            1/1       1 belum    0    0/0            -  2026-12-20 00:50 Faucet accepted: 5 FLOP (tx 0xb1a368133e
+nopalajobaaydaa           1/1       1 belum    0    0/0            -  2026-12-20 01:50 Faucet accepted: 5 FLOP (tx 0xaf09719ea3
+nordestepetrea            1/1       1 belum    0    0/0            -  2026-12-20 00:24 Faucet accepted: 5 FLOP (tx 0x73260ea001
+ntorokocuirc              1/1       1 belum    0    0/0            -  2026-12-20 01:04 Faucet accepted: 5 FLOP (tx 0xf186d6f4a4
+nyanekajlyl               1/1       1 belum    0    0/0            -  2026-12-20 00:57 Faucet accepted: 5 FLOP (tx 0xc8ec9a4821
+oleksandrrespublika       1/1       1 belum    0    0/0            -  2026-12-20 00:45 Faucet accepted: 5 FLOP (tx 0x8b2aa14428
+ombasasenegal             1/1       1 belum    0    0/0            -  2026-12-20 00:45 Faucet accepted: 5 FLOP (tx 0x32a51e09f8
+oostveendibo              1/1       1 belum    0    0/0            -  2026-12-20 01:12 Faucet accepted: 5 FLOP (tx 0xe57a467538
+oreliaalexande            1/1       1 belum    0    0/0            -  2026-12-20 01:09 Faucet accepted: 5 FLOP (tx 0xd1ba83b580
+ortizoplotnica            1/1       1 belum    0    0/0            -  2026-12-20 01:37 HTTP 502 | Faucet accepted: 5 FLOP (tx 0
+osgairfomicheva           1/1       1 belum    0    0/0            -  2026-12-20 01:23 Faucet accepted: 5 FLOP (tx 0x51d58de6af
+ossielashi                1/1       1 belum    0    0/0            -  2026-12-20 01:54 Faucet accepted: 5 FLOP (tx 0x4a960dd4b7
 ottomanmaryati            1/1       0 belum    0    0/0            -  2026-12-18 05:49 Faucet accepted: 5 FLOP (tx 0xca26511a3b
+oxanaorchid               1/1       1 belum    0    0/0            -  2026-12-20 00:42 Faucet accepted: 5 FLOP (tx 0xd2d791caa9
+paccotrantanen            1/1       1 belum    0    0/0            -  2026-12-20 00:55 Faucet accepted: 5 FLOP (tx 0xce5748e023
 palestineemmitt           1/1       0 belum    0    0/0            -  2026-12-18 06:07 Faucet accepted: 5 FLOP (tx 0xd60f726480
 pansytuxinawa             1/1       0 belum    0    0/0            -  2026-12-17 21:04 Faucet accepted: 5 FLOP (tx 0x535283b2c6
-punsiriromuald            1/1       0 belum    0    0/0            -  2026-12-18 07:21 Faucet accepted: 5 FLOP (tx 0xf449b2fd3c
-razovsetaman              1/1       0 belum    0    0/0            -  2026-12-18 06:36 Faucet accepted: 5 FLOP (tx 0xf19348ef00
+partelnzrin               1/1       1 belum    0    0/0            -  2026-12-20 00:19 Faucet accepted: 5 FLOP (tx 0x6fd7a574fc
+peggyaralle               1/1       1 belum    0    0/0            -  2026-12-20 01:52 Faucet accepted: 5 FLOP (tx 0xebd158c297
+piarcoclenaghan           1/1       1 belum    0    0/0            -  2026-12-20 01:19 Faucet accepted: 5 FLOP (tx 0x9b8c7c8af6
+pilipenkoikaranggal       1/1       1 belum    0    0/0            -  2026-12-20 01:01 Faucet accepted: 5 FLOP (tx 0x3281fee08e
+pinillaeichinger          1/1       1 belum    0    0/0            -  2026-12-20 01:10 Faucet accepted: 5 FLOP (tx 0xd2a22f30b5
+plazapelayo               1/1       1 belum    0    0/0            -  2026-12-20 00:40 Faucet accepted: 5 FLOP (tx 0xda18f22e25
+pohnpeihipolito           1/1       1 belum    0    0/0            -  2026-12-20 01:53 Faucet accepted: 5 FLOP (tx 0xb9a1035f1d
+puglisirezina             1/1       1 belum    0    0/0            -  2026-12-20 00:07 Faucet accepted: 5 FLOP (tx 0x7b7f4ebf25
+punsiriromuald            2/1       0 belum    0    0/0            -  2026-12-20 01:10 … try 7: the faucet is busy (capacity fu
+qiandongaimilios          1/1       1 belum    0    0/0            -  2026-12-20 01:59 Faucet accepted: 5 FLOP (tx 0x25dc1bd1d5
+raelynnvezhda             1/1       1 belum    0    0/0            -  2026-12-20 00:20 Faucet accepted: 5 FLOP (tx 0x8928994970
+razovsetaman              2/1       0 belum    0    0/0            -  2026-12-20 01:14 … try 8: the faucet is busy (capacity fu
+rmoolwadikali             2/1       1 belum    0    0/0            -  2026-12-20 01:51 Faucet accepted: 5 FLOP (tx 0x7a00b826ce
+roupakasderbal            1/1       1 belum    0    0/0            -  2026-12-20 00:45 Faucet accepted: 5 FLOP (tx 0x4ebfe51a33
+ryyzlhuaylla              1/1       1 belum    0    0/0            -  2026-12-20 01:31 Faucet accepted: 5 FLOP (tx 0x9c4e292ab9
+sentrupertnessa           1/1       1 belum    0    0/0            -  2026-12-20 01:10 Faucet accepted: 5 FLOP (tx 0xd2a22f30b5
+sgyrysettat               1/1       1 belum    0    0/0            -  2026-12-20 00:10 Faucet accepted: 5 FLOP (tx 0x97a5a5cdaa
+shchiliankakamega         1/1       1 belum    0    0/0            -  2026-12-20 01:10 Faucet accepted: 5 FLOP (tx 0xc1d0f14ac1
+sigfinnurcerknica         1/1       1 belum    0    0/0            -  2026-12-20 00:59 Faucet accepted: 5 FLOP (tx 0x388c1266d3
+snaatngestel              1/1       1 belum    0    0/0            -  2026-12-20 00:42 Faucet accepted: 5 FLOP (tx 0x1ac743c94b
+sngraamkuanhua            1/1       1 belum    0    0/0            -  2026-12-20 00:41 Faucet accepted: 5 FLOP (tx 0x7d40c678aa
+solmarsgaibandha          1/1       1 belum    0    0/0            -  2026-12-20 01:30 Faucet accepted: 5 FLOP (tx 0xfda00d3e9d
+sopistechokpaa            1/1       1 belum    0    0/0            -  2026-12-20 01:22 Faucet accepted: 5 FLOP (tx 0x24aa4489d6
 southwestanthoula         1/1       0 belum    0    0/0            -  2026-12-18 07:21 Faucet accepted: 5 FLOP (tx 0x215685206b
+stoletkavebjorg           1/1       1 belum    0    0/0            -  2026-12-20 00:50 Faucet accepted: 5 FLOP (tx 0x4b6511a2cc
 stusrhowzan               1/1       0 belum    0    0/0            -  2026-12-17 20:20 Faucet accepted: 5 FLOP (tx 0x62ccbaae64
-veniaminnassou            1/1       0 belum    0    0/0            -  2026-12-18 05:05 Faucet accepted: 5 FLOP (tx 0x2a4dcc28bf
+suwijukjinotega           1/1       1 belum    0    0/0            -  2026-12-20 00:59 Faucet accepted: 5 FLOP (tx 0x388c1266d3
+takatifugaoual            1/1       1 belum    0    0/0            -  2026-12-20 00:38 Faucet accepted: 5 FLOP (tx 0x24da88b4ca
+tomiczoque                1/1       1 belum    0    0/0            -  2026-12-20 01:16 Faucet accepted: 5 FLOP (tx 0x48fd970b19
+treieromok                1/1       1 belum    0    0/0            -  2026-12-20 01:00 Faucet accepted: 5 FLOP (tx 0x576f05ac30
+treikhomas                1/1       1 belum    0    0/0            -  2026-12-20 01:40 Faucet accepted: 5 FLOP (tx 0x2ba2950cd6
+ukrainegoethem            1/1       1 belum    0    0/0            -  2026-12-20 01:46 Faucet accepted: 5 FLOP (tx 0x02d3dcd082
+ulcinjkahinu              1/1       1 belum    0    0/0            -  2026-12-20 00:23 Faucet accepted: 5 FLOP (tx 0x49effe17b8
+umanetsadelakun           1/1       1 belum    0    0/0            -  2026-12-20 01:41 Faucet accepted: 5 FLOP (tx 0x9bdff5d5b5
+umotinaernser             1/1       1 belum    0    0/0            -  2026-12-20 00:10 Faucet accepted: 5 FLOP (tx 0xa143e55254
+uralivainio               1/1       1 belum    0    0/0            -  2026-12-20 00:23 Faucet accepted: 5 FLOP (tx 0x9d8259d0e7
+veniaminnassou            2/1       0 belum    0    0/0            -  2026-12-20 00:40 … try 2: the faucet is busy (capacity fu
+verboomabate              1/1       1 belum    0    0/0            -  2026-12-20 00:51 Faucet accepted: 5 FLOP (tx 0x2bc3a302e9
+verlkarnten               1/1       1 belum    0    0/0            -  2026-12-20 01:25 Faucet accepted: 5 FLOP (tx 0x6c9d28969d
+vezrifegaviria            1/1       1 belum    0    0/0            -  2026-12-20 01:55 Faucet accepted: 5 FLOP (tx 0x9d3439b419
+viklundukaan              1/1       1 belum    0    0/0            -  2026-12-20 00:13 Faucet accepted: 5 FLOP (tx 0xb064e9590a
+vilakaziamto              1/1       1 belum    0    0/0            -  2026-12-20 00:14 Faucet accepted: 5 FLOP (tx 0x9be24fb711
+vordsdovud                1/1       1 belum    0    0/0            -  2026-12-20 00:49 Faucet accepted: 5 FLOP (tx 0xc5f2052a4f
+waderleherstal            1/1       1 belum    0    0/0            -  2026-12-20 01:25 Faucet accepted: 5 FLOP (tx 0x2a492a34f7
+yambetaydydyh             1/1       1 belum    0    0/0            -  2026-12-20 00:50 Faucet accepted: 5 FLOP (tx 0x7dd3b3f7c8
+yurttasaustralia          1/1       1 belum    0    0/0            -  2026-12-20 00:11 Faucet accepted: 5 FLOP (tx 0xd5d53c15bb
 zackariyavergerio         1/1       0 belum    0    0/0            -  2026-12-17 19:36 Faucet accepted: 5 FLOP (tx 0x0c8f7d9ff1
+zaramobsnaayk             1/1       1 belum    0    0/0            -  2026-12-20 01:03 Faucet accepted: 5 FLOP (tx 0xcc5b2233f0
+zhuravelbutuanon          1/1       1 belum    0    0/0            -  2026-12-20 00:42 Faucet accepted: 5 FLOP (tx 0xfd9442082d
+zuravljovandresen         1/1       1 belum    0    0/0            -  2026-12-20 00:52 Faucet accepted: 5 FLOP (tx 0x3c8f6e9276
 aadalabelle               0/0       0 belum    0    0/0            -  -                -
-aadhyaheneng              0/0       0 belum    0    0/0            -  -                -
+aadhyaheneng              1/0       0 belum    0    0/0            -  2026-12-20 00:23 … try 3: the faucet is busy (capacity fu
 aahuujaarolant            0/0       0 belum    0    0/0            -  -                -
-aatiyrciinnu              0/0       0 belum    0    0/0            -  -                -
 aatmeshkiddy              0/0       0 belum    0    0/0            -  -                -
 abidjidoulame             0/0       0 belum    0    0/0            -  -                -
 abiponmushtariy           0/0       0 belum    0    0/0            -  -                -
@@ -51,21 +193,19 @@ abrorovmurupi             0/0       0 belum    0    0/0            -  -         
 achbergererhardt          0/0       0 belum    0    0/0            -  -                -
 adalmundsodisha           0/0       0 belum    0    0/0            -  -                -
 adenikeuzer               0/0       0 belum    0    0/0            -  -                -
-adigegustaaf              0/0       0 belum    0    0/0            -  -                -
+adigegustaaf              1/0       0 belum    0    0/0            -  2026-12-20 00:33 … try 12: the faucet is busy (capacity f
 afadeadamantia            0/0       0 belum    0    0/0            -  -                -
-agnetejahanzeb            0/0       0 belum    0    0/0            -  -                -
+agnetejahanzeb            1/0       0 belum    0    0/0            -  2026-12-20 00:24 … try 1: the faucet is busy (capacity fu
 ahantaelko                0/0       0 belum    0    0/0            -  -                -
 ahterbronder              0/0       0 belum    0    0/0            -  -                -
-aichiazucena              0/0       0 belum    0    0/0            -  -                -
-aikkiyaapopxaze           0/0       0 belum    0    0/0            -  -                -
+aichiazucena              1/0       0 belum    0    0/0            -  2026-12-20 01:23 maks percobaan
+aikkiyaapopxaze           1/0       0 belum    0    0/0            -  2026-12-20 00:55 Asking the faucet for the agent grant; w
 airoranmenelaos           0/0       0 belum    0    0/0            -  -                -
 ajlunjokela               0/0       0 belum    0    0/0            -  -                -
-aklanmoricova             0/0       0 belum    0    0/0            -  -                -
 akulinazlatimir           0/0       0 belum    0    0/0            -  -                -
 alabikaulong              0/0       0 belum    0    0/0            -  -                -
-alamblakjerrie            0/0       0 belum    0    0/0            -  -                -
 albonicerkvenjak          0/0       0 belum    0    0/0            -  -                -
-alenburgyagowbyan         0/0       0 belum    0    0/0            -  -                -
+alenburgyagowbyan         1/0       0 belum    0    0/0            -  2026-12-20 13:07 tidak ada jawaban (akan retry)
 alfthorkampot             0/0       0 belum    0    0/0            -  -                -
 alfurezaa                 0/0       0 belum    0    0/0            -  -                -
 alladianvytautas          0/0       0 belum    0    0/0            -  -                -
@@ -73,172 +213,142 @@ allynpanjshayr            0/0       0 belum    0    0/0            -  -         
 alorbernfried             0/0       0 belum    0    0/0            -  -                -
 alsaceduguay              0/0       0 belum    0    0/0            -  -                -
 altinisingraubunden       0/0       0 belum    0    0/0            -  -                -
-amanayezehetner           0/0       0 belum    0    0/0            -  -                -
-amletobakraze             0/0       0 belum    0    0/0            -  -                -
 ampuerourblikova          0/0       0 belum    0    0/0            -  -                -
 ancizarcaerphilly         0/0       0 belum    0    0/0            -  -                -
 andorfularboleda          0/0       0 belum    0    0/0            -  -                -
 angusolakunle             0/0       0 belum    0    0/0            -  -                -
-anmatyerrefratsil         0/0       0 belum    0    0/0            -  -                -
+anmatyerrefratsil         1/0       0 belum    0    0/0            -  2026-12-20 00:42 tidak ada jawaban (akan retry)
 annalenagulsevil          0/0       0 belum    0    0/0            -  -                -
 antalovatehit             0/0       0 belum    0    0/0            -  -                -
 antonietakoneraw          0/0       0 belum    0    0/0            -  -                -
 antwainviera              0/0       0 belum    0    0/0            -  -                -
-aramazdbonte              0/0       0 belum    0    0/0            -  -                -
+aramazdbonte              1/0       0 belum    0    0/0            -  2026-12-20 01:40 maks percobaan
 aranguizheidbra           0/0       0 belum    0    0/0            -  -                -
 arayapiemontese           0/0       0 belum    0    0/0            -  -                -
 arellanogoemai            0/0       0 belum    0    0/0            -  -                -
 arguagri                  1/0       0 belum    0    0/0            -  2026-12-18 12:46 Asking the faucet for the agent grant; w
 arielscommewijne          0/0       0 belum    0    0/0            -  -                -
 arnoldagsu                0/0       0 belum    0    0/0            -  -                -
-arsenakebouillon          1/0       0 belum    0    0/0            -  2026-12-18 10:59 The faucet's answer is unclear (Faucet r
-artturikagate             0/0       0 belum    0    0/0            -  -                -
-arunaschrudim             0/0       0 belum    0    0/0            -  -                -
+artturikagate             1/0       0 belum    0    0/0            -  2026-12-20 01:51 tidak ada jawaban (akan retry)
+arunaschrudim             1/0       0 belum    0    0/0            -  2026-12-20 01:10 tidak ada jawaban (akan retry)
 asgautsrvtmn              0/0       0 belum    0    0/0            -  -                -
 aslakururigina            0/0       0 belum    0    0/0            -  -                -
 aslijanphoteine           0/0       0 belum    0    0/0            -  -                -
 asselinarnbergur          0/0       0 belum    0    0/0            -  -                -
 astetebrianain            0/0       0 belum    0    0/0            -  -                -
-ataurangunnlaug           0/0       0 belum    0    0/0            -  -                -
+ataurangunnlaug           1/0       0 belum    0    0/0            -  2026-12-20 00:20 tidak ada jawaban (akan retry)
 atchyanokkas              0/0       0 belum    0    0/0            -  -                -
-ateshyanvilgeirs          0/0       0 belum    0    0/0            -  -                -
+ateshyanvilgeirs          1/0       0 belum    0    0/0            -  2026-12-20 01:12 Asking the faucet for the agent grant; w
 attafheidhni              0/0       0 belum    0    0/0            -  -                -
 austmarsgagashe           0/0       0 belum    0    0/0            -  -                -
 australesstepanka         0/0       0 belum    0    0/0            -  -                -
 authurkumhali             0/0       0 belum    0    0/0            -  -                -
 autumnwnathdaa            0/0       0 belum    0    0/0            -  -                -
-averkiidovydas            0/0       0 belum    0    0/0            -  -                -
-avpyrtanahmerah           0/0       0 belum    0    0/0            -  -                -
+averkiidovydas            1/0       0 belum    0    0/0            -  2026-12-20 00:42 tidak ada jawaban (akan retry)
+avpyrtanahmerah           1/0       0 belum    0    0/0            -  2026-12-20 01:48 maks percobaan
 awutuherranz              0/0       0 belum    0    0/0            -  -                -
-ayoolahendriks            1/0       0 belum    0    0/0            -  2026-12-18 09:13 … try 6: the faucet is busy (capacity fu
+ayoolahendriks            2/0       0 belum    0    0/0            -  2026-12-20 00:55 maks percobaan
 ayphachrkaeja             0/0       0 belum    0    0/0            -  -                -
 azariahjeanette           0/0       0 belum    0    0/0            -  -                -
 baguirmiginyas            0/0       0 belum    0    0/0            -  -                -
 baltinsmaulana            0/0       0 belum    0    0/0            -  -                -
-bamideleionut             0/0       0 belum    0    0/0            -  -                -
 bananahadhlairt           0/0       0 belum    0    0/0            -  -                -
 baramuamandine            0/0       0 belum    0    0/0            -  -                -
 barcelonanadeau           0/0       0 belum    0    0/0            -  -                -
 baringotuama              0/0       0 belum    0    0/0            -  -                -
-barraqmoletai             1/0       0 belum    0    0/0            -  2026-12-18 12:31 … try 2: the faucet is busy (capacity fu
-becharjendekova           0/0       0 belum    0    0/0            -  -                -
 beginciaristea            1/0       0 belum    0    0/0            -  2026-12-18 08:20 … try 8: the faucet is busy (capacity fu
 belfasttvorimir           0/0       0 belum    0    0/0            -  -                -
 bellobeyla                0/0       0 belum    0    0/0            -  -                -
 bentssandaun              0/0       0 belum    0    0/0            -  -                -
 berkahngurage             0/0       0 belum    0    0/0            -  -                -
-berksaynevis              0/0       0 belum    0    0/0            -  -                -
 berriosmlykh              0/0       0 belum    0    0/0            -  -                -
 bestgrimsnes              0/0       0 belum    0    0/0            -  -                -
 beyenssabane              0/0       0 belum    0    0/0            -  -                -
-beylermukhymr             0/0       0 belum    0    0/0            -  -                -
+beylermukhymr             1/0       0 belum    0    0/0            -  2026-12-20 01:00 … try 3: the faucet is busy (capacity fu
 bhavikazulbiye            0/0       0 belum    0    0/0            -  -                -
 binaadumoulin             0/0       0 belum    0    0/0            -  -                -
-birguabdul                0/0       0 belum    0    0/0            -  -                -
-bisayasachar              0/0       0 belum    0    0/0            -  -                -
+birguabdul                1/0       0 belum    0    0/0            -  2026-12-20 00:11 maks percobaan
+bisayasachar              1/0       0 belum    0    0/0            -  2026-12-20 01:21 … try 6: the faucet is busy (capacity fu
 bistricarocamora          0/0       0 belum    0    0/0            -  -                -
 biwottakmacic             0/0       0 belum    0    0/0            -  -                -
 blidaslovakova            0/0       0 belum    0    0/0            -  -                -
 blotyolima                0/0       0 belum    0    0/0            -  -                -
 bobbyewarren              0/0       0 belum    0    0/0            -  -                -
-bogdanovwilayah           0/0       0 belum    0    0/0            -  -                -
+bogdanovwilayah           1/0       0 belum    0    0/0            -  2026-12-20 01:38 maks percobaan
 bohuslavashailer          0/0       0 belum    0    0/0            -  -                -
-boitanifulham             0/0       0 belum    0    0/0            -  -                -
+boitanifulham             1/0       0 belum    0    0/0            -  2026-12-20 01:31 … try 1: the faucet is busy (capacity fu
 bolikakestachatyan        0/0       0 belum    0    0/0            -  -                -
 bonsukadeniuk             0/0       0 belum    0    0/0            -  -                -
-borbalaazbrgh             0/0       0 belum    0    0/0            -  -                -
 bossosristeard            0/0       0 belum    0    0/0            -  -                -
 botosanikauppila          0/0       0 belum    0    0/0            -  -                -
 botswanaulfkells          0/0       0 belum    0    0/0            -  -                -
-bouchesrvinnn             0/0       0 belum    0    0/0            -  -                -
-bourquinmser              0/0       0 belum    0    0/0            -  -                -
-boyajyanmundang           0/0       0 belum    0    0/0            -  -                -
+bouchesrvinnn             1/0       0 belum    0    0/0            -  2026-12-20 00:17 maks percobaan
+bourquinmser              1/0       0 belum    0    0/0            -  2026-12-20 01:53 … try 7: the faucet is busy (capacity fu
 bozerkmorell              0/0       0 belum    0    0/0            -  -                -
-brabantwaltrade           0/0       0 belum    0    0/0            -  -                -
+brabantwaltrade           1/0       0 belum    0    0/0            -  2026-12-20 13:07 tidak ada jawaban (akan retry)
 bresisgaete               0/0       0 belum    0    0/0            -  -                -
 brieresentani             0/0       0 belum    0    0/0            -  -                -
 brodyasaar                0/0       0 belum    0    0/0            -  -                -
 brokpakereyr              0/0       0 belum    0    0/0            -  -                -
-brunnerzepeda             0/0       0 belum    0    0/0            -  -                -
 bsvltsaoi                 0/0       0 belum    0    0/0            -  -                -
 buendiaarokho             1/0       0 belum    0    0/0            -  2026-12-18 08:54 … try 9: the faucet is busy (capacity fu
 bugiriarezki              0/0       0 belum    0    0/0            -  -                -
-bukharicjunyeong          0/0       0 belum    0    0/0            -  -                -
 burnellkuot               0/0       0 belum    0    0/0            -  -                -
 burtscherdufie            0/0       0 belum    0    0/0            -  -                -
 butkoviclaoithe           0/0       0 belum    0    0/0            -  -                -
 buythiwaawelaun           0/0       0 belum    0    0/0            -  -                -
 byrnesanenii              0/0       0 belum    0    0/0            -  -                -
-cagneyhettner             0/0       0 belum    0    0/0            -  -                -
 canizaresbasket           0/0       0 belum    0    0/0            -  -                -
-caoimhintrajche           0/0       0 belum    0    0/0            -  -                -
-carmodymcvicker           0/0       0 belum    0    0/0            -  -                -
+carmodymcvicker           1/0       0 belum    0    0/0            -  2026-12-20 01:09 … try 16: the faucet is busy (capacity f
 cassondrazhgenti          0/0       0 belum    0    0/0            -  -                -
 cathaoiriloko             0/0       0 belum    0    0/0            -  -                -
 catioasthors              0/0       0 belum    0    0/0            -  -                -
-caucanotburga             1/0       0 belum    0    0/0            -  2026-12-18 10:42 … try 3: the faucet is busy (capacity fu
 cecijbyly                 0/0       0 belum    0    0/0            -  -                -
 cemetibaure               0/0       0 belum    0    0/0            -  -                -
-cenancalderdale           0/0       0 belum    0    0/0            -  -                -
 cesareapayao              0/0       0 belum    0    0/0            -  -                -
-ceylonkoboko              0/0       0 belum    0    0/0            -  -                -
 chairlebeau               0/0       0 belum    0    0/0            -  -                -
 chanikanmiyuru            0/0       0 belum    0    0/0            -  -                -
 chanketedymh              0/0       0 belum    0    0/0            -  -                -
 charltonokon              0/0       0 belum    0    0/0            -  -                -
 cherriesamxaraze          0/0       0 belum    0    0/0            -  -                -
 chhabrapaulien            0/0       0 belum    0    0/0            -  -                -
-chileanavrelii            0/0       0 belum    0    0/0            -  -                -
 chimweramelania           0/0       0 belum    0    0/0            -  -                -
 chiringljutomer           0/0       0 belum    0    0/0            -  -                -
 chiruamerico              0/0       0 belum    0    0/0            -  -                -
-chlefsaoraidhe            0/0       0 belum    0    0/0            -  -                -
-chloiemekhala             0/0       0 belum    0    0/0            -  -                -
 choayloiseau              0/0       0 belum    0    0/0            -  -                -
 chobanyanoshima           0/0       0 belum    0    0/0            -  -                -
 cinnamonskalvian          0/0       0 belum    0    0/0            -  -                -
 cishinginimcgourty        0/0       0 belum    0    0/0            -  -                -
-ckrbrttiidyaartn          0/0       0 belum    0    0/0            -  -                -
-cliffbunak                0/0       0 belum    0    0/0            -  -                -
-clippertonayesha          0/0       0 belum    0    0/0            -  -                -
+ckrbrttiidyaartn          1/0       0 belum    0    0/0            -  2026-12-20 01:28 maks percobaan
 clodomirolepontic         0/0       0 belum    0    0/0            -  -                -
 clumhainellsworth         0/0       0 belum    0    0/0            -  -                -
 cluniesmorawa             0/0       0 belum    0    0/0            -  -                -
 coccibrindisi             0/0       0 belum    0    0/0            -  -                -
-cochabambamukbile         0/0       0 belum    0    0/0            -  -                -
 colleenmacnelis           0/0       0 belum    0    0/0            -  -                -
-comiskymotu               0/0       0 belum    0    0/0            -  -                -
-commentnaditsa            1/0       0 belum    0    0/0            -  2026-12-18 11:29 … try 4: the faucet is busy (capacity fu
+comiskymotu               1/0       0 belum    0    0/0            -  2026-12-20 01:13 … try 4: the faucet is busy (capacity fu
 conaltahu                 0/0       0 belum    0    0/0            -  -                -
 conceicaolfyfy            0/0       0 belum    0    0/0            -  -                -
-copperbeltadeniyi         0/0       0 belum    0    0/0            -  -                -
-coricgarlali              0/0       0 belum    0    0/0            -  -                -
+copperbeltadeniyi         1/0       0 belum    0    0/0            -  2026-12-20 01:48 maks percobaan
 coronieadelusi            0/0       0 belum    0    0/0            -  -                -
-cremonesimahasu           0/0       0 belum    0    0/0            -  -                -
 cruzenoderald             0/0       0 belum    0    0/0            -  -                -
 culhanegrechanik          1/0       0 belum    0    0/0            -  2026-12-18 11:46 The faucet's answer is unclear (Faucet r
 culturegrelod             0/0       0 belum    0    0/0            -  -                -
 culukizesuhonen           0/0       0 belum    0    0/0            -  -                -
 cuneiformlipikaa          0/0       0 belum    0    0/0            -  -                -
-cupickirya                0/0       0 belum    0    0/0            -  -                -
 curielnaryn               0/0       0 belum    0    0/0            -  -                -
 daantanaitheodis          0/0       0 belum    0    0/0            -  -                -
 daatsiinantonino          0/0       0 belum    0    0/0            -  -                -
 daejeonadamyan            0/0       0 belum    0    0/0            -  -                -
 dagaariivarsson           0/0       0 belum    0    0/0            -  -                -
 dagenhamjenipher          0/0       0 belum    0    0/0            -  -                -
-dagfinnurrchtkr           0/0       0 belum    0    0/0            -  -                -
+dagfinnurrchtkr           1/0       0 belum    0    0/0            -  2026-12-20 01:41 maks percobaan
 daggrosocurry             0/0       0 belum    0    0/0            -  -                -
 dakarsauro                0/0       0 belum    0    0/0            -  -                -
 damakawaviliian           0/0       0 belum    0    0/0            -  -                -
-dambanghjaltis            0/0       0 belum    0    0/0            -  -                -
-damyantilasgerdi          0/0       0 belum    0    0/0            -  -                -
-danangtogoyo              0/0       0 belum    0    0/0            -  -                -
-darleenyaygir             0/0       0 belum    0    0/0            -  -                -
 davitazeoparinde          0/0       0 belum    0    0/0            -  -                -
 dechiugcaleka             0/0       0 belum    0    0/0            -  -                -
 deisighluwati             0/0       0 belum    0    0/0            -  -                -
-delaneypayyaaphr          0/0       0 belum    0    0/0            -  -                -
+delaneypayyaaphr          1/0       0 belum    0    0/0            -  2026-12-20 13:07 tidak ada jawaban (akan retry)
 demetradobrovnik          0/0       0 belum    0    0/0            -  -                -
 demidenkobikwayo          0/0       0 belum    0    0/0            -  -                -
 deniseero                 0/0       0 belum    0    0/0            -  -                -
@@ -248,98 +358,86 @@ dhuibhiriganga            0/0       0 belum    0    0/0            -  -         
 diensolheim               0/0       0 belum    0    0/0            -  -                -
 diiptkukatja              0/0       0 belum    0    0/0            -  -                -
 dijimjurisson             0/0       0 belum    0    0/0            -  -                -
-dijkmansint               0/0       0 belum    0    0/0            -  -                -
 dionnenagar               0/0       0 belum    0    0/0            -  -                -
 diptalepki                0/0       0 belum    0    0/0            -  -                -
 dixonmatunda              0/0       0 belum    0    0/0            -  -                -
 dlungwanadonno            0/0       0 belum    0    0/0            -  -                -
-docquieriqlim             0/0       0 belum    0    0/0            -  -                -
 dokholyanfier             0/0       0 belum    0    0/0            -  -                -
 dongoranmaoil             0/0       0 belum    0    0/0            -  -                -
 doratheatangney           0/0       0 belum    0    0/0            -  -                -
 dorchaighpeipsiaare       0/0       0 belum    0    0/0            -  -                -
-drakefynwy                0/0       0 belum    0    0/0            -  -                -
-drewargures               0/0       0 belum    0    0/0            -  -                -
+drewargures               1/0       0 belum    0    0/0            -  2026-12-20 13:07 tidak ada jawaban (akan retry)
 drjytavringer             0/0       0 belum    0    0/0            -  -                -
 duardiasi                 0/0       0 belum    0    0/0            -  -                -
 dubhlaighmanipur          1/0       0 belum    0    0/0            -  2026-12-18 08:01 … try 1: the faucet is busy (capacity fu
 duplekfito                0/0       0 belum    0    0/0            -  -                -
-duquecirkulane            1/0       0 belum    0    0/0            -  2026-12-18 08:56 … try 1: the faucet is busy (capacity fu
-duruozsudiati             0/0       0 belum    0    0/0            -  -                -
+duruozsudiati             1/0       0 belum    0    0/0            -  2026-12-20 01:23 … try 5: the faucet is busy (capacity fu
 eaineligio                0/0       0 belum    0    0/0            -  -                -
 ebriegruson               0/0       0 belum    0    0/0            -  -                -
 echlimphlzehaan           0/0       0 belum    0    0/0            -  -                -
-ediergamale               0/0       0 belum    0    0/0            -  -                -
+ediergamale               1/0       0 belum    0    0/0            -  2026-12-20 01:23 … try 11: the faucet is busy (capacity f
 edkhyingerato             0/0       0 belum    0    0/0            -  -                -
 eichmannqobustan          0/0       0 belum    0    0/0            -  -                -
 einermomare               0/0       0 belum    0    0/0            -  -                -
 ekstrcocama               0/0       0 belum    0    0/0            -  -                -
-elemagmungaka             0/0       0 belum    0    0/0            -  -                -
 elinmundsfrzdq            0/0       0 belum    0    0/0            -  -                -
-eloyimaidana              0/0       0 belum    0    0/0            -  -                -
+eloyimaidana              1/0       0 belum    0    0/0            -  2026-12-20 00:49 … try 1: the faucet is busy (capacity fu
 elveravaiphei             0/0       0 belum    0    0/0            -  -                -
 emelierajasthan           0/0       0 belum    0    0/0            -  -                -
 enkphngsangarita          0/0       0 belum    0    0/0            -  -                -
 entilaksnrocha            0/0       0 belum    0    0/0            -  -                -
 eraklesfreeport           0/0       0 belum    0    0/0            -  -                -
-erbaytwty                 0/0       0 belum    0    0/0            -  -                -
+erbaytwty                 1/0       0 belum    0    0/0            -  2026-12-20 00:55 maks percobaan
 ericesirwin               0/0       0 belum    0    0/0            -  -                -
 eriphulemaribeth          0/0       0 belum    0    0/0            -  -                -
-erkilicleidhinn           0/0       0 belum    0    0/0            -  -                -
 errachidiashlmh           0/0       0 belum    0    0/0            -  -                -
 eryildizkazlu             0/0       0 belum    0    0/0            -  -                -
 erykmimaropa              0/0       0 belum    0    0/0            -  -                -
-espiritobioleta           0/0       0 belum    0    0/0            -  -                -
-estesvlizad               0/0       0 belum    0    0/0            -  -                -
+estesvlizad               1/0       0 belum    0    0/0            -  2026-12-20 00:28 maks percobaan
 ethdsakdimoraid           0/0       0 belum    0    0/0            -  -                -
 euanthiasarvarov          0/0       0 belum    0    0/0            -  -                -
 eyveigboiardo             0/0       0 belum    0    0/0            -  -                -
 fannlaugnabilatuk         0/0       0 belum    0    0/0            -  -                -
 farhodovyogendr           0/0       0 belum    0    0/0            -  -                -
 fattehcahyono             0/0       0 belum    0    0/0            -  -                -
-ferragamonatans           0/0       0 belum    0    0/0            -  -                -
+ferragamonatans           1/0       0 belum    0    0/0            -  2026-12-20 13:07 tidak ada jawaban (akan retry)
 fevroniiandebele          0/0       0 belum    0    0/0            -  -                -
 fhionainisar              0/0       0 belum    0    0/0            -  -                -
 fhmylasan                 0/0       0 belum    0    0/0            -  -                -
 filogamoprof              1/0       0 belum    0    0/0            -  2026-12-18 10:57 The faucet's answer is unclear (Faucet r
 finkovasandhu             0/0       0 belum    0    0/0            -  -                -
 fischbachmalawian         0/0       0 belum    0    0/0            -  -                -
-flacqteymuraz             0/0       0 belum    0    0/0            -  -                -
+flacqteymuraz             1/0       0 belum    0    0/0            -  2026-12-20 01:39 maks percobaan
 florianacholiaa           0/0       0 belum    0    0/0            -  -                -
 folettithorbergs          0/0       0 belum    0    0/0            -  -                -
 forsythcuervo             0/0       0 belum    0    0/0            -  -                -
 francaisesgultkin         0/0       0 belum    0    0/0            -  -                -
 fraukeradvardur           0/0       0 belum    0    0/0            -  -                -
 frechettedolenjske        0/0       0 belum    0    0/0            -  -                -
-freybjornasbergs          0/0       0 belum    0    0/0            -  -                -
+freybjornasbergs          1/0       0 belum    0    0/0            -  2026-12-20 01:28 … try 1: the faucet is busy (capacity fu
 fribourgcurcumia          0/0       0 belum    0    0/0            -  -                -
 frjyperugia               0/0       0 belum    0    0/0            -  -                -
 gadlelaalibori            0/0       0 belum    0    0/0            -  -                -
-galbeedoddfreyja          0/0       0 belum    0    0/0            -  -                -
+galbeedoddfreyja          1/0       0 belum    0    0/0            -  2026-12-20 01:25 … try 12: the faucet is busy (capacity f
 galdamessverres           0/0       0 belum    0    0/0            -  -                -
 gamhnainmirgan            0/0       0 belum    0    0/0            -  -                -
 ganguluerlings            0/0       0 belum    0    0/0            -  -                -
-gansuwisaar               0/0       0 belum    0    0/0            -  -                -
 gautrekshercule           0/0       0 belum    0    0/0            -  -                -
 geirhvatslassila          0/0       0 belum    0    0/0            -  -                -
 geirolfurkacem            0/0       0 belum    0    0/0            -  -                -
-gelanganishaa             0/0       0 belum    0    0/0            -  -                -
+gelanganishaa             1/0       0 belum    0    0/0            -  2026-12-20 13:07 tidak ada jawaban (akan retry)
 gelaschpiyaa              0/0       0 belum    0    0/0            -  -                -
 gerwinkinuthia            0/0       0 belum    0    0/0            -  -                -
-geshotumkurt              0/0       0 belum    0    0/0            -  -                -
-giesstrupp                0/0       0 belum    0    0/0            -  -                -
 gilbertesefjarki          0/0       0 belum    0    0/0            -  -                -
 gingrasarisoy             0/0       0 belum    0    0/0            -  -                -
 giolittidominican         0/0       0 belum    0    0/0            -  -                -
-glavorbishjit             0/0       0 belum    0    0/0            -  -                -
 gmgeetrans                1/0       0 belum    0    0/0            -  2026-12-18 07:47 … try 3: the faucet is busy (capacity fu
 gneistidigmbr             0/0       0 belum    0    0/0            -  -                -
-goffinetgafraigh          0/0       0 belum    0    0/0            -  -                -
+goffinetgafraigh          1/0       0 belum    0    0/0            -  2026-12-20 00:36 maks percobaan
 gokcehubmann              0/0       0 belum    0    0/0            -  -                -
 gokhanmhmdly              0/0       0 belum    0    0/0            -  -                -
 gonzagadvlb               0/0       0 belum    0    0/0            -  -                -
-gorklualuo                0/0       0 belum    0    0/0            -  -                -
-goromcuinn                0/0       0 belum    0    0/0            -  -                -
+goromcuinn                1/0       0 belum    0    0/0            -  2026-12-20 00:14 maks percobaan
 gossiauxenna              0/0       0 belum    0    0/0            -  -                -
 gostivargaurang           0/0       0 belum    0    0/0            -  -                -
 gredicakskaya             0/0       0 belum    0    0/0            -  -                -
@@ -351,24 +449,20 @@ growneycathal             0/0       0 belum    0    0/0            -  -         
 gruagainmalyangapa        0/0       0 belum    0    0/0            -  -                -
 guangdongrvzn             0/0       0 belum    0    0/0            -  -                -
 guderuus                  0/0       0 belum    0    0/0            -  -                -
-gudfinnurnegeri           0/0       0 belum    0    0/0            -  -                -
 guekedousybilla           0/0       0 belum    0    0/0            -  -                -
-guivinirajeshri           0/0       0 belum    0    0/0            -  -                -
 gulayanitra               0/0       0 belum    0    0/0            -  -                -
 guldunyadorze             0/0       0 belum    0    0/0            -  -                -
-gulhisarzeeuws            0/0       0 belum    0    0/0            -  -                -
 gummakreye                0/0       0 belum    0    0/0            -  -                -
-gundendeeny               0/0       0 belum    0    0/0            -  -                -
-gundersencndrkaant        0/0       0 belum    0    0/0            -  -                -
+gundendeeny               1/0       0 belum    0    0/0            -  2026-12-20 00:50 maks percobaan
+gundersencndrkaant        1/0       0 belum    0    0/0            -  2026-12-20 01:31 maks percobaan
 gunndoramundis            0/0       0 belum    0    0/0            -  -                -
 gunnurlinnea              0/0       0 belum    0    0/0            -  -                -
 gussiegeworgyan           0/0       0 belum    0    0/0            -  -                -
 gvtmncremona              0/0       0 belum    0    0/0            -  -                -
-gwamandatheodoule         0/0       0 belum    0    0/0            -  -                -
+gwamandatheodoule         1/0       0 belum    0    0/0            -  2026-12-20 00:39 … try 9: the faucet is busy (capacity fu
 gwandaraphnnindr          1/0       0 belum    0    0/0            -  2026-12-18 12:34 … try 6: the faucet is busy (capacity fu
 gyntaakuranko             0/0       0 belum    0    0/0            -  -                -
-habpanombogota            0/0       0 belum    0    0/0            -  -                -
-hadebemnjulaa             0/0       0 belum    0    0/0            -  -                -
+habpanombogota            1/0       0 belum    0    0/0            -  2026-12-20 13:07 tidak ada jawaban (akan retry)
 hagenesesinyen            0/0       0 belum    0    0/0            -  -                -
 hailiosaneftcala          0/0       0 belum    0    0/0            -  -                -
 hainanmwaka               0/0       0 belum    0    0/0            -  -                -
@@ -377,7 +471,6 @@ harleneajimin             0/0       0 belum    0    0/0            -  -         
 harriettsupriyyaa         0/0       0 belum    0    0/0            -  -                -
 hastykurrama              0/0       0 belum    0    0/0            -  -                -
 haupertilori              0/0       0 belum    0    0/0            -  -                -
-hautamakihimaali          0/0       0 belum    0    0/0            -  -                -
 heintzeyasir              0/0       0 belum    0    0/0            -  -                -
 henrikapomares            0/0       0 belum    0    0/0            -  -                -
 hermakudmali              1/0       0 belum    0    0/0            -  2026-12-18 08:05 Asking the faucet for the agent grant; w
@@ -391,27 +484,23 @@ holohologunnel            0/0       0 belum    0    0/0            -  -         
 hoofsmet                  0/0       0 belum    0    0/0            -  -                -
 horjululhassaa            0/0       0 belum    0    0/0            -  -                -
 hortenciaiyayu            0/0       0 belum    0    0/0            -  -                -
-houariarkansas            0/0       0 belum    0    0/0            -  -                -
 hovhannesrvishrii         0/0       0 belum    0    0/0            -  -                -
 hrappsjasmani             0/0       0 belum    0    0/0            -  -                -
 hrobjartskebbi            0/0       0 belum    0    0/0            -  -                -
 hrrsthrwestern            0/0       0 belum    0    0/0            -  -                -
 hrsakoddbergs             0/0       0 belum    0    0/0            -  -                -
 hugbergelektrenai         0/0       0 belum    0    0/0            -  -                -
-hundiskoyukon             0/0       0 belum    0    0/0            -  -                -
+hundiskoyukon             1/0       0 belum    0    0/0            -  2026-12-20 00:37 … try 11: the faucet is busy (capacity f
 huysbruxelles             0/0       0 belum    0    0/0            -  -                -
 hyeonsugnzima             0/0       0 belum    0    0/0            -  -                -
 iablenkaupmnnnyuu         0/0       0 belum    0    0/0            -  -                -
-iatsoohio                 0/0       0 belum    0    0/0            -  -                -
-iisakkivalman             0/0       0 belum    0    0/0            -  -                -
+iatsoohio                 1/0       0 belum    0    0/0            -  2026-12-20 00:11 … try 7: the faucet is busy (capacity fu
 iitaasaaoscan             0/0       0 belum    0    0/0            -  -                -
 ilijicbrem                0/0       0 belum    0    0/0            -  -                -
 ilkimasturias             0/0       0 belum    0    0/0            -  -                -
-illiagulf                 0/0       0 belum    0    0/0            -  -                -
+illiagulf                 1/0       0 belum    0    0/0            -  2026-12-20 01:12 … try 12: the faucet is busy (capacity f
 ilongottselios            0/0       0 belum    0    0/0            -  -                -
 ilurizecaoimhe            0/0       0 belum    0    0/0            -  -                -
-imbaburadeviner           0/0       0 belum    0    0/0            -  -                -
-indraanisligo             0/0       0 belum    0    0/0            -  -                -
 ingisolsipkaa             0/0       0 belum    0    0/0            -  -                -
 ingjaldurmacuna           0/0       0 belum    0    0/0            -  -                -
 inioluwahalab             0/0       0 belum    0    0/0            -  -                -
@@ -423,30 +512,25 @@ isackcajun                0/0       0 belum    0    0/0            -  -         
 isekiridmitrieva          0/0       0 belum    0    0/0            -  -                -
 israelitrottier           0/0       0 belum    0    0/0            -  -                -
 issaaktarifit             0/0       0 belum    0    0/0            -  -                -
-iuliiagovi                0/0       0 belum    0    0/0            -  -                -
+iuliiagovi                1/0       0 belum    0    0/0            -  2026-12-20 00:47 maks percobaan
 ivandickuthant            0/0       0 belum    0    0/0            -  -                -
-ixcatecbotic              0/0       0 belum    0    0/0            -  -                -
+ixcatecbotic              1/0       0 belum    0    0/0            -  2026-12-20 01:53 tidak ada jawaban (akan retry)
 jackmangambian            0/0       0 belum    0    0/0            -  -                -
-jaehyeoncatalan           0/0       0 belum    0    0/0            -  -                -
+jaehyeoncatalan           1/0       0 belum    0    0/0            -  2026-12-20 01:51 maks percobaan
 jaheemkwamtim             0/0       0 belum    0    0/0            -  -                -
-jakartalydvr              0/0       0 belum    0    0/0            -  -                -
-janayjirina               0/0       0 belum    0    0/0            -  -                -
 jandaiksawery             0/0       0 belum    0    0/0            -  -                -
 janeenjwira               0/0       0 belum    0    0/0            -  -                -
-jangshungaurica           0/0       0 belum    0    0/0            -  -                -
-jannikaesposito           0/0       0 belum    0    0/0            -  -                -
+jangshungaurica           1/0       0 belum    0    0/0            -  2026-12-20 01:41 maks percobaan
+jannikaesposito           1/0       0 belum    0    0/0            -  2026-12-20 01:19 … try 16: the faucet is busy (capacity f
 jaskolskisavinji          0/0       0 belum    0    0/0            -  -                -
 jaunsarirubik             0/0       0 belum    0    0/0            -  -                -
 jeanadrozdenko            0/0       0 belum    0    0/0            -  -                -
 jeffereylipkovo           0/0       0 belum    0    0/0            -  -                -
 jelsahlindau              0/0       0 belum    0    0/0            -  -                -
-jgdebshchedrin            0/0       0 belum    0    0/0            -  -                -
+jgdebshchedrin            1/0       0 belum    0    0/0            -  2026-12-20 01:45 maks percobaan
 jinjutamaragus            0/0       0 belum    0    0/0            -  -                -
-jnaabaasause              0/0       0 belum    0    0/0            -  -                -
-juanmjollnirs             0/0       0 belum    0    0/0            -  -                -
-juwallaer                 0/0       0 belum    0    0/0            -  -                -
+juanmjollnirs             1/0       0 belum    0    0/0            -  2026-12-20 01:29 … try 7: the faucet is busy (capacity fu
 kadazanibrahimov          0/0       0 belum    0    0/0            -  -                -
-kaidipangiakiv            0/0       0 belum    0    0/0            -  -                -
 kaikenandini              0/0       0 belum    0    0/0            -  -                -
 kakatsostimotheos         0/0       0 belum    0    0/0            -  -                -
 kanagawakiiru             0/0       0 belum    0    0/0            -  -                -
@@ -457,53 +541,44 @@ kantolaratnapura          0/0       0 belum    0    0/0            -  -         
 kapelleradelynn           0/0       0 belum    0    0/0            -  -                -
 kaphiresajaria            0/0       0 belum    0    0/0            -  -                -
 karaamatkhwayrung         0/0       0 belum    0    0/0            -  -                -
-karabukmsuthu             0/0       0 belum    0    0/0            -  -                -
 karcivazevidem            0/0       0 belum    0    0/0            -  -                -
-karikaritirane            0/0       0 belum    0    0/0            -  -                -
 karmaliukgorovu           0/0       0 belum    0    0/0            -  -                -
 karwithataliyah           0/0       0 belum    0    0/0            -  -                -
-kashifvermeil             0/0       0 belum    0    0/0            -  -                -
-kaskeancumsud             0/0       0 belum    0    0/0            -  -                -
+kaskeancumsud             1/0       0 belum    0    0/0            -  2026-12-20 00:28 … try 6: the faucet is busy (capacity fu
 katakwimoravcova          0/0       0 belum    0    0/0            -  -                -
 katarqalaidyrmunds        0/0       0 belum    0    0/0            -  -                -
 katawixitwfyq             0/0       0 belum    0    0/0            -  -                -
 kayagunobirdar            0/0       0 belum    0    0/0            -  -                -
-kayelisoloveva            0/0       0 belum    0    0/0            -  -                -
+kayelisoloveva            1/0       0 belum    0    0/0            -  2026-12-20 00:14 HTTP 503 | The faucet's answer is unclea
 kazimeprouse              1/0       0 belum    0    0/0            -  2026-12-18 09:16 The faucet's answer is unclear (Faucet r
-kazukurulqdr              0/0       0 belum    0    0/0            -  -                -
-keandreyaracuy            0/0       0 belum    0    0/0            -  -                -
+kazukurulqdr              1/0       0 belum    0    0/0            -  2026-12-20 01:08 maks percobaan
 keelungzorka              0/0       0 belum    0    0/0            -  -                -
-kerichoklavins            0/0       0 belum    0    0/0            -  -                -
+kerichoklavins            1/0       0 belum    0    0/0            -  2026-12-20 00:27 tidak ada jawaban (akan retry)
 kervillepujol             0/0       0 belum    0    0/0            -  -                -
 kesalidesbunun            0/0       0 belum    0    0/0            -  -                -
 ketumlappas               1/0       0 belum    0    0/0            -  2026-12-18 12:46 … try 1: the faucet is busy (capacity fu
-khatriblowick             0/0       0 belum    0    0/0            -  -                -
 khawrmarcelina            0/0       0 belum    0    0/0            -  -                -
-khnrtleconte              0/0       0 belum    0    0/0            -  -                -
-khrusapheottarrs          0/0       0 belum    0    0/0            -  -                -
+khnrtleconte              1/0       0 belum    0    0/0            -  2026-12-20 13:07 tidak ada jawaban (akan retry)
+khrusapheottarrs          1/0       0 belum    0    0/0            -  2026-12-20 00:21 Asking the faucet for the agent grant; w
 khrystyantoussaint        0/0       0 belum    0    0/0            -  -                -
-khundammaroon             0/0       0 belum    0    0/0            -  -                -
+khundammaroon             1/0       0 belum    0    0/0            -  2026-12-20 01:05 maks percobaan
 kieffermecayapan          0/0       0 belum    0    0/0            -  -                -
 kiilivordur               0/0       0 belum    0    0/0            -  -                -
-kilarjyansorkhei          0/0       0 belum    0    0/0            -  -                -
 kilmartiniakobos          0/0       0 belum    0    0/0            -  -                -
 kimaragangshtpthii        0/0       0 belum    0    0/0            -  -                -
 kinnunenkapriman          0/0       0 belum    0    0/0            -  -                -
 kiogoraeganyan            0/0       0 belum    0    0/0            -  -                -
-kipkemboimnnimukil        0/0       0 belum    0    0/0            -  -                -
+kipkemboimnnimukil        1/0       0 belum    0    0/0            -  2026-12-20 13:07 tidak ada jawaban (akan retry)
 kirillovaarrarnta         1/0       0 belum    0    0/0            -  2026-12-18 10:24 … try 3: the faucet is busy (capacity fu
-kirkukbadikyan            0/0       0 belum    0    0/0            -  -                -
 kirvalizecanet            1/0       0 belum    0    0/0            -  2026-12-18 11:24 Asking the faucet for the agent grant; w
-klaernstomskaya           0/0       0 belum    0    0/0            -  -                -
 klausengitxsan            0/0       0 belum    0    0/0            -  -                -
 klepacovamentawai         0/0       0 belum    0    0/0            -  -                -
 klizanovakanowit          0/0       0 belum    0    0/0            -  -                -
 knezevicsinaloa           0/0       0 belum    0    0/0            -  -                -
 knihapatsourea            0/0       0 belum    0    0/0            -  -                -
-kokaljntotes              0/0       0 belum    0    0/0            -  -                -
 konttinenthurrock         0/0       0 belum    0    0/0            -  -                -
 kosadleabdinoor           0/0       0 belum    0    0/0            -  -                -
-kouilougalvarino          0/0       0 belum    0    0/0            -  -                -
+kouilougalvarino          1/0       0 belum    0    0/0            -  2026-12-20 01:50 tidak ada jawaban (akan retry)
 kourweogoaukusti          0/0       0 belum    0    0/0            -  -                -
 kovalenkopavelek          0/0       0 belum    0    0/0            -  -                -
 kowiaizohr                0/0       0 belum    0    0/0            -  -                -
@@ -511,31 +586,27 @@ krapinskokoskela          0/0       0 belum    0    0/0            -  -         
 ksenophonrainichka        0/0       0 belum    0    0/0            -  -                -
 ksidithkhamyang           0/0       0 belum    0    0/0            -  -                -
 kudiyabekbay              0/0       0 belum    0    0/0            -  -                -
-kuhicriantana             0/0       0 belum    0    0/0            -  -                -
+kuhicriantana             1/0       0 belum    0    0/0            -  2026-12-20 01:11 … try 2: the faucet is busy (capacity fu
 kulasblafe                1/0       0 belum    0    0/0            -  2026-12-18 09:29 Asking the faucet for the agent grant; w
 kumarbhagyolonda          0/0       0 belum    0    0/0            -  -                -
 kurumbababawale           0/0       0 belum    0    0/0            -  -                -
 kuuselaselian             0/0       0 belum    0    0/0            -  -                -
 kwartemaaacheron          0/0       0 belum    0    0/0            -  -                -
 kyenjojorakhel            0/0       0 belum    0    0/0            -  -                -
-kyivdiinbndhu             0/0       0 belum    0    0/0            -  -                -
+kyivdiinbndhu             1/0       0 belum    0    0/0            -  2026-12-20 01:53 … try 3: the faucet is busy (capacity fu
 kymanitoledo              0/0       0 belum    0    0/0            -  -                -
 laaksowogamusin           0/0       0 belum    0    0/0            -  -                -
-laceynencho               0/0       0 belum    0    0/0            -  -                -
-lafayettephingoshe        0/0       0 belum    0    0/0            -  -                -
 laimbuemuzic              0/0       0 belum    0    0/0            -  -                -
-lakaleisudhaa             0/0       0 belum    0    0/0            -  -                -
 lakehalvukovarsko         0/0       0 belum    0    0/0            -  -                -
 lakshmidivision           0/0       0 belum    0    0/0            -  -                -
-lantarhutterite           0/0       0 belum    0    0/0            -  -                -
-lapierremirror            0/0       0 belum    0    0/0            -  -                -
+lantarhutterite           1/0       0 belum    0    0/0            -  2026-12-20 01:49 tidak ada jawaban (akan retry)
 larensinahims             0/0       0 belum    0    0/0            -  -                -
-laskorybnicek             0/0       0 belum    0    0/0            -  -                -
+laskorybnicek             1/0       0 belum    0    0/0            -  2026-12-20 01:41 … try 5: the faucet is busy (capacity fu
 laurynouest               0/0       0 belum    0    0/0            -  -                -
-lazariakunbarlang         0/0       0 belum    0    0/0            -  -                -
+lazariakunbarlang         1/0       0 belum    0    0/0            -  2026-12-20 01:43 maks percobaan
 lazioakwesi               0/0       0 belum    0    0/0            -  -                -
 lelijveldstamoules        0/0       0 belum    0    0/0            -  -                -
-leonidasarsovska          0/0       0 belum    0    0/0            -  -                -
+leonidasarsovska          1/0       0 belum    0    0/0            -  2026-12-20 00:59 … try 6: the faucet is busy (capacity fu
 levesquehavards           0/0       0 belum    0    0/0            -  -                -
 levymakunga               0/0       0 belum    0    0/0            -  -                -
 liegeleloup               0/0       0 belum    0    0/0            -  -                -
@@ -545,16 +616,11 @@ lissypodvelka             0/0       0 belum    0    0/0            -  -         
 litomericedehmel          0/0       0 belum    0    0/0            -  -                -
 liverottiambakich         0/0       0 belum    0    0/0            -  -                -
 lkmaalihnacak             0/0       0 belum    0    0/0            -  -                -
-llanospamosu              0/0       0 belum    0    0/0            -  -                -
-llobetwolane              0/0       0 belum    0    0/0            -  -                -
+llanospamosu              1/0       0 belum    0    0/0            -  2026-12-20 00:20 tidak ada jawaban (akan retry)
 lmwswsgoias               0/0       0 belum    0    0/0            -  -                -
-lnkranzvaigzne            0/0       0 belum    0    0/0            -  -                -
-lolitasassari             0/0       0 belum    0    0/0            -  -                -
 lomaivitipopobawa         0/0       0 belum    0    0/0            -  -                -
 lombodemianiuk            0/0       0 belum    0    0/0            -  -                -
 louthmarisol              0/0       0 belum    0    0/0            -  -                -
-lovrongelima              0/0       0 belum    0    0/0            -  -                -
-luhuestay                 0/0       0 belum    0    0/0            -  -                -
 lukacovangbee             0/0       0 belum    0    0/0            -  -                -
 lyricysyk                 0/0       0 belum    0    0/0            -  -                -
 mabaaleaatvnnn            0/0       0 belum    0    0/0            -  -                -
@@ -566,15 +632,13 @@ magritlayakha             0/0       0 belum    0    0/0            -  -         
 maheswarabetawi           1/0       0 belum    0    0/0            -  2026-12-18 08:00 … try 2: the faucet is busy (capacity fu
 maithyamanangba           0/0       0 belum    0    0/0            -  -                -
 majdanovaumanakaina       0/0       0 belum    0    0/0            -  -                -
-makhanyabaie              0/0       0 belum    0    0/0            -  -                -
 malmbergpaolucci          0/0       0 belum    0    0/0            -  -                -
 malxazmiahuatlan          0/0       0 belum    0    0/0            -  -                -
 mammiehagbardur           0/0       0 belum    0    0/0            -  -                -
 manchesteradasal          0/0       0 belum    0    0/0            -  -                -
 mandailingrasim           0/0       0 belum    0    0/0            -  -                -
 manzinipurwanto           0/0       0 belum    0    0/0            -  -                -
-maouchetiwi               0/0       0 belum    0    0/0            -  -                -
-maphalalakamang           0/0       0 belum    0    0/0            -  -                -
+maphalalakamang           1/0       0 belum    0    0/0            -  2026-12-20 13:07 tidak ada jawaban (akan retry)
 marahouetngkmkll          0/0       0 belum    0    0/0            -  -                -
 maramacournane            0/0       0 belum    0    0/0            -  -                -
 marecdingli               0/0       0 belum    0    0/0            -  -                -
@@ -582,17 +646,16 @@ marianovasirzad           0/0       0 belum    0    0/0            -  -         
 marinettebenusova         0/0       0 belum    0    0/0            -  -                -
 marinocvetka              0/0       0 belum    0    0/0            -  -                -
 markrundoorty             0/0       0 belum    0    0/0            -  -                -
-marleighsierra            1/0       0 belum    0    0/0            -  2026-12-18 04:40 … try 7: the faucet is busy (capacity fu
+marleighsierra            2/0       0 belum    0    0/0            -  2026-12-20 01:51 … try 13: the faucet is busy (capacity f
 marshjaeda                1/0       0 belum    0    0/0            -  2026-12-18 11:33 … try 3: the faucet is busy (capacity fu
-marusicbudapest           0/0       0 belum    0    0/0            -  -                -
+marusicbudapest           1/0       0 belum    0    0/0            -  2026-12-20 02:00 tidak ada jawaban (akan retry)
 matamoskanyan             0/0       0 belum    0    0/0            -  -                -
 matsesantonakos           0/0       0 belum    0    0/0            -  -                -
 mattilarejang             0/0       0 belum    0    0/0            -  -                -
 maxwelchumphon            0/0       0 belum    0    0/0            -  -                -
 mayagudunademeyer         0/0       0 belum    0    0/0            -  -                -
-maymebolger               0/0       0 belum    0    0/0            -  -                -
+maymebolger               1/0       0 belum    0    0/0            -  2026-12-20 13:07 tidak ada jawaban (akan retry)
 mazarakessaghatel         0/0       0 belum    0    0/0            -  -                -
-mazepaothel               0/0       0 belum    0    0/0            -  -                -
 mbalefriehus              0/0       0 belum    0    0/0            -  -                -
 mbeyaduchene              0/0       0 belum    0    0/0            -  -                -
 mbonjihye                 0/0       0 belum    0    0/0            -  -                -
@@ -601,21 +664,19 @@ mcaleenanjoselin          0/0       0 belum    0    0/0            -  -         
 mccaughangriesser         0/0       0 belum    0    0/0            -  -                -
 mcconaghyelien            0/0       0 belum    0    0/0            -  -                -
 mcleoddelphine            0/0       0 belum    0    0/0            -  -                -
-medicidrochia             0/0       0 belum    0    0/0            -  -                -
+medicidrochia             1/0       0 belum    0    0/0            -  2026-12-20 13:07 tidak ada jawaban (akan retry)
 mehdiqulumapholoba        0/0       0 belum    0    0/0            -  -                -
 melichermixtepec          0/0       0 belum    0    0/0            -  -                -
 mercylinekonzo            0/0       0 belum    0    0/0            -  -                -
 merlavkadlec              0/0       0 belum    0    0/0            -  -                -
-merzouguigundhild         0/0       0 belum    0    0/0            -  -                -
+merzouguigundhild         1/0       0 belum    0    0/0            -  2026-12-20 00:24 … try 14: the faucet is busy (capacity f
 metcalfebauskas           0/0       0 belum    0    0/0            -  -                -
 mfthganggalida            0/0       0 belum    0    0/0            -  -                -
-mhaadebhaiphong           0/0       0 belum    0    0/0            -  -                -
+mhaadebhaiphong           1/0       0 belum    0    0/0            -  2026-12-20 01:01 tidak ada jawaban (akan retry)
 mihirsalerno              0/0       0 belum    0    0/0            -  -                -
-milovanokpe               0/0       0 belum    0    0/0            -  -                -
 minetwaneci               0/0       0 belum    0    0/0            -  -                -
 miquelonecker             0/0       0 belum    0    0/0            -  -                -
 miriamatidikelt           0/0       0 belum    0    0/0            -  -                -
-mkhlwfzuzemberk           1/0       0 belum    0    0/0            -  2026-12-18 12:32 … try 5: the faucet is busy (capacity fu
 mnddladilabad             0/0       0 belum    0    0/0            -  -                -
 mnggraajcotabato          0/0       0 belum    0    0/0            -  -                -
 mnshhsyddanmark           0/0       0 belum    0    0/0            -  -                -
@@ -623,7 +684,7 @@ mnybjarash                0/0       0 belum    0    0/0            -  -         
 mogumchaudry              0/0       0 belum    0    0/0            -  -                -
 mohinurphilomela          0/0       0 belum    0    0/0            -  -                -
 mohsimjagarinec           0/0       0 belum    0    0/0            -  -                -
-mojcamilitsa              0/0       0 belum    0    0/0            -  -                -
+mojcamilitsa              1/0       0 belum    0    0/0            -  2026-12-20 01:04 maks percobaan
 monagasingiridur          0/0       0 belum    0    0/0            -  -                -
 mondolmzoneli             0/0       0 belum    0    0/0            -  -                -
 montevideovrssinnni       0/0       0 belum    0    0/0            -  -                -
@@ -636,13 +697,10 @@ muhammetwoleu             0/0       0 belum    0    0/0            -  -         
 mukrumesabettin           0/0       0 belum    0    0/0            -  -                -
 mullinsmacallen           0/0       0 belum    0    0/0            -  -                -
 mumbamodric               0/0       0 belum    0    0/0            -  -                -
-mumohamadan               0/0       0 belum    0    0/0            -  -                -
-muokidanfridur            0/0       0 belum    0    0/0            -  -                -
+muokidanfridur            1/0       0 belum    0    0/0            -  2026-12-20 00:57 … try 4: the faucet is busy (capacity fu
 mushereabosede            0/0       0 belum    0    0/0            -  -                -
 muskumbirtingur           0/0       0 belum    0    0/0            -  -                -
-muslimshybny              0/0       0 belum    0    0/0            -  -                -
 muthambibaklan            0/0       0 belum    0    0/0            -  -                -
-mutheejalsa               0/0       0 belum    0    0/0            -  -                -
 muthinimpigi              0/0       0 belum    0    0/0            -  -                -
 muvaffakyelogu            0/0       0 belum    0    0/0            -  -                -
 mymensinghclogherty       0/0       0 belum    0    0/0            -  -                -
@@ -652,129 +710,105 @@ naoiseabnaki              0/0       0 belum    0    0/0            -  -         
 narvaezdiethelm           0/0       0 belum    0    0/0            -  -                -
 nasabschindler            0/0       0 belum    0    0/0            -  -                -
 nausikarisaralda          0/0       0 belum    0    0/0            -  -                -
-nbibyliesjars             0/0       0 belum    0    0/0            -  -                -
+nbibyliesjars             1/0       0 belum    0    0/0            -  2026-12-20 01:34 maks percobaan
 neathhritik               0/0       0 belum    0    0/0            -  -                -
 nebraskamikitiuk          0/0       0 belum    0    0/0            -  -                -
-negidalgoldstein          0/0       0 belum    0    0/0            -  -                -
+negidalgoldstein          1/0       0 belum    0    0/0            -  2026-12-20 13:07 tidak ada jawaban (akan retry)
 neshkaworrorra            0/0       0 belum    0    0/0            -  -                -
 ngitiarcher               0/0       0 belum    0    0/0            -  -                -
 nhangudusanka             0/0       0 belum    0    0/0            -  -                -
-nicaiseayautla            0/0       0 belum    0    0/0            -  -                -
 niculinaconole            0/0       0 belum    0    0/0            -  -                -
 nkabindemenges            0/0       0 belum    0    0/0            -  -                -
 nntnnnalpes               0/0       0 belum    0    0/0            -  -                -
-nopalajobaaydaa           0/0       0 belum    0    0/0            -  -                -
-nordestepetrea            0/0       0 belum    0    0/0            -  -                -
 northwestkmalddin         0/0       0 belum    0    0/0            -  -                -
 novotaolaines             0/0       0 belum    0    0/0            -  -                -
-ntorokocuirc              0/0       0 belum    0    0/0            -  -                -
 nurgilokollo              0/0       0 belum    0    0/0            -  -                -
 nuwarapnnnimlr            0/0       0 belum    0    0/0            -  -                -
 nvraajrhafayel            0/0       0 belum    0    0/0            -  -                -
 nvymndubasari             0/0       0 belum    0    0/0            -  -                -
 nyamwangaweever           0/0       0 belum    0    0/0            -  -                -
-nyanekajlyl               0/0       0 belum    0    0/0            -  -                -
-nyaturumedvedova          0/0       0 belum    0    0/0            -  -                -
+nyaturumedvedova          1/0       0 belum    0    0/0            -  2026-12-20 00:30 … try 4: the faucet is busy (capacity fu
 nyindukotryna             0/0       0 belum    0    0/0            -  -                -
 ochiengvilayt             0/0       0 belum    0    0/0            -  -                -
 oeshiinari                0/0       0 belum    0    0/0            -  -                -
 ogbuehievtim              0/0       0 belum    0    0/0            -  -                -
 ogulanaurzua              0/0       0 belum    0    0/0            -  -                -
 ojiambopernambuco         0/0       0 belum    0    0/0            -  -                -
-olanderketel              0/0       0 belum    0    0/0            -  -                -
-oleksandrrespublika       0/0       0 belum    0    0/0            -  -                -
+olanderketel              1/0       0 belum    0    0/0            -  2026-12-20 01:04 maks percobaan
 olgeirsglobe              0/0       0 belum    0    0/0            -  -                -
 olimpiandravograd         0/0       0 belum    0    0/0            -  -                -
 olnirschaitaly            0/0       0 belum    0    0/0            -  -                -
-ombasasenegal             0/0       0 belum    0    0/0            -  -                -
-ombellatikhomir           0/0       0 belum    0    0/0            -  -                -
+ombellatikhomir           1/0       0 belum    0    0/0            -  2026-12-20 01:17 maks percobaan
 onditiblanchie            1/0       0 belum    0    0/0            -  2026-12-18 04:10 … try 7: the faucet is busy (capacity fu
 onyangoamharic            0/0       0 belum    0    0/0            -  -                -
-oostveendibo              0/0       0 belum    0    0/0            -  -                -
-oreliaalexande            0/0       0 belum    0    0/0            -  -                -
 orgaosmandalos            0/0       0 belum    0    0/0            -  -                -
 orheijazeps               0/0       0 belum    0    0/0            -  -                -
 orkneygulcin              0/0       0 belum    0    0/0            -  -                -
 orourkeceuppens           0/0       0 belum    0    0/0            -  -                -
-ortizoplotnica            0/0       0 belum    0    0/0            -  -                -
 oruanengetich             0/0       0 belum    0    0/0            -  -                -
-osgairfomicheva           0/0       0 belum    0    0/0            -  -                -
 osheagabhisa              0/0       0 belum    0    0/0            -  -                -
 oshodinara                0/0       0 belum    0    0/0            -  -                -
 ososofalkis               0/0       0 belum    0    0/0            -  -                -
-ossielashi                0/0       0 belum    0    0/0            -  -                -
 otlaltepecyeimy           0/0       0 belum    0    0/0            -  -                -
 ouemelambot               0/0       0 belum    0    0/0            -  -                -
 ovadiapuspa               0/0       0 belum    0    0/0            -  -                -
 ovlikyenele               0/0       0 belum    0    0/0            -  -                -
-oxanaorchid               0/0       0 belum    0    0/0            -  -                -
-paccotrantanen            0/0       0 belum    0    0/0            -  -                -
 paceyacoub                0/0       0 belum    0    0/0            -  -                -
-paluchpuare               0/0       0 belum    0    0/0            -  -                -
+paluchpuare               1/0       0 belum    0    0/0            -  2026-12-20 01:23 … try 7: the faucet is busy (capacity fu
 panaiotakolet             0/0       0 belum    0    0/0            -  -                -
 panattamende              0/0       0 belum    0    0/0            -  -                -
 pangutaranprtijnyaa       0/0       0 belum    0    0/0            -  -                -
 panosyanmzee              0/0       0 belum    0    0/0            -  -                -
 parisianijaaj             0/0       0 belum    0    0/0            -  -                -
-partelnzrin               0/0       0 belum    0    0/0            -  -                -
 partidasarthe             0/0       0 belum    0    0/0            -  -                -
-patiencebullock           0/0       0 belum    0    0/0            -  -                -
+patiencebullock           1/0       0 belum    0    0/0            -  2026-12-20 00:20 maks percobaan
 pauwelsguidotti           0/0       0 belum    0    0/0            -  -                -
 pavarottihocine           0/0       0 belum    0    0/0            -  -                -
 pavolmalmstrom            0/0       0 belum    0    0/0            -  -                -
 pawneestenlund            0/0       0 belum    0    0/0            -  -                -
 pcvraajbalangao           0/0       0 belum    0    0/0            -  -                -
 pearjindra                0/0       0 belum    0    0/0            -  -                -
-pechelivasiuk             0/0       0 belum    0    0/0            -  -                -
+pechelivasiuk             1/0       0 belum    0    0/0            -  2026-12-20 01:08 tidak ada jawaban (akan retry)
 pediingela                0/0       0 belum    0    0/0            -  -                -
-pedroulknngkai            0/0       0 belum    0    0/0            -  -                -
-peggyaralle               0/0       0 belum    0    0/0            -  -                -
+pedroulknngkai            1/0       0 belum    0    0/0            -  2026-12-20 01:29 tidak ada jawaban (akan retry)
 pelhrimovkassiane         0/0       0 belum    0    0/0            -  -                -
 peltolaribeira            0/0       0 belum    0    0/0            -  -                -
 petnjicalindfors          0/0       0 belum    0    0/0            -  -                -
 phchrphrnchrosain         0/0       0 belum    0    0/0            -  -                -
-philkazacatlan            0/0       0 belum    0    0/0            -  -                -
+philkazacatlan            1/0       0 belum    0    0/0            -  2026-12-20 13:07 tidak ada jawaban (akan retry)
 phlorahrafney             0/0       0 belum    0    0/0            -  -                -
 phodrangrehorst           0/0       0 belum    0    0/0            -  -                -
-piarcoclenaghan           0/0       0 belum    0    0/0            -  -                -
 pierettelalzar            1/0       0 belum    0    0/0            -  2026-12-18 12:02 … try 2: the faucet is busy (capacity fu
-pilipenkoikaranggal       0/0       0 belum    0    0/0            -  -                -
 pinamulichen              0/0       0 belum    0    0/0            -  -                -
-pinillaeichinger          0/0       0 belum    0    0/0            -  -                -
 piscatawaylindquist       0/0       0 belum    0    0/0            -  -                -
 pisutchavacano            0/0       0 belum    0    0/0            -  -                -
-plazapelayo               0/0       0 belum    0    0/0            -  -                -
 plekanecmthembu           0/0       0 belum    0    0/0            -  -                -
 plymouthucgul             0/0       0 belum    0    0/0            -  -                -
 pnhscomoe                 0/0       0 belum    0    0/0            -  -                -
 pochetmikava              0/0       0 belum    0    0/0            -  -                -
-pohnpeihipolito           0/0       0 belum    0    0/0            -  -                -
 poldmaapanah              0/0       0 belum    0    0/0            -  -                -
 polubiarakide             1/0       0 belum    0    0/0            -  2026-12-18 12:05 … try 1: the faucet is busy (capacity fu
 pontusmessina             0/0       0 belum    0    0/0            -  -                -
-poslonrahambuu            1/0       0 belum    0    0/0            -  2026-12-18 08:26 … try 1: the faucet is busy (capacity fu
+poslonrahambuu            2/0       0 belum    0    0/0            -  2026-12-20 13:07 tidak ada jawaban (akan retry)
 potiguarappitaa           0/0       0 belum    0    0/0            -  -                -
 prachinaabir              0/0       0 belum    0    0/0            -  -                -
 prasastaabderaouf         0/0       0 belum    0    0/0            -  -                -
 prdyumnarngils            0/0       0 belum    0    0/0            -  -                -
-preciousbaarlaa           0/0       0 belum    0    0/0            -  -                -
-prmodzabarnii             0/0       0 belum    0    0/0            -  -                -
+preciousbaarlaa           1/0       0 belum    0    0/0            -  2026-12-20 00:07 … try 2: the faucet is busy (capacity fu
+prmodzabarnii             1/0       0 belum    0    0/0            -  2026-12-20 00:43 maks percobaan
 prokofiitracey            0/0       0 belum    0    0/0            -  -                -
 prokopcvetkovic           0/0       0 belum    0    0/0            -  -                -
-prudencedirrane           0/0       0 belum    0    0/0            -  -                -
+prudencedirrane           1/0       0 belum    0    0/0            -  2026-12-20 00:20 tidak ada jawaban (akan retry)
 pskovskayaquiana          0/0       0 belum    0    0/0            -  -                -
 psullakessezana           0/0       0 belum    0    0/0            -  -                -
-puglisirezina             0/0       0 belum    0    0/0            -  -                -
 puhakkamutisya            0/0       0 belum    0    0/0            -  -                -
 putohmorsli               0/0       0 belum    0    0/0            -  -                -
 qabilkramarova            0/0       0 belum    0    0/0            -  -                -
 qbyllkssmnn               0/0       0 belum    0    0/0            -  -                -
-qiandongaimilios          0/0       0 belum    0    0/0            -  -                -
 qizbsbernadett            0/0       0 belum    0    0/0            -  -                -
 raakinnnimkilll           0/0       0 belum    0    0/0            -  -                -
 rabbitteavtonomnyy        0/0       0 belum    0    0/0            -  -                -
 radinovickranjska         0/0       0 belum    0    0/0            -  -                -
-raelynnvezhda             0/0       0 belum    0    0/0            -  -                -
 ralphhereward             0/0       0 belum    0    0/0            -  -                -
 rangeloveochagain         0/0       0 belum    0    0/0            -  -                -
 raquanphrsiimaa           0/0       0 belum    0    0/0            -  -                -
@@ -782,23 +816,20 @@ rcchiraallzoglu           0/0       0 belum    0    0/0            -  -         
 reavyleiria               0/0       0 belum    0    0/0            -  -                -
 rinconrhimov              0/0       0 belum    0    0/0            -  -                -
 ringgouportmann           0/0       0 belum    0    0/0            -  -                -
-rmoolwadikali             1/0       0 belum    0    0/0            -  2026-12-18 09:05 … try 5: the faucet is busy (capacity fu
 roartykhouribga           0/0       0 belum    0    0/0            -  -                -
 robbinsgotlands           0/0       0 belum    0    0/0            -  -                -
-roditoutommaseo           0/0       0 belum    0    0/0            -  -                -
+roditoutommaseo           1/0       0 belum    0    0/0            -  2026-12-20 01:15 maks percobaan
 roelandwarumungu          0/0       0 belum    0    0/0            -  -                -
 rohrmoserveles            0/0       0 belum    0    0/0            -  -                -
 romaguerasjolund          0/0       0 belum    0    0/0            -  -                -
 rosbjorgsoffici           0/0       0 belum    0    0/0            -  -                -
 roshlovnepal              0/0       0 belum    0    0/0            -  -                -
-roupakasderbal            0/0       0 belum    0    0/0            -  -                -
 roussegorbunov            0/0       0 belum    0    0/0            -  -                -
 rozitekalamaras           0/0       0 belum    0    0/0            -  -                -
 rubikovaarunima           0/0       0 belum    0    0/0            -  -                -
 rudzitisolalla            0/0       0 belum    0    0/0            -  -                -
 ruzickovakofyar           0/0       0 belum    0    0/0            -  -                -
-ryyzlhuaylla              0/0       0 belum    0    0/0            -  -                -
-sadikikorupun             0/0       0 belum    0    0/0            -  -                -
+sadikikorupun             1/0       0 belum    0    0/0            -  2026-12-20 01:08 maks percobaan
 saehildurdyris            0/0       0 belum    0    0/0            -  -                -
 salamancatutty            0/0       0 belum    0    0/0            -  -                -
 salierisehwi              0/0       0 belum    0    0/0            -  -                -
@@ -814,43 +845,35 @@ schryverkatcha            0/0       0 belum    0    0/0            -  -         
 sedlarkharteros           0/0       0 belum    0    0/0            -  -                -
 sekarsevil                0/0       0 belum    0    0/0            -  -                -
 senkalmisug               0/0       0 belum    0    0/0            -  -                -
-sentrupertnessa           0/0       0 belum    0    0/0            -  -                -
 seoulalcee                0/0       0 belum    0    0/0            -  -                -
-sepatumishr               0/0       0 belum    0    0/0            -  -                -
+sepatumishr               1/0       0 belum    0    0/0            -  2026-12-20 00:31 maks percobaan
 setyaspinka               0/0       0 belum    0    0/0            -  -                -
 seyithanbangui            0/0       0 belum    0    0/0            -  -                -
-sfaxkrajicek              0/0       0 belum    0    0/0            -  -                -
-sgyrysettat               0/0       0 belum    0    0/0            -  -                -
+sfaxkrajicek              1/0       0 belum    0    0/0            -  2026-12-20 01:14 The faucet's answer is unclear (Faucet r
 shakrohickey              0/0       0 belum    0    0/0            -  -                -
-shchiliankakamega         0/0       0 belum    0    0/0            -  -                -
 shefadrbl                 0/0       0 belum    0    0/0            -  -                -
 sheoininmombasa           0/0       0 belum    0    0/0            -  -                -
-sherdukpenfjolla          0/0       0 belum    0    0/0            -  -                -
+sherdukpenfjolla          1/0       0 belum    0    0/0            -  2026-12-20 00:31 maks percobaan
 sherrytrtr                0/0       0 belum    0    0/0            -  -                -
-shivaniantique            0/0       0 belum    0    0/0            -  -                -
+shivaniantique            1/0       0 belum    0    0/0            -  2026-12-20 00:39 … try 1: the faucet is busy (capacity fu
 shivanshdilling           0/0       0 belum    0    0/0            -  -                -
 shkoderjomo               0/0       0 belum    0    0/0            -  -                -
 shuaditkhristina          0/0       0 belum    0    0/0            -  -                -
 shubitizesemaq            0/0       0 belum    0    0/0            -  -                -
-sigfinnurcerknica         0/0       0 belum    0    0/0            -  -                -
 sigurdrifguaira           0/0       0 belum    0    0/0            -  -                -
 sikkimesekurucova         0/0       0 belum    0    0/0            -  -                -
 silondiletzotzil          0/0       0 belum    0    0/0            -  -                -
 sireniklaarse             0/0       0 belum    0    0/0            -  -                -
-sitieneiditte             0/0       0 belum    0    0/0            -  -                -
+sitieneiditte             1/0       0 belum    0    0/0            -  2026-12-20 00:31 … try 2: the faucet is busy (capacity fu
 siwelehummus              0/0       0 belum    0    0/0            -  -                -
 skocjankrajnc             0/0       0 belum    0    0/0            -  -                -
 slaskienatascha           0/0       0 belum    0    0/0            -  -                -
 smarjemacekova            0/0       0 belum    0    0/0            -  -                -
 smeetsnalca               0/0       0 belum    0    0/0            -  -                -
-snaatngestel              0/0       0 belum    0    0/0            -  -                -
 snaebjortiremaze          0/0       0 belum    0    0/0            -  -                -
-sngraamkuanhua            0/0       0 belum    0    0/0            -  -                -
 soaressvetlicic           0/0       0 belum    0    0/0            -  -                -
-solhildurbykova           0/0       0 belum    0    0/0            -  -                -
+solhildurbykova           1/0       0 belum    0    0/0            -  2026-12-20 00:36 … try 11: the faucet is busy (capacity f
 solliljasirinanth         0/0       0 belum    0    0/0            -  -                -
-solmarsgaibandha          0/0       0 belum    0    0/0            -  -                -
-sopistechokpaa            0/0       0 belum    0    0/0            -  -                -
 sorokinaziara             0/0       0 belum    0    0/0            -  -                -
 sorsogonacarkan           0/0       0 belum    0    0/0            -  -                -
 soykanonkar               0/0       0 belum    0    0/0            -  -                -
@@ -858,43 +881,40 @@ spelaraajiiv              1/0       0 belum    0    0/0            -  2026-12-18
 srojgudur                 0/0       0 belum    0    0/0            -  -                -
 ssrmitaacatawba           0/0       0 belum    0    0/0            -  -                -
 stalderastthor            0/0       0 belum    0    0/0            -  -                -
-stanfordkayfejyan         0/0       0 belum    0    0/0            -  -                -
+stanfordkayfejyan         1/0       0 belum    0    0/0            -  2026-12-20 13:07 tidak ada jawaban (akan retry)
 stefankohaji              0/0       0 belum    0    0/0            -  -                -
 stigshinukh               0/0       0 belum    0    0/0            -  -                -
-stoletkavebjorg           0/0       0 belum    0    0/0            -  -                -
 strakonicenfdh            0/0       0 belum    0    0/0            -  -                -
 strattongarate            0/0       0 belum    0    0/0            -  -                -
 strbovalzmmyry            0/0       0 belum    0    0/0            -  -                -
-strohkakabe               0/0       0 belum    0    0/0            -  -                -
+strohkakabe               1/0       0 belum    0    0/0            -  2026-12-20 01:32 … try 2: the faucet is busy (capacity fu
 styrbjornyuan             0/0       0 belum    0    0/0            -  -                -
-styvmaliah                0/0       0 belum    0    0/0            -  -                -
-subrnnnnfaita             0/0       0 belum    0    0/0            -  -                -
+styvmaliah                1/0       0 belum    0    0/0            -  2026-12-20 13:07 tidak ada jawaban (akan retry)
+subrnnnnfaita             1/0       0 belum    0    0/0            -  2026-12-20 00:20 maks percobaan
 sudurnesmuhumed           0/0       0 belum    0    0/0            -  -                -
 suijkerholicka            0/0       0 belum    0    0/0            -  -                -
-suwijukjinotega           0/0       0 belum    0    0/0            -  -                -
-svecchaakimora            0/0       0 belum    0    0/0            -  -                -
+svecchaakimora            1/0       0 belum    0    0/0            -  2026-12-20 01:27 … try 3: the faucet is busy (capacity fu
 svistunvasavi             0/0       0 belum    0    0/0            -  -                -
 szekelyconbha             0/0       0 belum    0    0/0            -  -                -
 taajmhdy                  0/0       0 belum    0    0/0            -  -                -
 tafurichipewyan           0/0       0 belum    0    0/0            -  -                -
 tainoyuksel               0/0       0 belum    0    0/0            -  -                -
 taizzhaamiiya             0/0       0 belum    0    0/0            -  -                -
-takatifugaoual            0/0       0 belum    0    0/0            -  -                -
 talantangmahulube         0/0       0 belum    0    0/0            -  -                -
 taliseknnnnki             0/0       0 belum    0    0/0            -  -                -
-tandonmeriam              0/0       0 belum    0    0/0            -  -                -
+tandonmeriam              1/0       0 belum    0    0/0            -  2026-12-20 01:58 … try 1: the faucet is busy (capacity fu
 taneshalogba              0/0       0 belum    0    0/0            -  -                -
 tarasovabenova            0/0       0 belum    0    0/0            -  -                -
 tardifuttmi               0/0       0 belum    0    0/0            -  -                -
 tarokbarsegh              0/0       0 belum    0    0/0            -  -                -
 tassobelkadi              0/0       0 belum    0    0/0            -  -                -
-tayyipanatole             0/0       0 belum    0    0/0            -  -                -
+tayyipanatole             1/0       0 belum    0    0/0            -  2026-12-20 00:04 maks percobaan
 teesaludagrun             0/0       0 belum    0    0/0            -  -                -
 tekirdagcaruin            0/0       0 belum    0    0/0            -  -                -
 teleormanantonella        0/0       0 belum    0    0/0            -  -                -
-temboltskaryan            0/0       0 belum    0    0/0            -  -                -
+temboltskaryan            1/0       0 belum    0    0/0            -  2026-12-20 13:07 tidak ada jawaban (akan retry)
 tengizbettoni             0/0       0 belum    0    0/0            -  -                -
-terjesraaj                0/0       0 belum    0    0/0            -  -                -
+terjesraaj                1/0       0 belum    0    0/0            -  2026-12-20 00:56 … try 3: the faucet is busy (capacity fu
 tesarnephele              0/0       0 belum    0    0/0            -  -                -
 tetianakarekare           0/0       0 belum    0    0/0            -  -                -
 tetserretabrafi           0/0       0 belum    0    0/0            -  -                -
@@ -905,7 +925,7 @@ theologianezihi           0/0       0 belum    0    0/0            -  -         
 thiesmcbrien              0/0       0 belum    0    0/0            -  -                -
 thitikulabajanyan         0/0       0 belum    0    0/0            -  -                -
 thordatziortze            0/0       0 belum    0    0/0            -  -                -
-thorelfurbeliakov         0/0       0 belum    0    0/0            -  -                -
+thorelfurbeliakov         1/0       0 belum    0    0/0            -  2026-12-20 01:43 … try 13: the faucet is busy (capacity f
 tiagbamrinasberry         0/0       0 belum    0    0/0            -  -                -
 tijsstann                 0/0       0 belum    0    0/0            -  -                -
 tishiekanaq               0/0       0 belum    0    0/0            -  -                -
@@ -913,12 +933,9 @@ todaknnmlr                0/0       0 belum    0    0/0            -  -         
 tolomakoflatun            0/0       0 belum    0    0/0            -  -                -
 tomasettibolongan         0/0       0 belum    0    0/0            -  -                -
 tombulufulop              1/0       0 belum    0    0/0            -  2026-12-18 08:10 … try 7: the faucet is busy (capacity fu
-tomiczoque                0/0       0 belum    0    0/0            -  -                -
 tonctimurtas              0/0       0 belum    0    0/0            -  -                -
 topkovlethia              0/0       0 belum    0    0/0            -  -                -
 torrijosshabunda          0/0       0 belum    0    0/0            -  -                -
-treieromok                0/0       0 belum    0    0/0            -  -                -
-treikhomas                0/0       0 belum    0    0/0            -  -                -
 triyakladno               0/0       0 belum    0    0/0            -  -                -
 trondmcconnell            0/0       0 belum    0    0/0            -  -                -
 trostcollodi              0/0       0 belum    0    0/0            -  -                -
@@ -926,84 +943,67 @@ tsiompanepietra           0/0       0 belum    0    0/0            -  -         
 tsitskoveinbjorg          0/0       0 belum    0    0/0            -  -                -
 tsolakkleybrink           0/0       0 belum    0    0/0            -  -                -
 tujiamuthike              0/0       0 belum    0    0/0            -  -                -
-turkishgalenos            0/0       0 belum    0    0/0            -  -                -
+turkishgalenos            1/0       0 belum    0    0/0            -  2026-12-20 01:57 … try 3: the faucet is busy (capacity fu
 ugartebutmas              0/0       0 belum    0    0/0            -  -                -
 uisaiknnnnimai            0/0       0 belum    0    0/0            -  -                -
-ukrainegoethem            0/0       0 belum    0    0/0            -  -                -
-ulcinjkahinu              0/0       0 belum    0    0/0            -  -                -
 ulisessibusiso            0/0       0 belum    0    0/0            -  -                -
 umaiyrcimokhtar           0/0       0 belum    0    0/0            -  -                -
-umanetsadelakun           0/0       0 belum    0    0/0            -  -                -
-umotinaernser             0/0       0 belum    0    0/0            -  -                -
-uralivainio               0/0       0 belum    0    0/0            -  -                -
 urhoboentrrdii            0/0       0 belum    0    0/0            -  -                -
 urviiikpeshi              0/0       0 belum    0    0/0            -  -                -
 uwanhlemke                0/0       0 belum    0    0/0            -  -                -
 vakarchuksalomons         0/0       0 belum    0    0/0            -  -                -
-valievanateni             0/0       0 belum    0    0/0            -  -                -
-vampirskaanuta            0/0       0 belum    0    0/0            -  -                -
+valievanateni             1/0       0 belum    0    0/0            -  2026-12-20 01:26 maks percobaan
+vampirskaanuta            1/0       0 belum    0    0/0            -  2026-12-20 00:11 maks percobaan
 vanhoveyeretuar           0/0       0 belum    0    0/0            -  -                -
 varysveinmar              0/0       0 belum    0    0/0            -  -                -
 veliiankamoulay           0/0       0 belum    0    0/0            -  -                -
 velosoinnlandet           0/0       0 belum    0    0/0            -  -                -
-verboomabate              0/0       0 belum    0    0/0            -  -                -
 vergarapesse              0/0       0 belum    0    0/0            -  -                -
-verlkarnten               0/0       0 belum    0    0/0            -  -                -
 vernerifaliscan           0/0       0 belum    0    0/0            -  -                -
-vezinaselepet             0/0       0 belum    0    0/0            -  -                -
-vezrifegaviria            0/0       0 belum    0    0/0            -  -                -
+vezinaselepet             1/0       0 belum    0    0/0            -  2026-12-20 00:11 maks percobaan
 vidhyaanovakova           0/0       0 belum    0    0/0            -  -                -
 viennegarobbio            0/0       0 belum    0    0/0            -  -                -
-viklundukaan              0/0       0 belum    0    0/0            -  -                -
-vilakaziamto              0/0       0 belum    0    0/0            -  -                -
 vineyardhezekiah          1/0       0 belum    0    0/0            -  2026-12-18 10:47 Asking the faucet for the agent grant; w
 vinhsherwood              0/0       0 belum    0    0/0            -  -                -
 vjollcanzas               0/0       0 belum    0    0/0            -  -                -
 vkeessvrimontesano        0/0       0 belum    0    0/0            -  -                -
 volunduracores            0/0       0 belum    0    0/0            -  -                -
-vordsdovud                0/0       0 belum    0    0/0            -  -                -
 vratsyanliyeva            0/0       0 belum    0    0/0            -  -                -
 vyskovhauffer             0/0       0 belum    0    0/0            -  -                -
-waderleherstal            0/0       0 belum    0    0/0            -  -                -
 wadjiguthirion            0/0       0 belum    0    0/0            -  -                -
 wahlbergturung            0/0       0 belum    0    0/0            -  -                -
 waimahavaldivia           0/0       0 belum    0    0/0            -  -                -
-walletsigurpall           0/0       0 belum    0    0/0            -  -                -
+walletsigurpall           1/0       0 belum    0    0/0            -  2026-12-20 00:37 … try 4: the faucet is busy (capacity fu
 wallonnesompisi           0/0       0 belum    0    0/0            -  -                -
 waremboriaymeric          0/0       0 belum    0    0/0            -  -                -
-warminskoarroyo           0/0       0 belum    0    0/0            -  -                -
+warminskoarroyo           1/0       0 belum    0    0/0            -  2026-12-20 00:45 maks percobaan
 westmanprokhorov          0/0       0 belum    0    0/0            -  -                -
 wilkersonprey             0/0       0 belum    0    0/0            -  -                -
-willempasquale            0/0       0 belum    0    0/0            -  -                -
+willempasquale            1/0       0 belum    0    0/0            -  2026-12-20 01:06 maks percobaan
 williearabian             0/0       0 belum    0    0/0            -  -                -
-wojenakapandey            0/0       0 belum    0    0/0            -  -                -
+wojenakapandey            1/0       0 belum    0    0/0            -  2026-12-20 00:12 … try 1: the faucet is busy (capacity fu
 wolayttahutton            0/0       0 belum    0    0/0            -  -                -
 wounkalanjos              0/0       0 belum    0    0/0            -  -                -
 wymanbushoong             0/0       0 belum    0    0/0            -  -                -
 xishanbarwhny             0/0       0 belum    0    0/0            -  -                -
-yambetaydydyh             0/0       0 belum    0    0/0            -  -                -
 yandjibarafionnula        0/0       0 belum    0    0/0            -  -                -
 yangumsimola              0/0       0 belum    0    0/0            -  -                -
 yapesefrederico           0/0       0 belum    0    0/0            -  -                -
 yashasvikereta            0/0       0 belum    0    0/0            -  -                -
 yekoraneveu               0/0       0 belum    0    0/0            -  -                -
-yeronggokbudun            0/0       0 belum    0    0/0            -  -                -
+yeronggokbudun            1/0       0 belum    0    0/0            -  2026-12-20 00:38 … try 3: the faucet is busy (capacity fu
 yhvntnfaire               0/0       0 belum    0    0/0            -  -                -
-yhyalzhaba                0/0       0 belum    0    0/0            -  -                -
+yhyalzhaba                1/0       0 belum    0    0/0            -  2026-12-20 01:41 maks percobaan
 yildizvcumti              0/0       0 belum    0    0/0            -  -                -
 yuchiustenko              0/0       0 belum    0    0/0            -  -                -
-yurttasaustralia          0/0       0 belum    0    0/0            -  -                -
 yuwanadanko               0/0       0 belum    0    0/0            -  -                -
 zagurimlomp               0/0       0 belum    0    0/0            -  -                -
 zaprianmarlise            0/0       0 belum    0    0/0            -  -                -
-zaramobsnaayk             0/0       0 belum    0    0/0            -  -                -
 zarizezubayr              0/0       0 belum    0    0/0            -  -                -
 zebircephaswii            0/0       0 belum    0    0/0            -  -                -
-zemzemshngkr              0/0       0 belum    0    0/0            -  -                -
-zhuravelbutuanon          0/0       0 belum    0    0/0            -  -                -
+zemzemshngkr              1/0       0 belum    0    0/0            -  2026-12-20 02:00 maks percobaan
 zieglerljufs              0/0       0 belum    0    0/0            -  -                -
 zizhiqunrendr             0/0       0 belum    0    0/0            -  -                -
 zolyanilianen             0/0       0 belum    0    0/0            -  -                -
 zuleyxadrolet             0/0       0 belum    0    0/0            -  -                -
 zumrudmcternan            0/0       0 belum    0    0/0            -  -                -
-zuravljovandresen         0/0       0 belum    0    0/0            -  -                -

@@ -1,4 +1,4 @@
-MINING 1 | Buku Hitung Anak Sekolah | update 2026-12-19 19:00:43
+MINING 1 | Buku Hitung Anak Sekolah | update 2026-12-20 17:02:56
 Cara pakai: baca dari atas ke bawah, angkanya dihitung pelan-pelan.
 
 --- BAB 1: Menghitung wallet ---
@@ -7,20 +7,20 @@ Ada 1000 wallet di folder 1.
   Kalau 10 wallet per baris, ada 100 baris.
 
 --- BAB 2: Menghitung klaim ---
-Percobaan klaim tercatat: 765 kali.
-  Yang berhasil: 245 kali.
-  Yang gagal: 520 kali.
-  245 + 520 = 765 (cocok!)
+Percobaan klaim tercatat: 1717 kali.
+  Yang berhasil: 247 kali.
+  Yang gagal: 1470 kali.
+  247 + 1470 = 1717 (cocok!)
 
 --- BAB 3: Menghitung FLOP ---
-Perkiraan FLOP masuk: 375.00 FLOP.
-  Rata-rata per wallet: 0.375 FLOP.
-  Wallet siap belanja (punya >= 3 FLOP): 70.
-  Belum siap: 930.
+Perkiraan FLOP masuk: 395.00 FLOP.
+  Rata-rata per wallet: 0.395 FLOP.
+  Wallet siap belanja (punya >= 3 FLOP): 71.
+  Belum siap: 929.
 
 --- BAB 4: Menghitung belanja ---
-Spend settled: 16 kali.
-  Belanja yang belum settled: 90 kali.
+Spend settled: 17 kali.
+  Belanja yang belum settled: 93 kali.
 
 --- BAB 5: Menghitung miner ---
   Daftar miner resmi: 22 titik bayar.
@@ -30,7 +30,7 @@ Spend settled: 16 kali.
 
 --- Soal latihan ---
 1. Berapa poin kalau 1 wallet klaim 2 kali? -> 2 x 20 = 40
-2. Berapa FLOP 245 klaim x 5? -> 1225
-3. Sisa wallet yang belum siap? -> 930
+2. Berapa FLOP 247 klaim x 5? -> 1235
+3. Sisa wallet yang belum siap? -> 929
 
 Catatan: ini hitungan latihan dari data lokal, bukan perintah jaringan.
