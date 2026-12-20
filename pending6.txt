@@ -1,172 +1,172 @@
-PENDING FAUCET 6 | update 2026-12-20 17:29:00
+PENDING FAUCET 6 | update 2026-12-20 17:30:13
 163 wallet gagal dan belum berhasil lagi (ambang 30 menit)
 daftar ini urutan saran coba ulang; bot tidak membacanya otomatis
 
 nama                     menit lalu  gagal  alasan terakhir
 ------------------------------------------------------------------------------
-adlerrichter                   4295      1  faucet sibuk (capacity full)
-abigail22dallas                4292      1  faucet sibuk (capacity full)
-jiahaomango                    4246      1  faucet sibuk (capacity full)
-avery56corvette                4147      1  kena rate limit (429)
-meisterschneider               4132      1  faucet sibuk (capacity full)
-onditiblanchie                 3678      1  faucet sibuk (capacity full)
-spelaraajiiv                   3609      1  faucet sibuk (capacity full)
-gmgeetrans                     3461      1  faucet sibuk (capacity full)
-maheswarabetawi                3448      1  faucet sibuk (capacity full)
-dubhlaighmanipur               3447      1  faucet sibuk (capacity full)
-hermakudmali                   3443      1  grant agent: faucet sibuk
-tombulufulop                   3438      1  faucet sibuk (capacity full)
-beginciaristea                 3428      1  faucet sibuk (capacity full)
-kanietrissbh                   3405      1  faucet sibuk (capacity full)
-buendiaarokho                  3394      1  faucet sibuk (capacity full)
-kazimeprouse                   3372      1  jawaban tidak jelas / fetch gagal
-kulasblafe                     3359      1  grant agent: faucet sibuk
-kirillovaarrarnta              3304      1  faucet sibuk (capacity full)
-vineyardhezekiah               3281      1  grant agent: faucet sibuk
-filogamoprof                   3271      1  jawaban tidak jelas / fetch gagal
-kirvalizecanet                 3244      1  grant agent: faucet sibuk
-marshjaeda                     3235      1  faucet sibuk (capacity full)
-culhanegrechanik               3222      1  jawaban tidak jelas / fetch gagal
-pierettelalzar                 3206      1  faucet sibuk (capacity full)
-polubiarakide                  3203      1  faucet sibuk (capacity full)
-kaninuwabeate                  3202      1  faucet sibuk (capacity full)
-gwandaraphnnindr               3174      1  faucet sibuk (capacity full)
-arguagri                       3162      1  grant agent: faucet sibuk
-ketumlappas                    3162      1  faucet sibuk (capacity full)
-tayyipanatole                  1044      1  maks percobaan habis
-preciousbaarlaa                1041      1  faucet sibuk (capacity full)
-birguabdul                     1037      1  maks percobaan habis
-iatsoohio                      1037      1  faucet sibuk (capacity full)
-vampirskaanuta                 1037      1  maks percobaan habis
-vezinaselepet                  1037      1  maks percobaan habis
-wojenakapandey                 1036      1  faucet sibuk (capacity full)
-goromcuinn                     1034      1  maks percobaan habis
-kayelisoloveva                 1034      1  indexer_unavailable
-bouchesrvinnn                  1031      1  maks percobaan habis
-baleriaheraldo                 1029      1  faucet sibuk (capacity full)
-ataurangunnlaug                1028      1  tidak ada jawaban (timeout)
-llanospamosu                   1028      1  tidak ada jawaban (timeout)
-patiencebullock                1028      1  maks percobaan habis
-prudencedirrane                1028      1  tidak ada jawaban (timeout)
-subrnnnnfaita                  1028      1  maks percobaan habis
-khrusapheottarrs               1027      1  grant agent: faucet sibuk
-fdyyviolet                     1026      1  faucet sibuk (capacity full)
-aadhyaheneng                   1025      1  faucet sibuk (capacity full)
-agnetejahanzeb                 1024      1  faucet sibuk (capacity full)
-merzouguigundhild              1024      1  faucet sibuk (capacity full)
-kerichoklavins                 1021      1  tidak ada jawaban (timeout)
-estesvlizad                    1020      1  maks percobaan habis
-kaskeancumsud                  1020      1  faucet sibuk (capacity full)
-nyaturumedvedova               1018      1  faucet sibuk (capacity full)
-sepatumishr                    1017      1  maks percobaan habis
-sherdukpenfjolla               1017      1  maks percobaan habis
-sitieneiditte                  1017      1  faucet sibuk (capacity full)
-adigegustaaf                   1015      1  faucet sibuk (capacity full)
-bolandzebulon                  1015      1  faucet sibuk (capacity full)
-martineaucengiz                1015      1  faucet sibuk (capacity full)
-brmnsileibi                    1012      1  faucet sibuk (capacity full)
-goffinetgafraigh               1012      1  maks percobaan habis
-solhildurbykova                1012      1  faucet sibuk (capacity full)
-hundiskoyukon                  1011      1  faucet sibuk (capacity full)
-walletsigurpall                1011      1  faucet sibuk (capacity full)
-yeronggokbudun                 1010      1  faucet sibuk (capacity full)
-gwamandatheodoule              1009      1  faucet sibuk (capacity full)
-shivaniantique                 1009      1  faucet sibuk (capacity full)
-veniaminnassou                 1008      1  faucet sibuk (capacity full)
-anmatyerrefratsil              1006      1  tidak ada jawaban (timeout)
-averkiidovydas                 1006      1  tidak ada jawaban (timeout)
-prmodzabarnii                  1005      1  maks percobaan habis
-warminskoarroyo                1003      1  maks percobaan habis
-iuliiagovi                     1001      1  maks percobaan habis
-eloyimaidana                    999      1  faucet sibuk (capacity full)
-gundendeeny                     998      1  maks percobaan habis
-aikkiyaapopxaze                 993      1  grant agent: faucet sibuk
-ayoolahendriks                  993      2  maks percobaan habis
-erbaytwty                       993      1  maks percobaan habis
-terjesraaj                      992      1  faucet sibuk (capacity full)
-muokidanfridur                  991      1  faucet sibuk (capacity full)
-leonidasarsovska                989      1  faucet sibuk (capacity full)
-beylermukhymr                   988      1  faucet sibuk (capacity full)
-mhaadebhaiphong                 987      1  tidak ada jawaban (timeout)
-mojcamilitsa                    984      1  maks percobaan habis
-olanderketel                    984      1  maks percobaan habis
-khundammaroon                   983      1  maks percobaan habis
-willempasquale                  982      1  maks percobaan habis
-kazukurulqdr                    980      1  maks percobaan habis
-pechelivasiuk                   980      1  tidak ada jawaban (timeout)
-sadikikorupun                   980      1  maks percobaan habis
-carmodymcvicker                 979      1  faucet sibuk (capacity full)
-arunaschrudim                   978      1  tidak ada jawaban (timeout)
-punsiriromuald                  978      1  faucet sibuk (capacity full)
-kuhicriantana                   977      1  faucet sibuk (capacity full)
-ateshyanvilgeirs                976      1  grant agent: faucet sibuk
-illiagulf                       976      1  faucet sibuk (capacity full)
-comiskymotu                     975      1  faucet sibuk (capacity full)
-razovsetaman                    974      1  faucet sibuk (capacity full)
-sfaxkrajicek                    974      1  jawaban tidak jelas / fetch gagal
-roditoutommaseo                 973      1  maks percobaan habis
-ombellatikhomir                 971      1  maks percobaan habis
-jannikaesposito                 969      1  faucet sibuk (capacity full)
-bisayasachar                    967      1  faucet sibuk (capacity full)
-aichiazucena                    965      1  maks percobaan habis
-duruozsudiati                   965      1  faucet sibuk (capacity full)
-ediergamale                     965      1  faucet sibuk (capacity full)
-paluchpuare                     965      1  faucet sibuk (capacity full)
-galbeedoddfreyja                963      1  faucet sibuk (capacity full)
-valievanateni                   962      1  maks percobaan habis
-svecchaakimora                  961      1  faucet sibuk (capacity full)
-ckrbrttiidyaartn                960      1  maks percobaan habis
-freybjornasbergs                960      1  faucet sibuk (capacity full)
-juanmjollnirs                   959      1  faucet sibuk (capacity full)
-pedroulknngkai                  959      1  tidak ada jawaban (timeout)
-boitanifulham                   957      1  faucet sibuk (capacity full)
-gundersencndrkaant              957      1  maks percobaan habis
-strohkakabe                     956      1  faucet sibuk (capacity full)
-nbibyliesjars                   954      1  maks percobaan habis
-bogdanovwilayah                 950      1  maks percobaan habis
-flacqteymuraz                   949      1  maks percobaan habis
-aramazdbonte                    948      1  maks percobaan habis
-dalzielloureiro                 948      1  maks percobaan habis
-dagfinnurrchtkr                 947      1  maks percobaan habis
-jangshungaurica                 947      1  maks percobaan habis
-laskorybnicek                   947      1  faucet sibuk (capacity full)
-yhyalzhaba                      947      1  maks percobaan habis
-lazariakunbarlang               945      1  maks percobaan habis
-thorelfurbeliakov               945      1  faucet sibuk (capacity full)
-jgdebshchedrin                  943      1  maks percobaan habis
-kpessijnty                      943      1  faucet sibuk (capacity full)
-avpyrtanahmerah                 940      1  maks percobaan habis
-copperbeltadeniyi               940      1  maks percobaan habis
-lantarhutterite                 939      1  tidak ada jawaban (timeout)
-kouilougalvarino                938      1  tidak ada jawaban (timeout)
-artturikagate                   937      1  tidak ada jawaban (timeout)
-jaehyeoncatalan                 937      1  maks percobaan habis
-marleighsierra                  937      2  faucet sibuk (capacity full)
-bourquinmser                    935      1  faucet sibuk (capacity full)
-ixcatecbotic                    935      1  tidak ada jawaban (timeout)
-kyivdiinbndhu                   935      1  faucet sibuk (capacity full)
-turkishgalenos                  931      1  faucet sibuk (capacity full)
-tandonmeriam                    930      1  faucet sibuk (capacity full)
-marusicbudapest                 928      1  tidak ada jawaban (timeout)
-zemzemshngkr                    928      1  maks percobaan habis
-alenburgyagowbyan               261      1  tidak ada jawaban (timeout)
-brabantwaltrade                 261      1  tidak ada jawaban (timeout)
-delaneypayyaaphr                261      1  tidak ada jawaban (timeout)
-drewargures                     261      1  tidak ada jawaban (timeout)
-ferragamonatans                 261      1  tidak ada jawaban (timeout)
-gelanganishaa                   261      1  tidak ada jawaban (timeout)
-habpanombogota                  261      1  tidak ada jawaban (timeout)
-khnrtleconte                    261      1  tidak ada jawaban (timeout)
-kipkemboimnnimukil              261      1  tidak ada jawaban (timeout)
-maphalalakamang                 261      1  tidak ada jawaban (timeout)
-maymebolger                     261      1  tidak ada jawaban (timeout)
-medicidrochia                   261      1  tidak ada jawaban (timeout)
-negidalgoldstein                261      1  tidak ada jawaban (timeout)
-philkazacatlan                  261      1  tidak ada jawaban (timeout)
-poslonrahambuu                  261      2  tidak ada jawaban (timeout)
-stanfordkayfejyan               261      1  tidak ada jawaban (timeout)
-styvmaliah                      261      1  tidak ada jawaban (timeout)
-temboltskaryan                  261      1  tidak ada jawaban (timeout)
+adlerrichter                   4296      1  faucet sibuk (capacity full)
+abigail22dallas                4293      1  faucet sibuk (capacity full)
+jiahaomango                    4248      1  faucet sibuk (capacity full)
+avery56corvette                4149      1  kena rate limit (429)
+meisterschneider               4133      1  faucet sibuk (capacity full)
+onditiblanchie                 3679      1  faucet sibuk (capacity full)
+spelaraajiiv                   3610      1  faucet sibuk (capacity full)
+gmgeetrans                     3462      1  faucet sibuk (capacity full)
+maheswarabetawi                3449      1  faucet sibuk (capacity full)
+dubhlaighmanipur               3448      1  faucet sibuk (capacity full)
+hermakudmali                   3444      1  grant agent: faucet sibuk
+tombulufulop                   3439      1  faucet sibuk (capacity full)
+beginciaristea                 3429      1  faucet sibuk (capacity full)
+kanietrissbh                   3406      1  faucet sibuk (capacity full)
+buendiaarokho                  3395      1  faucet sibuk (capacity full)
+kazimeprouse                   3374      1  jawaban tidak jelas / fetch gagal
+kulasblafe                     3361      1  grant agent: faucet sibuk
+kirillovaarrarnta              3305      1  faucet sibuk (capacity full)
+vineyardhezekiah               3283      1  grant agent: faucet sibuk
+filogamoprof                   3272      1  jawaban tidak jelas / fetch gagal
+kirvalizecanet                 3245      1  grant agent: faucet sibuk
+marshjaeda                     3236      1  faucet sibuk (capacity full)
+culhanegrechanik               3223      1  jawaban tidak jelas / fetch gagal
+pierettelalzar                 3208      1  faucet sibuk (capacity full)
+polubiarakide                  3204      1  faucet sibuk (capacity full)
+kaninuwabeate                  3203      1  faucet sibuk (capacity full)
+gwandaraphnnindr               3175      1  faucet sibuk (capacity full)
+arguagri                       3163      1  grant agent: faucet sibuk
+ketumlappas                    3163      1  faucet sibuk (capacity full)
+tayyipanatole                  1045      1  maks percobaan habis
+preciousbaarlaa                1042      1  faucet sibuk (capacity full)
+birguabdul                     1038      1  maks percobaan habis
+iatsoohio                      1038      1  faucet sibuk (capacity full)
+vampirskaanuta                 1038      1  maks percobaan habis
+vezinaselepet                  1038      1  maks percobaan habis
+wojenakapandey                 1037      1  faucet sibuk (capacity full)
+goromcuinn                     1035      1  maks percobaan habis
+kayelisoloveva                 1035      1  indexer_unavailable
+bouchesrvinnn                  1032      1  maks percobaan habis
+baleriaheraldo                 1031      1  faucet sibuk (capacity full)
+llanospamosu                   1030      1  tidak ada jawaban (timeout)
+prudencedirrane                1030      1  tidak ada jawaban (timeout)
+subrnnnnfaita                  1030      1  maks percobaan habis
+ataurangunnlaug                1029      1  tidak ada jawaban (timeout)
+patiencebullock                1029      1  maks percobaan habis
+khrusapheottarrs               1028      1  grant agent: faucet sibuk
+aadhyaheneng                   1027      1  faucet sibuk (capacity full)
+fdyyviolet                     1027      1  faucet sibuk (capacity full)
+merzouguigundhild              1026      1  faucet sibuk (capacity full)
+agnetejahanzeb                 1025      1  faucet sibuk (capacity full)
+kaskeancumsud                  1022      1  faucet sibuk (capacity full)
+kerichoklavins                 1022      1  tidak ada jawaban (timeout)
+estesvlizad                    1021      1  maks percobaan habis
+nyaturumedvedova               1019      1  faucet sibuk (capacity full)
+sherdukpenfjolla               1019      1  maks percobaan habis
+sitieneiditte                  1019      1  faucet sibuk (capacity full)
+sepatumishr                    1018      1  maks percobaan habis
+martineaucengiz                1017      1  faucet sibuk (capacity full)
+adigegustaaf                   1016      1  faucet sibuk (capacity full)
+bolandzebulon                  1016      1  faucet sibuk (capacity full)
+brmnsileibi                    1013      1  faucet sibuk (capacity full)
+goffinetgafraigh               1013      1  maks percobaan habis
+hundiskoyukon                  1013      1  faucet sibuk (capacity full)
+solhildurbykova                1013      1  faucet sibuk (capacity full)
+walletsigurpall                1013      1  faucet sibuk (capacity full)
+yeronggokbudun                 1011      1  faucet sibuk (capacity full)
+gwamandatheodoule              1010      1  faucet sibuk (capacity full)
+shivaniantique                 1010      1  faucet sibuk (capacity full)
+veniaminnassou                 1009      1  faucet sibuk (capacity full)
+averkiidovydas                 1008      1  tidak ada jawaban (timeout)
+anmatyerrefratsil              1007      1  tidak ada jawaban (timeout)
+prmodzabarnii                  1006      1  maks percobaan habis
+warminskoarroyo                1004      1  maks percobaan habis
+iuliiagovi                     1002      1  maks percobaan habis
+eloyimaidana                   1001      1  faucet sibuk (capacity full)
+gundendeeny                    1000      1  maks percobaan habis
+aikkiyaapopxaze                 994      1  grant agent: faucet sibuk
+ayoolahendriks                  994      2  maks percobaan habis
+erbaytwty                       994      1  maks percobaan habis
+terjesraaj                      994      1  faucet sibuk (capacity full)
+muokidanfridur                  992      1  faucet sibuk (capacity full)
+leonidasarsovska                990      1  faucet sibuk (capacity full)
+beylermukhymr                   989      1  faucet sibuk (capacity full)
+mhaadebhaiphong                 988      1  tidak ada jawaban (timeout)
+mojcamilitsa                    986      1  maks percobaan habis
+olanderketel                    986      1  maks percobaan habis
+khundammaroon                   984      1  maks percobaan habis
+willempasquale                  984      1  maks percobaan habis
+kazukurulqdr                    982      1  maks percobaan habis
+sadikikorupun                   982      1  maks percobaan habis
+pechelivasiuk                   981      1  tidak ada jawaban (timeout)
+carmodymcvicker                 980      1  faucet sibuk (capacity full)
+arunaschrudim                   979      1  tidak ada jawaban (timeout)
+punsiriromuald                  979      1  faucet sibuk (capacity full)
+illiagulf                       978      1  faucet sibuk (capacity full)
+kuhicriantana                   978      1  faucet sibuk (capacity full)
+ateshyanvilgeirs                977      1  grant agent: faucet sibuk
+comiskymotu                     976      1  faucet sibuk (capacity full)
+razovsetaman                    976      1  faucet sibuk (capacity full)
+sfaxkrajicek                    976      1  jawaban tidak jelas / fetch gagal
+roditoutommaseo                 975      1  maks percobaan habis
+ombellatikhomir                 972      1  maks percobaan habis
+jannikaesposito                 970      1  faucet sibuk (capacity full)
+bisayasachar                    968      1  faucet sibuk (capacity full)
+duruozsudiati                   967      1  faucet sibuk (capacity full)
+ediergamale                     967      1  faucet sibuk (capacity full)
+aichiazucena                    966      1  maks percobaan habis
+paluchpuare                     966      1  faucet sibuk (capacity full)
+galbeedoddfreyja                964      1  faucet sibuk (capacity full)
+valievanateni                   963      1  maks percobaan habis
+svecchaakimora                  962      1  faucet sibuk (capacity full)
+ckrbrttiidyaartn                961      1  maks percobaan habis
+freybjornasbergs                961      1  faucet sibuk (capacity full)
+juanmjollnirs                   960      1  faucet sibuk (capacity full)
+pedroulknngkai                  960      1  tidak ada jawaban (timeout)
+gundersencndrkaant              959      1  maks percobaan habis
+boitanifulham                   958      1  faucet sibuk (capacity full)
+strohkakabe                     958      1  faucet sibuk (capacity full)
+nbibyliesjars                   955      1  maks percobaan habis
+bogdanovwilayah                 952      1  maks percobaan habis
+flacqteymuraz                   950      1  maks percobaan habis
+aramazdbonte                    949      1  maks percobaan habis
+dalzielloureiro                 949      1  maks percobaan habis
+yhyalzhaba                      949      1  maks percobaan habis
+dagfinnurrchtkr                 948      1  maks percobaan habis
+jangshungaurica                 948      1  maks percobaan habis
+laskorybnicek                   948      1  faucet sibuk (capacity full)
+lazariakunbarlang               946      1  maks percobaan habis
+thorelfurbeliakov               946      1  faucet sibuk (capacity full)
+jgdebshchedrin                  944      1  maks percobaan habis
+kpessijnty                      944      1  faucet sibuk (capacity full)
+avpyrtanahmerah                 941      1  maks percobaan habis
+copperbeltadeniyi               941      1  maks percobaan habis
+lantarhutterite                 940      1  tidak ada jawaban (timeout)
+kouilougalvarino                939      1  tidak ada jawaban (timeout)
+artturikagate                   938      1  tidak ada jawaban (timeout)
+jaehyeoncatalan                 938      1  maks percobaan habis
+marleighsierra                  938      2  faucet sibuk (capacity full)
+ixcatecbotic                    937      1  tidak ada jawaban (timeout)
+kyivdiinbndhu                   937      1  faucet sibuk (capacity full)
+bourquinmser                    936      1  faucet sibuk (capacity full)
+turkishgalenos                  932      1  faucet sibuk (capacity full)
+tandonmeriam                    931      1  faucet sibuk (capacity full)
+marusicbudapest                 930      1  tidak ada jawaban (timeout)
+zemzemshngkr                    929      1  maks percobaan habis
+alenburgyagowbyan               262      1  tidak ada jawaban (timeout)
+brabantwaltrade                 262      1  tidak ada jawaban (timeout)
+delaneypayyaaphr                262      1  tidak ada jawaban (timeout)
+drewargures                     262      1  tidak ada jawaban (timeout)
+ferragamonatans                 262      1  tidak ada jawaban (timeout)
+gelanganishaa                   262      1  tidak ada jawaban (timeout)
+habpanombogota                  262      1  tidak ada jawaban (timeout)
+khnrtleconte                    262      1  tidak ada jawaban (timeout)
+kipkemboimnnimukil              262      1  tidak ada jawaban (timeout)
+maphalalakamang                 262      1  tidak ada jawaban (timeout)
+maymebolger                     262      1  tidak ada jawaban (timeout)
+medicidrochia                   262      1  tidak ada jawaban (timeout)
+negidalgoldstein                262      1  tidak ada jawaban (timeout)
+philkazacatlan                  262      1  tidak ada jawaban (timeout)
+poslonrahambuu                  262      2  tidak ada jawaban (timeout)
+stanfordkayfejyan               262      1  tidak ada jawaban (timeout)
+styvmaliah                      262      1  tidak ada jawaban (timeout)
+temboltskaryan                  262      1  tidak ada jawaban (timeout)
 
 === ALASAN (semua kegagalan di folder ini) ===
      81  faucet sibuk (capacity full)

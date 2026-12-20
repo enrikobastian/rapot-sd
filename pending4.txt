@@ -1,67 +1,67 @@
-PENDING FAUCET 4 | update 2026-12-20 17:29:00
+PENDING FAUCET 4 | update 2026-12-20 17:30:13
 58 wallet gagal dan belum berhasil lagi (ambang 30 menit)
 daftar ini urutan saran coba ulang; bot tidak membacanya otomatis
 
 nama                     menit lalu  gagal  alasan terakhir
 ------------------------------------------------------------------------------
-tutonghuhtala                  3708      1  faucet sibuk (capacity full)
-learmonthferdinand             3701      1  diblok Cloudflare
-anneliesuinvorde               3629      1  faucet sibuk (capacity full)
-deevindhallfreds               3615      1  faucet sibuk (capacity full)
-voorstsondrio                  3594      1  faucet sibuk (capacity full)
-arranzpfalz                    3584      1  faucet sibuk (capacity full)
-shaupaarth                     3507      1  faucet sibuk (capacity full)
-nastosgregusova                3463      1  jawaban tidak jelas / fetch gagal
-nzuzacebaara                   3461      1  faucet sibuk (capacity full)
-nvardcleopatra                 3458      1  faucet sibuk (capacity full)
-prosaccobillung                3457      1  grant agent: faucet sibuk
-steinnjomar                    3452      1  faucet sibuk (capacity full)
-ainurismondo                   3441      1  faucet sibuk (capacity full)
-kindbhokaali                   3437      1  faucet sibuk (capacity full)
-touralamoureux                 3435      1  faucet sibuk (capacity full)
-ikposojefferson                3429      1  faucet sibuk (capacity full)
-bondeikondratev                3414      1  faucet sibuk (capacity full)
-arequipatrostans               3398      1  faucet sibuk (capacity full)
-sweenysumntr                   3394      1  faucet sibuk (capacity full)
-tsuvadigocirize                3389      1  faucet sibuk (capacity full)
-baliakaslatina                 3385      1  faucet sibuk (capacity full)
-benchcuirreain                 3380      1  faucet sibuk (capacity full)
-dorthepingle                   3373      1  grant agent: faucet sibuk
-guizhoushaalit                 3373      1  faucet sibuk (capacity full)
-odevennygudberg                3372      1  faucet sibuk (capacity full)
-heighneexuma                   3361      1  faucet sibuk (capacity full)
-neddtirakhmn                   3346      1  faucet sibuk (capacity full)
-wothozuzic                     3344      1  grant agent: faucet sibuk
-nasaudzikmund                  3343      1  grant agent: faucet sibuk
-guidimakamullaghan             3331      1  faucet sibuk (capacity full)
-barokqiyas                     3328      1  faucet sibuk (capacity full)
-mukeshadigozyan                3328      1  faucet sibuk (capacity full)
-siceltsvpyh                    3326      1  faucet sibuk (capacity full)
-guimaraseniko                  3316      1  faucet sibuk (capacity full)
-truphonmangarrayi              3316      1  faucet sibuk (capacity full)
-joonatandietlind               3314      1  grant agent: faucet sibuk
-khorasandeian                  3295      1  faucet sibuk (capacity full)
-guaviarerogner                 3287      1  grant agent: faucet sibuk
-gioiafrigg                     3285      1  faucet sibuk (capacity full)
-ngaberekotoulas                3278      1  grant agent: faucet sibuk
-heslinaiton                    3268      1  faucet sibuk (capacity full)
-mahwitisabelly                 3265      1  grant agent: faucet sibuk
-keyaganaiancho                 3262      1  faucet sibuk (capacity full)
-margrethekarlberg              3249      1  grant agent: faucet sibuk
-aggelessummers                 3239      1  faucet sibuk (capacity full)
-arijusciuinin                  3237      1  faucet sibuk (capacity full)
-tappkholeba                    3236      1  faucet sibuk (capacity full)
-bevzenkolacandon               3235      1  faucet sibuk (capacity full)
-cnindufridrikka                3228      1  faucet sibuk (capacity full)
-cliodhnalazov                  3217      1  faucet sibuk (capacity full)
-radischmilost                  3216      1  faucet sibuk (capacity full)
-sedefkaeo                      3206      1  faucet sibuk (capacity full)
-degmeerflarta                  3203      1  faucet sibuk (capacity full)
-ilupejurychnov                 3200      1  grant agent: faucet sibuk
-phoenixsinica                  3193      1  faucet sibuk (capacity full)
-gaelicbediriye                 3183      1  faucet sibuk (capacity full)
-gokanakalekye                  3173      1  grant agent: faucet sibuk
-aenttnhausa                    3165      1  faucet sibuk (capacity full)
+tutonghuhtala                  3710      1  faucet sibuk (capacity full)
+learmonthferdinand             3703      1  diblok Cloudflare
+anneliesuinvorde               3631      1  faucet sibuk (capacity full)
+deevindhallfreds               3617      1  faucet sibuk (capacity full)
+voorstsondrio                  3595      1  faucet sibuk (capacity full)
+arranzpfalz                    3585      1  faucet sibuk (capacity full)
+shaupaarth                     3508      1  faucet sibuk (capacity full)
+nastosgregusova                3464      1  jawaban tidak jelas / fetch gagal
+nzuzacebaara                   3462      1  faucet sibuk (capacity full)
+nvardcleopatra                 3459      1  faucet sibuk (capacity full)
+prosaccobillung                3458      1  grant agent: faucet sibuk
+steinnjomar                    3453      1  faucet sibuk (capacity full)
+ainurismondo                   3442      1  faucet sibuk (capacity full)
+kindbhokaali                   3439      1  faucet sibuk (capacity full)
+touralamoureux                 3436      1  faucet sibuk (capacity full)
+ikposojefferson                3430      1  faucet sibuk (capacity full)
+bondeikondratev                3415      1  faucet sibuk (capacity full)
+arequipatrostans               3399      1  faucet sibuk (capacity full)
+sweenysumntr                   3395      1  faucet sibuk (capacity full)
+tsuvadigocirize                3390      1  faucet sibuk (capacity full)
+baliakaslatina                 3386      1  faucet sibuk (capacity full)
+benchcuirreain                 3381      1  faucet sibuk (capacity full)
+dorthepingle                   3374      1  grant agent: faucet sibuk
+guizhoushaalit                 3374      1  faucet sibuk (capacity full)
+odevennygudberg                3373      1  faucet sibuk (capacity full)
+heighneexuma                   3362      1  faucet sibuk (capacity full)
+neddtirakhmn                   3347      1  faucet sibuk (capacity full)
+wothozuzic                     3345      1  grant agent: faucet sibuk
+nasaudzikmund                  3344      1  grant agent: faucet sibuk
+guidimakamullaghan             3333      1  faucet sibuk (capacity full)
+mukeshadigozyan                3330      1  faucet sibuk (capacity full)
+barokqiyas                     3329      1  faucet sibuk (capacity full)
+siceltsvpyh                    3327      1  faucet sibuk (capacity full)
+guimaraseniko                  3317      1  faucet sibuk (capacity full)
+truphonmangarrayi              3317      1  faucet sibuk (capacity full)
+joonatandietlind               3315      1  grant agent: faucet sibuk
+khorasandeian                  3297      1  faucet sibuk (capacity full)
+guaviarerogner                 3288      1  grant agent: faucet sibuk
+gioiafrigg                     3287      1  faucet sibuk (capacity full)
+ngaberekotoulas                3279      1  grant agent: faucet sibuk
+heslinaiton                    3269      1  faucet sibuk (capacity full)
+mahwitisabelly                 3266      1  grant agent: faucet sibuk
+keyaganaiancho                 3263      1  faucet sibuk (capacity full)
+margrethekarlberg              3250      1  grant agent: faucet sibuk
+aggelessummers                 3240      1  faucet sibuk (capacity full)
+arijusciuinin                  3238      1  faucet sibuk (capacity full)
+tappkholeba                    3238      1  faucet sibuk (capacity full)
+bevzenkolacandon               3236      1  faucet sibuk (capacity full)
+cnindufridrikka                3229      1  faucet sibuk (capacity full)
+cliodhnalazov                  3218      1  faucet sibuk (capacity full)
+radischmilost                  3217      1  faucet sibuk (capacity full)
+sedefkaeo                      3207      1  faucet sibuk (capacity full)
+degmeerflarta                  3204      1  faucet sibuk (capacity full)
+ilupejurychnov                 3201      1  grant agent: faucet sibuk
+phoenixsinica                  3195      1  faucet sibuk (capacity full)
+gaelicbediriye                 3184      1  faucet sibuk (capacity full)
+gokanakalekye                  3175      1  grant agent: faucet sibuk
+aenttnhausa                    3167      1  faucet sibuk (capacity full)
 
 === ALASAN (semua kegagalan di folder ini) ===
      45  faucet sibuk (capacity full)
