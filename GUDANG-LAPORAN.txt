@@ -1,4 +1,4 @@
-GUDANG LAPORAN | update 2026-12-20 17:21:38
+GUDANG LAPORAN | update 2026-12-20 17:28:55
 11000 wallet | 31445 poin | 676 klaim OK | 17 spend settled
 satu tautan untuk semua rapot; rincian ada di file masing-masing folder
 
@@ -18,6 +18,7 @@ poin10      1000        0      0      0  https://github.com/enrikobastian/rapot-
 poin11      1000     4725    105      0  https://github.com/enrikobastian/rapot-sd/blob/main/poin11/POIN11.txt | juara: minufiyahlangosh
 
 === TAUTAN LENGKAP ===
+- pending: https://github.com/enrikobastian/rapot-sd/blob/main/PENDING.txt (yang gagal & layak dicoba ulang)
 - poin1..11: https://github.com/enrikobastian/rapot-sd/blob/main/poin1/POIN1.txt (dan seterusnya)
 - detail1..11: https://github.com/enrikobastian/rapot-sd/blob/main/poin1/DETAIL1.txt (klaim brp kali, isi ulang, settled, saldo)
 - mining1..11: https://github.com/enrikobastian/rapot-sd/blob/main/mining1/MINING1.txt (buku hitung anak sekolah)

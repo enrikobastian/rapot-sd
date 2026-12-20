@@ -1,0 +1,41 @@
+PENDING | update 2026-12-20 17:28:17
+1,387 wallet pending (gagal >30 menit, belum berhasil lagi) dari 3,247 kegagalan tercatat
+sumber: faucet_klaim.jsonl + belanja_klaim.jsonl semua folder (baca lokal, tanpa endpoint)
+arti pending: wallet pernah gagal, belum ada klaim OK sesudahnya
+
+=== RINGKAS PER FOLDER ===
+folder      pending   gagal  wallet  tautan
+----------------------------------------------------------------------------
+faucet1         160    1496     164  https://github.com/enrikobastian/rapot-sd/blob/main/pending1.txt
+faucet2         809    1313     809  https://github.com/enrikobastian/rapot-sd/blob/main/pending2.txt
+faucet3          44      44      44  https://github.com/enrikobastian/rapot-sd/blob/main/pending3.txt
+faucet4          58      58      58  https://github.com/enrikobastian/rapot-sd/blob/main/pending4.txt
+faucet5          43      43      43  https://github.com/enrikobastian/rapot-sd/blob/main/pending5.txt
+faucet6         163     173     170  https://github.com/enrikobastian/rapot-sd/blob/main/pending6.txt
+faucet7          11      11      11  https://github.com/enrikobastian/rapot-sd/blob/main/pending7.txt
+faucet8           0       0       0  https://github.com/enrikobastian/rapot-sd/blob/main/pending8.txt
+faucet9           0       0       0  https://github.com/enrikobastian/rapot-sd/blob/main/pending9.txt
+faucet10          0       0       0  https://github.com/enrikobastian/rapot-sd/blob/main/pending10.txt
+faucet11         99     109     105  https://github.com/enrikobastian/rapot-sd/blob/main/pending11.txt
+
+=== ALASAN GAGAL (semua folder) ===
+    1456  faucet sibuk (capacity full)
+     918  maks percobaan habis
+     416  tidak ada jawaban (timeout)
+     300  grant agent: faucet sibuk
+      84  jawaban tidak jelas / fetch gagal
+      30  indexer_unavailable
+      22  spend: spend di-refund (jaringan tidak bayar)
+       7  kena rate limit (429)
+       5  error node internal
+       4  spend: spend belum cair
+       2  diblok Cloudflare
+       2  HTTP 502 | The faucet's answer is unclea
+       1  faucet tidak bisa dihubungi
+
+=== CATATAN ===
+- ambang 30 menit: kegagalan lebih baru dari itu tidak dihitung pending
+- "maks percobaan habis" = bot sudah mencoba berkali-kali lalu berhenti, bukan salah wallet
+- "faucet sibuk (capacity full)" = server penuh; ulangi nanti, jangan spam
+- spend gagal biasanya "di-refund", artinya fee kembali; bukan kerugian onchain
+- rincian per akun: https://github.com/enrikobastian/rapot-sd/blob/main/poin1/DETAIL1.txt (dan seterusnya)

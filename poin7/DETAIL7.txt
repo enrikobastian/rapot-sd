@@ -1,4 +1,4 @@
-DETAIL AKUN 7 | update 2026-12-20 17:21:36
+DETAIL AKUN 7 | update 2026-12-20 17:28:55
 1000 akun | sudah klaim: 18 | belum klaim sama sekali: 971 | punya spend settled: 0 | saldo onchain tercatat: 0
 check-in Technocore: sudah 0 | belum 1000 | belum dicek 0 (jalankan: python cek_checkin.py 7)
 kolom: klaim=coba/OK, hari=klaim hari ini, ck=check-in Technocore, isi=isi ulang, spend=total/settled, saldo=FLOP onchain (cache)

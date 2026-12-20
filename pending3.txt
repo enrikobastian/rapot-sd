@@ -1,0 +1,55 @@
+PENDING FAUCET 3 | update 2026-12-20 17:28:17
+44 wallet gagal dan belum berhasil lagi (ambang 30 menit)
+daftar ini urutan saran coba ulang; bot tidak membacanya otomatis
+
+nama                     menit lalu  gagal  alasan terakhir
+------------------------------------------------------------------------------
+stodolovachtouka               3755      1  faucet sibuk (capacity full)
+vlachovawanyama                3617      1  faucet sibuk (capacity full)
+thrwtpunan                     3609      1  error node internal
+qiubeisuarez                   3497      1  grant agent: faucet sibuk
+haslauerazizova                3465      1  faucet sibuk (capacity full)
+abolakagadi                    3464      1  faucet sibuk (capacity full)
+curtainbridson                 3447      1  faucet sibuk (capacity full)
+maguranemanja                  3444      1  faucet sibuk (capacity full)
+bjarmarfonyi                   3434      1  faucet sibuk (capacity full)
+barimapollu                    3432      1  faucet sibuk (capacity full)
+dandanovchichaoua              3426      1  faucet sibuk (capacity full)
+bascomdonkor                   3423      1  grant agent: faucet sibuk
+bwanamaksimova                 3417      1  faucet sibuk (capacity full)
+ozlemluhanska                  3410      1  faucet sibuk (capacity full)
+richmondumair                  3402      1  grant agent: faucet sibuk
+nyvardszambezia                3397      1  faucet sibuk (capacity full)
+clockawuor                     3396      1  grant agent: faucet sibuk
+tsisikkipchumba                3371      1  faucet sibuk (capacity full)
+alysanochixtlan                3365      1  faucet sibuk (capacity full)
+zinhlefisnik                   3364      1  faucet sibuk (capacity full)
+zapotecbombieri                3356      1  faucet sibuk (capacity full)
+paquettesenhaja                3343      1  faucet sibuk (capacity full)
+annemijnionia                  3333      1  faucet sibuk (capacity full)
+ustisigrid                     3326      1  grant agent: faucet sibuk
+yamaphadassa                   3326      1  faucet sibuk (capacity full)
+mzwzperene                     3316      1  faucet sibuk (capacity full)
+ogbogoloklyaann                3314      1  grant agent: faucet sibuk
+nyamweyadearmada               3284      1  faucet sibuk (capacity full)
+zubkolutgen                    3277      1  faucet sibuk (capacity full)
+jericapembesin                 3265      1  error node internal
+vasaklennard                   3263      1  faucet sibuk (capacity full)
+oloughlinvilla                 3253      1  faucet sibuk (capacity full)
+shrofftome                     3225      1  faucet sibuk (capacity full)
+omwengayavitero                3224      1  grant agent: faucet sibuk
+tachelhitkhelios               3223      1  faucet sibuk (capacity full)
+alarconhuishui                 3215      1  faucet sibuk (capacity full)
+bnmaalliferoge                 3212      1  faucet sibuk (capacity full)
+abelyanthanel                  3211      1  faucet sibuk (capacity full)
+acreboztas                     3177      1  faucet sibuk (capacity full)
+boyacahlyl                     3175      1  faucet sibuk (capacity full)
+hljomskplang                   3172      1  faucet sibuk (capacity full)
+agustacarrizo                  3158      1  faucet sibuk (capacity full)
+balaibalanbrasidas             3155      1  grant agent: faucet sibuk
+wanjaumahafaly                 3154      1  faucet sibuk (capacity full)
+
+=== ALASAN (semua kegagalan di folder ini) ===
+     34  faucet sibuk (capacity full)
+      8  grant agent: faucet sibuk
+      2  error node internal
