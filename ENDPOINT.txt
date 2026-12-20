@@ -1,4 +1,4 @@
-ENDPOINT FLOP | update 2026-12-20 17:28:55
+ENDPOINT FLOP | update 2026-12-20 17:30:07
 15 hidup dari 15 yang dicek (yang tulis tidak dipanggil, hanya dicatat)
 hasil di-cache 6 jam - laporan berikutnya memakai hasil ini tanpa memanggil ulang.
 
