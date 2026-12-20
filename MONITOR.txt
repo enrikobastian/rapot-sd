@@ -1,0 +1,67 @@
+MONITOR GABUNGAN | 2026-12-20 20:17:22
+sumber: GitHub raw (bukan lokal)
+22 folder | 11,000 wallet faucet + 11,000 wallet belanja
+
+=== RINGKAS ===
+faucet  : 1,376 OK / 3,334 gagal | FLOP masuk 6915.00
+belanja : 110 aksi / 1 sukses | FLOP keluar 0.51
+saldo bersih tercatat: 6914.49 FLOP
+
+=== FAUCET PER FOLDER ===
+folder      wallet     OK  gagal        FLOP  hari ini     update
+faucet1      1000    247   1583     1270.00           -  10 mnt lalu
+faucet2      1000    220   1313     1100.00        0 OK  4 mnt lalu
+faucet3      1000     90     44      450.00        0 OK  4 mnt lalu
+faucet4      1000    101     58      505.00        0 OK  4 mnt lalu
+faucet5      1000     69     43      345.00        0 OK  4 mnt lalu
+faucet6      1000    351    173     1755.00      143 OK  4 mnt lalu
+faucet7      1000     18     11       90.00        0 OK  4 mnt lalu
+faucet8      1000      0      0        0.00        0 OK  4 mnt lalu
+faucet9      1000      0      0        0.00        0 OK  4 mnt lalu
+faucet10     1000      0      0        0.00        0 OK  4 mnt lalu
+faucet11     1000    280    109     1400.00       24 OK  4 mnt lalu
+
+=== BELANJA PER FOLDER ===
+folder      wallet   aksi  sukses        FLOP  hari ini     update
+belanja1     1000    110      1        0.51  1 sukses / 1 gagal  2 jam lalu
+belanja2     1000      0      0        0.00           -  2 jam lalu
+belanja3     1000      0      0        0.00           -  2 jam lalu
+belanja4     1000      0      0        0.00           -  2 jam lalu
+belanja5     1000      0      0        0.00           -  2 jam lalu
+belanja6     1000      0      0        0.00           -  2 jam lalu
+belanja7     1000      0      0        0.00           -  2 jam lalu
+belanja8     1000      0      0        0.00           -  2 jam lalu
+belanja9     1000      0      0        0.00           -  2 jam lalu
+belanja10    1000      0      0        0.00           -  2 jam lalu
+belanja11    1000      0      0        0.00           -  2 jam lalu
+
+=== PERLU PERHATIAN ===
+  (semua normal)
+
+=== KEJADIAN TERBARU ===
+13:07  faucet2     bahloulpovilas       GAGAL  tidak ada jawaban (akan retry)  | 40054s
+13:07  faucet2     arniejasmijn         GAGAL  tidak ada jawaban (akan retry)  | 40297s
+13:07  faucet2     apinistopoiyo        GAGAL  tidak ada jawaban (akan retry)  | 40060s
+12:54  faucet3     wanjaumahafaly       GAGAL  … try 5: the faucet is busy (capacity full); about
+12:52  faucet3     balaibalanbrasidas   GAGAL  Asking the faucet for the agent grant; while it is
+12:49  faucet3     agustacarrizo        GAGAL  … try 3: the faucet is busy (capacity full); about
+12:54  faucet4     balqaprshaant        GAGAL  +5 FLOP  | 2588s
+12:51  faucet4     liinaahilma          GAGAL  +5 FLOP  | 812s
+12:43  faucet4     aenttnhausa          GAGAL  … try 2: the faucet is busy (capacity full); about
+12:53  faucet5     gianninimelonie      GAGAL  … try 2: the faucet is busy (capacity full); about
+12:48  faucet5     tzanetoskatriina     GAGAL  … try 10: the faucet is busy (capacity full); abou
+12:42  faucet5     siylihanshenol       GAGAL  Asking the faucet for the agent grant; while it is
+13:07  faucet6     ferragamonatans      GAGAL  tidak ada jawaban (akan retry)  | 40458s
+13:07  faucet6     gelanganishaa        GAGAL  tidak ada jawaban (akan retry)  | 40183s
+13:07  faucet6     negidalgoldstein     GAGAL  tidak ada jawaban (akan retry)  | 40615s
+12:20  faucet7     bhlulservinaz        GAGAL  … try 7: the faucet is busy (capacity full); about
+12:02  faucet7     beaudoinguzman       GAGAL  … try 3: the faucet is busy (capacity full); about
+11:48  faucet7     taliblidutch         GAGAL  … try 11: the faucet is busy (capacity full); abou
+13:07  faucet11    sandwellkavanagh     GAGAL  tidak ada jawaban (akan retry)  | 40292s
+13:07  faucet11    karlinnanukulaelae   GAGAL  tidak ada jawaban (akan retry)  | 40011s
+13:07  faucet11    klairesironko        GAGAL  tidak ada jawaban (akan retry)  | 40357s
+
+=== TAUTAN ===
+gudang faucet  : https://github.com/enrikobastian/faucet-sd/blob/main/GUDANG%20FAUCET.txt
+gudang belanja : https://github.com/enrikobastian/belanja-sd/blob/main/GUDANG%20BELANJA.txt
+monitor ini    : https://github.com/enrikobastian/rapot-sd/blob/main/MONITOR.txt
